@@ -2,6 +2,7 @@
 frontend/node_modules/
 frontend/build/
 frontend/dist/
+frontend/app/.git.frontend-backup/
 
 # Python
 backend/venv/
