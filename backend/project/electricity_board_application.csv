@@ -1,0 +1,1001 @@
+ID,Applicant,Gender,District,State,Pincode,Ownership,GovtID_Type,ID_Number,Category,Load_Applied,Date_of_Application,Date_of_Approval,Modified_Date,Status,Reviewer_ID,Reviewer_Name,Reviewer_Comments
+EB100001,Aarav Mehta,Male,Chennai,Tamil Nadu,600041,INDIVIDUAL,VOTER_ID,XDV8196001,Residential,4,2026-05-10,2026-05-16,2026-05-23,Connection Released,REV005,Vikram Singh,Installation completed
+EB100002,Pari Reddy,Female,Chennai,Tamil Nadu,600010,INDIVIDUAL,PASSPORT,K4235116,Residential,6,2026-03-30,,2026-03-31,Pending,REV004,Priya Patel,Documents verification in progress
+EB100003,Reyansh Verma,Male,Chennai,Tamil Nadu,600090,JOINT,VOTER_ID,WCB3413164,Commercial,51,2026-02-11,,2026-02-13,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100004,Diya Das,Female,New Delhi,Delhi,110078,INDIVIDUAL,VOTER_ID,OMI8350305,Commercial,39,2026-01-17,2026-01-25,2026-01-25,Approved,REV002,Sunita Rao,Installation pending
+EB100005,Prisha Banerjee,Female,Kolkata,West Bengal,700028,JOINT,VOTER_ID,HXR8496965,Residential,3,2026-05-11,,2026-05-13,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100006,Aditya Banerjee,Male,New Delhi,Delhi,110097,JOINT,AADHAR,669784801845,Residential,5,2026-04-22,2026-05-02,2026-05-02,Approved,REV001,Ramesh Kumar,Installation pending
+EB100007,Aanya Kumar,Female,Pune,Maharashtra,411090,JOINT,VOTER_ID,ELY2880957,Residential,2,2026-04-03,,2026-04-04,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100008,Shaurya Verma,Male,Pune,Maharashtra,411072,INDIVIDUAL,VOTER_ID,EVP8248963,Residential,12,2026-03-21,,2026-03-25,Rejected,REV004,Priya Patel,KYC failed
+EB100009,Diya Singh,Female,Bengaluru,Karnataka,560018,JOINT,AADHAR,983930103105,Residential,9,2026-03-02,,2026-03-05,Pending,REV004,Priya Patel,Documents verification in progress
+EB100010,Ishaan Kumar,Male,Kolkata,West Bengal,700041,JOINT,PASSPORT,G1165667,Residential,11,2026-06-17,2026-06-20,2026-06-25,Connection Released,REV003,Amit Sharma,Installation completed
+EB100011,Vihaan Singh,Male,Bengaluru,Karnataka,560078,JOINT,VOTER_ID,NFI7317810,Residential,2,2026-07-12,2026-07-17,2026-07-17,Approved,REV004,Priya Patel,Installation pending
+EB100012,Anika Singh,Female,Ahmedabad,Gujarat,380017,INDIVIDUAL,PASSPORT,A6474687,Residential,4,2026-03-17,2026-03-20,2026-03-20,Approved,REV005,Vikram Singh,Installation pending
+EB100013,Sai Sharma,Male,Mumbai,Maharashtra,400084,JOINT,VOTER_ID,BQC2191361,Residential,10,2026-06-02,2026-06-06,2026-06-11,Connection Released,REV005,Vikram Singh,Installation completed
+EB100014,Ahana Singh,Female,Hyderabad,Telangana,500040,JOINT,PASSPORT,E4751079,Residential,2,2026-05-18,2026-05-25,2026-05-25,Approved,REV002,Sunita Rao,Installation pending
+EB100015,Diya Singh,Female,Hyderabad,Telangana,500046,INDIVIDUAL,PASSPORT,R4980841,Residential,5,2026-01-30,2026-02-04,2026-02-08,Connection Released,REV003,Amit Sharma,Installation completed
+EB100016,Sai Singh,Male,Chennai,Tamil Nadu,600074,JOINT,PAN,BCUNI0052U,Commercial,25,2026-07-09,,2026-07-14,Rejected,REV005,Vikram Singh,KYC failed
+EB100017,Vivaan Verma,Male,New Delhi,Delhi,110079,INDIVIDUAL,PAN,SRENE0450L,Residential,11,2026-03-05,2026-03-13,2026-03-19,Connection Released,REV004,Priya Patel,Installation completed
+EB100018,Vihaan Kumar,Male,New Delhi,Delhi,110062,INDIVIDUAL,VOTER_ID,XKZ6342160,Commercial,33,2026-02-21,,2026-02-25,Rejected,REV003,Amit Sharma,KYC failed
+EB100019,Vihaan Sharma,Male,Bengaluru,Karnataka,560061,JOINT,PAN,CYILU8685A,Residential,15,2026-03-08,2026-03-15,2026-03-15,Approved,REV001,Ramesh Kumar,Installation pending
+EB100020,Shaurya Joshi,Male,Hyderabad,Telangana,500050,JOINT,AADHAR,693406088356,Residential,11,2026-03-26,,2026-03-29,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100021,Aanya Patel,Female,Ahmedabad,Gujarat,380051,JOINT,PAN,REGNV6299J,Commercial,75,2026-01-01,,2026-01-03,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100022,Kavya Das,Female,Hyderabad,Telangana,500069,JOINT,PASSPORT,V3872148,Commercial,16,2026-07-12,2026-07-19,2026-07-19,Approved,REV002,Sunita Rao,Installation pending
+EB100023,Aditya Sharma,Male,Mumbai,Maharashtra,400041,JOINT,AADHAR,769367632016,Residential,3,2026-06-28,,2026-06-30,Rejected,REV005,Vikram Singh,KYC failed
+EB100024,Vivaan Reddy,Male,New Delhi,Delhi,110069,JOINT,PASSPORT,T8687277,Commercial,36,2026-06-13,,2026-06-16,Pending,REV004,Priya Patel,Documents verification in progress
+EB100025,Arjun Reddy,Male,Pune,Maharashtra,411046,INDIVIDUAL,PAN,KKRCE2362W,Residential,2,2026-04-17,,2026-04-21,Rejected,REV005,Vikram Singh,KYC failed
+EB100026,Prisha Sharma,Female,Bengaluru,Karnataka,560063,JOINT,AADHAR,967054668893,Commercial,33,2026-03-11,,2026-03-16,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100027,Saanvi Banerjee,Female,Ahmedabad,Gujarat,380031,JOINT,VOTER_ID,TRA6990162,Commercial,28,2026-01-13,,2026-01-15,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100028,Krishna Shah,Male,Hyderabad,Telangana,500058,JOINT,PASSPORT,I1708053,Residential,13,2026-06-16,2026-06-19,2026-06-22,Connection Released,REV002,Sunita Rao,Installation completed
+EB100029,Shaurya Kumar,Male,Bengaluru,Karnataka,560026,JOINT,AADHAR,937452991241,Residential,15,2026-03-21,,2026-03-26,Rejected,REV002,Sunita Rao,KYC failed
+EB100030,Shaurya Mehta,Male,Bengaluru,Karnataka,560023,JOINT,AADHAR,905865185067,Residential,7,2026-04-03,,2026-04-06,Rejected,REV004,Priya Patel,KYC failed
+EB100031,Ishaan Banerjee,Male,Chennai,Tamil Nadu,600088,JOINT,PASSPORT,N9453147,Residential,13,2026-04-29,,2026-05-03,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100032,Saanvi Kumar,Female,Kolkata,West Bengal,700037,JOINT,PAN,KITWI8083C,Residential,12,2026-04-15,,2026-04-18,Rejected,REV004,Priya Patel,KYC failed
+EB100033,Anika Sharma,Female,Pune,Maharashtra,411047,INDIVIDUAL,PASSPORT,W3495788,Commercial,59,2026-07-10,,2026-07-12,Pending,REV004,Priya Patel,Documents verification in progress
+EB100034,Ahana Patel,Female,Bengaluru,Karnataka,560025,INDIVIDUAL,PAN,DXRYW2337I,Commercial,17,2026-02-19,,2026-02-20,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100035,Arjun Sharma,Male,New Delhi,Delhi,110045,INDIVIDUAL,AADHAR,842710947775,Residential,1,2026-03-06,,2026-03-08,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100036,Anika Verma,Female,Mumbai,Maharashtra,400029,INDIVIDUAL,PAN,CHDRY6999H,Commercial,62,2026-04-24,,2026-04-27,Pending,REV004,Priya Patel,Documents verification in progress
+EB100037,Kavya Das,Female,Mumbai,Maharashtra,400088,INDIVIDUAL,VOTER_ID,UGI1232812,Residential,7,2026-04-26,,2026-04-30,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100038,Arjun Mehta,Male,Chennai,Tamil Nadu,600099,JOINT,AADHAR,349361832421,Residential,3,2026-03-20,,2026-03-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100039,Ahana Mehta,Female,Ahmedabad,Gujarat,380044,JOINT,PASSPORT,C9065940,Residential,4,2026-06-22,2026-06-29,2026-07-05,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100040,Krishna Nair,Male,Kolkata,West Bengal,700045,INDIVIDUAL,PASSPORT,U7175655,Residential,14,2026-02-11,,2026-02-13,Pending,REV004,Priya Patel,Documents verification in progress
+EB100041,Prisha Nair,Female,Mumbai,Maharashtra,400068,INDIVIDUAL,PAN,IKDYM8087N,Residential,4,2026-05-13,,2026-05-16,Pending,REV004,Priya Patel,Documents verification in progress
+EB100042,Aadhya Singh,Female,Chennai,Tamil Nadu,600080,INDIVIDUAL,PAN,OWPDA9324R,Residential,9,2026-04-15,2026-04-21,2026-04-23,Connection Released,REV004,Priya Patel,Installation completed
+EB100043,Aditya Reddy,Male,Chennai,Tamil Nadu,600075,JOINT,PASSPORT,P7378263,Residential,14,2026-01-18,,2026-01-20,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100044,Aadhya Patel,Female,Chennai,Tamil Nadu,600085,JOINT,VOTER_ID,ORP5588675,Residential,12,2026-03-03,,2026-03-06,Rejected,REV004,Priya Patel,KYC failed
+EB100045,Sai Mehta,Male,Kolkata,West Bengal,700058,JOINT,VOTER_ID,PBE8951718,Commercial,6,2026-07-04,2026-07-13,2026-07-13,Approved,REV002,Sunita Rao,Installation pending
+EB100046,Krishna Patel,Male,Hyderabad,Telangana,500089,JOINT,AADHAR,586578091343,Residential,7,2026-01-26,2026-02-05,2026-02-08,Connection Released,REV003,Amit Sharma,Installation completed
+EB100047,Aarav Shah,Male,Mumbai,Maharashtra,400047,JOINT,PAN,NEHQN9222C,Commercial,35,2026-05-08,2026-05-14,2026-05-14,Approved,REV004,Priya Patel,Installation pending
+EB100048,Anika Patel,Female,Mumbai,Maharashtra,400069,JOINT,VOTER_ID,COL9464743,Commercial,66,2026-01-28,2026-02-06,2026-02-06,Approved,REV005,Vikram Singh,Installation pending
+EB100049,Kavya Patel,Female,Chennai,Tamil Nadu,600012,JOINT,PAN,ASVYX0974Y,Residential,10,2026-04-01,2026-04-07,2026-04-07,Approved,REV005,Vikram Singh,Installation pending
+EB100050,Ananya Banerjee,Female,Pune,Maharashtra,411090,INDIVIDUAL,PAN,ZOBSL2145X,Commercial,27,2026-02-21,2026-03-01,2026-03-01,Approved,REV005,Vikram Singh,Installation pending
+EB100051,Ananya Patel,Female,Kolkata,West Bengal,700047,JOINT,AADHAR,712368516048,Residential,8,2026-04-05,,2026-04-08,Pending,REV004,Priya Patel,Documents verification in progress
+EB100052,Diya Banerjee,Female,Bengaluru,Karnataka,560070,INDIVIDUAL,PAN,THUCU7461E,Residential,1,2026-03-19,,2026-03-21,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100053,Ishaan Kumar,Male,Ahmedabad,Gujarat,380068,JOINT,PASSPORT,S2617964,Residential,12,2026-04-05,2026-04-15,2026-04-15,Approved,REV004,Priya Patel,Installation pending
+EB100054,Sai Verma,Male,Hyderabad,Telangana,500079,JOINT,AADHAR,643171390053,Residential,13,2026-05-25,2026-05-29,2026-05-29,Approved,REV005,Vikram Singh,Installation pending
+EB100055,Shaurya Singh,Male,Bengaluru,Karnataka,560052,INDIVIDUAL,AADHAR,422842102053,Commercial,7,2026-02-14,,2026-02-15,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100056,Aanya Verma,Female,Pune,Maharashtra,411070,JOINT,PAN,QSDOQ3908J,Commercial,8,2026-01-16,,2026-01-21,Rejected,REV004,Priya Patel,KYC failed
+EB100057,Krishna Mehta,Male,Kolkata,West Bengal,700019,INDIVIDUAL,PAN,TECEI9985M,Commercial,63,2026-05-10,,2026-05-12,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100058,Reyansh Reddy,Male,Bengaluru,Karnataka,560062,JOINT,PASSPORT,M6156545,Residential,11,2026-05-02,2026-05-06,2026-05-08,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100059,Diya Mehta,Female,Hyderabad,Telangana,500026,INDIVIDUAL,PAN,VDNLV6049J,Commercial,18,2026-05-28,2026-06-02,2026-06-02,Approved,REV004,Priya Patel,Installation pending
+EB100060,Vivaan Shah,Male,Hyderabad,Telangana,500024,JOINT,VOTER_ID,ZNR9980940,Residential,5,2026-06-29,,2026-07-01,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100061,Aditya Kumar,Male,Ahmedabad,Gujarat,380018,INDIVIDUAL,AADHAR,183667525459,Residential,15,2026-01-14,2026-01-19,2026-01-19,Approved,REV005,Vikram Singh,Installation pending
+EB100062,Vivaan Patel,Male,Kolkata,West Bengal,700094,JOINT,PASSPORT,T7643815,Commercial,19,2026-03-14,,2026-03-18,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100063,Reyansh Das,Male,Mumbai,Maharashtra,400010,INDIVIDUAL,PAN,GYEYI4510P,Commercial,27,2026-02-03,,2026-02-06,Rejected,REV005,Vikram Singh,KYC failed
+EB100064,Diya Joshi,Female,Mumbai,Maharashtra,400065,INDIVIDUAL,PASSPORT,C5969664,Residential,7,2026-01-06,,2026-01-07,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100065,Saanvi Verma,Female,Ahmedabad,Gujarat,380023,INDIVIDUAL,PASSPORT,S6816453,Commercial,26,2026-01-20,2026-01-26,2026-01-30,Connection Released,REV003,Amit Sharma,Installation completed
+EB100066,Vihaan Verma,Male,New Delhi,Delhi,110042,INDIVIDUAL,VOTER_ID,TEY1277997,Commercial,45,2026-02-08,,2026-02-10,Rejected,REV004,Priya Patel,KYC failed
+EB100067,Ahana Patel,Female,Mumbai,Maharashtra,400055,INDIVIDUAL,PAN,OOBBL4119T,Commercial,64,2026-05-29,2026-06-08,2026-06-14,Connection Released,REV002,Sunita Rao,Installation completed
+EB100068,Kavya Reddy,Female,New Delhi,Delhi,110017,JOINT,AADHAR,518203778892,Commercial,52,2026-03-14,,2026-03-19,Rejected,REV003,Amit Sharma,KYC failed
+EB100069,Sai Verma,Male,Hyderabad,Telangana,500022,JOINT,PAN,IXVTE5192L,Commercial,55,2026-02-03,2026-02-10,2026-02-16,Connection Released,REV004,Priya Patel,Installation completed
+EB100070,Ananya Banerjee,Female,Pune,Maharashtra,411092,JOINT,PAN,ALJFG5733E,Residential,2,2026-03-17,2026-03-20,2026-03-27,Connection Released,REV003,Amit Sharma,Installation completed
+EB100071,Shaurya Joshi,Male,New Delhi,Delhi,110030,INDIVIDUAL,VOTER_ID,XOB6537947,Residential,9,2026-03-03,,2026-03-05,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100072,Kavya Reddy,Female,Kolkata,West Bengal,700046,JOINT,PASSPORT,F3924075,Residential,12,2026-05-13,2026-05-20,2026-05-22,Connection Released,REV002,Sunita Rao,Installation completed
+EB100073,Anika Nair,Female,New Delhi,Delhi,110065,INDIVIDUAL,VOTER_ID,OLA6068536,Residential,6,2026-02-27,2026-03-07,2026-03-09,Connection Released,REV003,Amit Sharma,Installation completed
+EB100074,Aditya Sharma,Male,Chennai,Tamil Nadu,600070,INDIVIDUAL,PASSPORT,O9010432,Commercial,19,2026-07-18,,2026-07-19,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100075,Aarav Singh,Male,Ahmedabad,Gujarat,380091,JOINT,AADHAR,179808932460,Commercial,35,2026-05-27,,2026-05-30,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100076,Diya Nair,Female,Mumbai,Maharashtra,400059,JOINT,AADHAR,654051531952,Residential,6,2026-05-20,,2026-05-23,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100077,Anika Banerjee,Female,New Delhi,Delhi,110027,INDIVIDUAL,PASSPORT,B4303054,Commercial,74,2026-05-02,,2026-05-03,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100078,Saanvi Sharma,Female,Hyderabad,Telangana,500044,INDIVIDUAL,PAN,NMXOM5277L,Commercial,15,2026-07-06,,2026-07-08,Rejected,REV004,Priya Patel,KYC failed
+EB100079,Ishaan Patel,Male,Hyderabad,Telangana,500023,INDIVIDUAL,PAN,VJJOT6275O,Residential,12,2026-04-01,,2026-04-05,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100080,Reyansh Shah,Male,New Delhi,Delhi,110013,INDIVIDUAL,PASSPORT,B2135569,Residential,10,2026-02-09,,2026-02-13,Rejected,REV003,Amit Sharma,KYC failed
+EB100081,Diya Das,Female,New Delhi,Delhi,110077,JOINT,PASSPORT,K4310278,Commercial,20,2026-03-09,,2026-03-12,Pending,REV004,Priya Patel,Documents verification in progress
+EB100082,Shaurya Patel,Male,Kolkata,West Bengal,700035,INDIVIDUAL,VOTER_ID,COF7155188,Commercial,43,2026-02-10,2026-02-18,2026-02-18,Approved,REV005,Vikram Singh,Installation pending
+EB100083,Vivaan Singh,Male,New Delhi,Delhi,110040,JOINT,AADHAR,589578291146,Commercial,72,2026-04-16,,2026-04-18,Rejected,REV002,Sunita Rao,KYC failed
+EB100084,Diya Reddy,Female,Kolkata,West Bengal,700097,JOINT,VOTER_ID,YRU9226801,Residential,5,2026-02-12,2026-02-20,2026-02-20,Approved,REV002,Sunita Rao,Installation pending
+EB100085,Aanya Patel,Female,Pune,Maharashtra,411042,INDIVIDUAL,PAN,EUJTR1829S,Residential,3,2026-06-18,,2026-06-21,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100086,Vivaan Sharma,Male,Chennai,Tamil Nadu,600093,INDIVIDUAL,PASSPORT,T0784473,Commercial,43,2026-04-27,2026-04-30,2026-05-03,Connection Released,REV004,Priya Patel,Installation completed
+EB100087,Anika Reddy,Female,Bengaluru,Karnataka,560053,INDIVIDUAL,PAN,WKXLM2588D,Commercial,35,2026-04-30,2026-05-07,2026-05-12,Connection Released,REV002,Sunita Rao,Installation completed
+EB100088,Vivaan Sharma,Male,Chennai,Tamil Nadu,600059,JOINT,VOTER_ID,FKS5327877,Commercial,68,2026-01-06,2026-01-15,2026-01-21,Connection Released,REV004,Priya Patel,Installation completed
+EB100089,Vihaan Das,Male,Hyderabad,Telangana,500016,INDIVIDUAL,PAN,PTUVP4801N,Residential,15,2026-03-09,,2026-03-11,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100090,Reyansh Sharma,Male,Bengaluru,Karnataka,560056,JOINT,AADHAR,687849912165,Commercial,51,2026-07-13,2026-07-19,2026-07-19,Approved,REV005,Vikram Singh,Installation pending
+EB100091,Aanya Sharma,Female,Mumbai,Maharashtra,400014,INDIVIDUAL,PAN,ZPQOE9825T,Commercial,25,2026-04-11,,2026-04-14,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100092,Kavya Patel,Female,Kolkata,West Bengal,700012,JOINT,PAN,VDNSJ0974U,Residential,12,2026-01-14,,2026-01-17,Rejected,REV005,Vikram Singh,KYC failed
+EB100093,Ananya Banerjee,Female,Bengaluru,Karnataka,560014,INDIVIDUAL,VOTER_ID,AOK6263689,Commercial,12,2026-06-30,2026-07-06,2026-07-06,Approved,REV005,Vikram Singh,Installation pending
+EB100094,Anika Nair,Female,Ahmedabad,Gujarat,380050,INDIVIDUAL,PASSPORT,R5854973,Residential,5,2026-05-23,,2026-05-24,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100095,Pari Mehta,Female,Kolkata,West Bengal,700050,JOINT,PAN,RZXIJ1986M,Commercial,23,2026-03-16,2026-03-23,2026-03-30,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100096,Anika Banerjee,Female,Chennai,Tamil Nadu,600071,INDIVIDUAL,VOTER_ID,RIR4219933,Residential,11,2026-05-16,2026-05-22,2026-05-22,Approved,REV001,Ramesh Kumar,Installation pending
+EB100097,Reyansh Shah,Male,Kolkata,West Bengal,700022,INDIVIDUAL,AADHAR,826773454019,Residential,9,2026-07-09,2026-07-14,2026-07-19,Connection Released,REV002,Sunita Rao,Installation completed
+EB100098,Reyansh Reddy,Male,New Delhi,Delhi,110047,INDIVIDUAL,AADHAR,499154788728,Commercial,39,2026-02-19,2026-02-27,2026-03-02,Connection Released,REV004,Priya Patel,Installation completed
+EB100099,Ananya Sharma,Female,Hyderabad,Telangana,500047,INDIVIDUAL,VOTER_ID,TUM6851612,Residential,8,2026-03-24,2026-03-27,2026-03-27,Approved,REV003,Amit Sharma,Installation pending
+EB100100,Pari Reddy,Female,Chennai,Tamil Nadu,600052,JOINT,AADHAR,453017426841,Commercial,52,2026-06-07,2026-06-13,2026-06-13,Approved,REV002,Sunita Rao,Installation pending
+EB100101,Ananya Reddy,Female,Hyderabad,Telangana,500063,JOINT,VOTER_ID,YHV9187851,Residential,1,2026-05-21,2026-05-26,2026-05-26,Approved,REV002,Sunita Rao,Installation pending
+EB100102,Aanya Reddy,Female,Pune,Maharashtra,411097,INDIVIDUAL,PASSPORT,C8707286,Commercial,12,2026-05-24,,2026-05-28,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100103,Ahana Sharma,Female,Bengaluru,Karnataka,560084,INDIVIDUAL,AADHAR,651801704622,Commercial,52,2026-04-08,,2026-04-13,Rejected,REV004,Priya Patel,KYC failed
+EB100104,Ishaan Kumar,Male,Hyderabad,Telangana,500025,INDIVIDUAL,PASSPORT,Q2300478,Commercial,73,2026-04-08,2026-04-14,2026-04-14,Approved,REV004,Priya Patel,Installation pending
+EB100105,Ananya Patel,Female,Bengaluru,Karnataka,560024,INDIVIDUAL,PASSPORT,T0331190,Commercial,11,2026-03-04,2026-03-13,2026-03-18,Connection Released,REV002,Sunita Rao,Installation completed
+EB100106,Aarav Kumar,Male,Chennai,Tamil Nadu,600039,JOINT,PAN,HJEVQ3644B,Residential,11,2026-06-23,,2026-06-28,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100107,Prisha Nair,Female,Hyderabad,Telangana,500099,JOINT,PASSPORT,E4628733,Commercial,23,2026-04-29,2026-05-08,2026-05-13,Connection Released,REV005,Vikram Singh,Installation completed
+EB100108,Reyansh Singh,Male,Chennai,Tamil Nadu,600036,JOINT,AADHAR,751830469901,Residential,13,2026-07-14,2026-07-24,2026-07-24,Approved,REV002,Sunita Rao,Installation pending
+EB100109,Ahana Sharma,Female,Bengaluru,Karnataka,560034,INDIVIDUAL,PASSPORT,H9363854,Commercial,64,2026-05-17,,2026-05-19,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100110,Aanya Reddy,Female,Kolkata,West Bengal,700022,JOINT,PAN,GLKNB9320I,Commercial,42,2026-02-09,2026-02-17,2026-02-17,Approved,REV002,Sunita Rao,Installation pending
+EB100111,Kavya Singh,Female,Kolkata,West Bengal,700080,JOINT,PAN,YPXUX7725F,Residential,12,2026-05-20,,2026-05-23,Rejected,REV005,Vikram Singh,KYC failed
+EB100112,Ishaan Sharma,Male,Pune,Maharashtra,411095,INDIVIDUAL,AADHAR,623120387509,Commercial,67,2026-01-05,2026-01-14,2026-01-16,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100113,Aanya Patel,Female,Mumbai,Maharashtra,400074,JOINT,VOTER_ID,DDQ2339845,Commercial,55,2026-01-21,,2026-01-23,Pending,REV004,Priya Patel,Documents verification in progress
+EB100114,Vihaan Patel,Male,Pune,Maharashtra,411093,INDIVIDUAL,AADHAR,666870021765,Residential,15,2026-05-16,2026-05-22,2026-05-25,Connection Released,REV005,Vikram Singh,Installation completed
+EB100115,Ahana Sharma,Female,Pune,Maharashtra,411097,JOINT,AADHAR,250392614293,Commercial,74,2026-03-26,,2026-03-29,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100116,Aadhya Verma,Female,Ahmedabad,Gujarat,380039,INDIVIDUAL,PAN,TYTTM5047P,Residential,6,2026-05-22,,2026-05-27,Rejected,REV002,Sunita Rao,KYC failed
+EB100117,Diya Das,Female,Chennai,Tamil Nadu,600041,INDIVIDUAL,AADHAR,426265511047,Commercial,39,2026-01-27,2026-01-31,2026-01-31,Approved,REV002,Sunita Rao,Installation pending
+EB100118,Anika Nair,Female,Ahmedabad,Gujarat,380023,INDIVIDUAL,AADHAR,581995604661,Residential,10,2026-05-14,2026-05-23,2026-05-23,Approved,REV002,Sunita Rao,Installation pending
+EB100119,Arjun Patel,Male,Chennai,Tamil Nadu,600073,INDIVIDUAL,AADHAR,264647154379,Residential,8,2026-01-28,2026-02-04,2026-02-04,Approved,REV001,Ramesh Kumar,Installation pending
+EB100120,Saanvi Das,Female,Ahmedabad,Gujarat,380052,JOINT,PAN,NUTEJ5937K,Residential,7,2026-03-23,,2026-03-26,Pending,REV004,Priya Patel,Documents verification in progress
+EB100121,Sai Joshi,Male,Chennai,Tamil Nadu,600060,JOINT,AADHAR,939828073741,Commercial,68,2026-02-05,,2026-02-06,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100122,Reyansh Joshi,Male,Pune,Maharashtra,411067,JOINT,PASSPORT,R8680589,Residential,2,2026-07-16,2026-07-24,2026-07-24,Approved,REV002,Sunita Rao,Installation pending
+EB100123,Shaurya Banerjee,Male,Ahmedabad,Gujarat,380052,JOINT,AADHAR,014388899375,Commercial,64,2026-07-17,2026-07-25,2026-07-25,Approved,REV001,Ramesh Kumar,Installation pending
+EB100124,Diya Patel,Female,Ahmedabad,Gujarat,380020,INDIVIDUAL,VOTER_ID,LJK7387571,Commercial,62,2026-03-23,2026-03-30,2026-04-01,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100125,Sai Banerjee,Male,Pune,Maharashtra,411096,INDIVIDUAL,VOTER_ID,QFR2586736,Residential,3,2026-06-13,,2026-06-18,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100126,Krishna Das,Male,Ahmedabad,Gujarat,380059,INDIVIDUAL,VOTER_ID,GIY1918255,Residential,8,2026-01-30,,2026-02-02,Pending,REV004,Priya Patel,Documents verification in progress
+EB100127,Kavya Joshi,Female,Ahmedabad,Gujarat,380085,INDIVIDUAL,PAN,LOTFV4991V,Residential,6,2026-01-31,2026-02-07,2026-02-07,Approved,REV001,Ramesh Kumar,Installation pending
+EB100128,Sai Mehta,Male,New Delhi,Delhi,110075,JOINT,PASSPORT,T2966278,Residential,9,2026-02-12,,2026-02-16,Rejected,REV002,Sunita Rao,KYC failed
+EB100129,Sai Reddy,Male,Mumbai,Maharashtra,400055,INDIVIDUAL,PASSPORT,E3688767,Commercial,61,2026-05-06,2026-05-10,2026-05-10,Approved,REV005,Vikram Singh,Installation pending
+EB100130,Vihaan Patel,Male,Mumbai,Maharashtra,400045,INDIVIDUAL,PAN,FYOSX7881S,Residential,5,2026-07-18,,2026-07-21,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100131,Aanya Singh,Female,Ahmedabad,Gujarat,380023,INDIVIDUAL,PAN,BOILC7133Z,Commercial,59,2026-02-12,2026-02-18,2026-02-18,Approved,REV002,Sunita Rao,Installation pending
+EB100132,Shaurya Shah,Male,Chennai,Tamil Nadu,600086,INDIVIDUAL,PAN,WJJSI8126B,Commercial,21,2026-06-29,2026-07-05,2026-07-05,Approved,REV002,Sunita Rao,Installation pending
+EB100133,Pari Banerjee,Female,Ahmedabad,Gujarat,380072,INDIVIDUAL,PAN,UNMOC1684W,Commercial,63,2026-05-05,,2026-05-08,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100134,Krishna Banerjee,Male,Hyderabad,Telangana,500018,JOINT,VOTER_ID,NGP4545892,Commercial,48,2026-06-24,2026-06-27,2026-06-29,Connection Released,REV004,Priya Patel,Installation completed
+EB100135,Vivaan Kumar,Male,Kolkata,West Bengal,700068,INDIVIDUAL,PASSPORT,G2424154,Residential,6,2026-06-20,2026-06-23,2026-06-23,Approved,REV004,Priya Patel,Installation pending
+EB100136,Pari Joshi,Female,Pune,Maharashtra,411022,INDIVIDUAL,VOTER_ID,PCE9387005,Residential,14,2026-04-19,2026-04-29,2026-04-29,Approved,REV001,Ramesh Kumar,Installation pending
+EB100137,Reyansh Verma,Male,Pune,Maharashtra,411023,JOINT,PAN,JEMYY2218S,Residential,10,2026-06-16,2026-06-26,2026-06-26,Approved,REV003,Amit Sharma,Installation pending
+EB100138,Aditya Joshi,Male,Kolkata,West Bengal,700037,INDIVIDUAL,AADHAR,219656523413,Commercial,8,2026-06-18,,2026-06-19,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100139,Reyansh Patel,Male,Mumbai,Maharashtra,400040,JOINT,PASSPORT,D3791805,Commercial,21,2026-04-10,,2026-04-14,Rejected,REV005,Vikram Singh,KYC failed
+EB100140,Krishna Verma,Male,Mumbai,Maharashtra,400085,INDIVIDUAL,AADHAR,430068486661,Residential,5,2026-01-22,,2026-01-23,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100141,Aditya Nair,Male,Hyderabad,Telangana,500060,INDIVIDUAL,PAN,WNXHB3161O,Residential,5,2026-06-20,2026-06-24,2026-06-24,Approved,REV001,Ramesh Kumar,Installation pending
+EB100142,Aarav Kumar,Male,Kolkata,West Bengal,700054,JOINT,VOTER_ID,LEX4105648,Residential,5,2026-07-02,2026-07-12,2026-07-17,Connection Released,REV005,Vikram Singh,Installation completed
+EB100143,Aadhya Reddy,Female,New Delhi,Delhi,110057,INDIVIDUAL,PAN,YDSVX1380B,Residential,4,2026-01-12,,2026-01-16,Rejected,REV004,Priya Patel,KYC failed
+EB100144,Aditya Sharma,Male,Ahmedabad,Gujarat,380038,JOINT,VOTER_ID,NXK4195180,Residential,4,2026-05-13,2026-05-22,2026-05-24,Connection Released,REV004,Priya Patel,Installation completed
+EB100145,Ahana Shah,Female,Pune,Maharashtra,411080,JOINT,AADHAR,534949375973,Residential,3,2026-01-02,,2026-01-04,Rejected,REV002,Sunita Rao,KYC failed
+EB100146,Aadhya Shah,Female,Mumbai,Maharashtra,400094,JOINT,PAN,DGQHN7024C,Residential,15,2026-03-01,,2026-03-05,Rejected,REV004,Priya Patel,KYC failed
+EB100147,Shaurya Verma,Male,New Delhi,Delhi,110091,JOINT,AADHAR,990623445655,Commercial,39,2026-03-01,2026-03-07,2026-03-10,Connection Released,REV005,Vikram Singh,Installation completed
+EB100148,Aditya Verma,Male,New Delhi,Delhi,110067,JOINT,PAN,NDRLY3747I,Residential,2,2026-02-10,,2026-02-13,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100149,Vihaan Shah,Male,New Delhi,Delhi,110021,INDIVIDUAL,PAN,MQBVJ4206O,Residential,2,2026-04-29,2026-05-04,2026-05-06,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100150,Vihaan Kumar,Male,Bengaluru,Karnataka,560061,JOINT,AADHAR,994101372151,Residential,8,2026-01-13,2026-01-22,2026-01-22,Approved,REV004,Priya Patel,Installation pending
+EB100151,Aadhya Joshi,Female,Ahmedabad,Gujarat,380032,JOINT,VOTER_ID,FII7209993,Commercial,68,2026-04-16,,2026-04-18,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100152,Prisha Kumar,Female,Ahmedabad,Gujarat,380035,INDIVIDUAL,AADHAR,657875985642,Residential,6,2026-06-02,2026-06-05,2026-06-05,Approved,REV003,Amit Sharma,Installation pending
+EB100153,Krishna Nair,Male,Hyderabad,Telangana,500084,INDIVIDUAL,VOTER_ID,DHV3480396,Commercial,27,2026-02-15,2026-02-23,2026-02-23,Approved,REV003,Amit Sharma,Installation pending
+EB100154,Sai Das,Male,New Delhi,Delhi,110082,INDIVIDUAL,PASSPORT,R4270103,Residential,1,2026-05-15,,2026-05-17,Rejected,REV003,Amit Sharma,KYC failed
+EB100155,Aditya Shah,Male,New Delhi,Delhi,110051,INDIVIDUAL,AADHAR,292185156915,Commercial,46,2026-02-04,2026-02-13,2026-02-13,Approved,REV004,Priya Patel,Installation pending
+EB100156,Ananya Mehta,Female,Hyderabad,Telangana,500038,INDIVIDUAL,PASSPORT,J4220969,Residential,3,2026-06-04,,2026-06-07,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100157,Krishna Kumar,Male,Hyderabad,Telangana,500019,INDIVIDUAL,PAN,KFUCW5704G,Residential,12,2026-01-18,,2026-01-20,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100158,Aarav Joshi,Male,Kolkata,West Bengal,700063,INDIVIDUAL,PASSPORT,P6586179,Residential,3,2026-04-26,2026-04-29,2026-05-03,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100159,Ahana Verma,Female,Pune,Maharashtra,411053,INDIVIDUAL,PASSPORT,F1815997,Residential,7,2026-06-17,2026-06-26,2026-06-26,Approved,REV002,Sunita Rao,Installation pending
+EB100160,Vivaan Shah,Male,Bengaluru,Karnataka,560034,JOINT,PAN,VJJHD0698P,Residential,1,2026-04-03,2026-04-12,2026-04-14,Connection Released,REV003,Amit Sharma,Installation completed
+EB100161,Pari Verma,Female,Mumbai,Maharashtra,400036,INDIVIDUAL,PAN,CPDJZ6774C,Commercial,28,2026-04-05,,2026-04-09,Rejected,REV002,Sunita Rao,KYC failed
+EB100162,Aadhya Patel,Female,Kolkata,West Bengal,700069,JOINT,VOTER_ID,ISB2115869,Residential,9,2026-01-16,,2026-01-21,Rejected,REV005,Vikram Singh,KYC failed
+EB100163,Kavya Singh,Female,Kolkata,West Bengal,700048,INDIVIDUAL,PASSPORT,W0898992,Residential,13,2026-04-25,2026-04-30,2026-04-30,Approved,REV002,Sunita Rao,Installation pending
+EB100164,Aditya Sharma,Male,Ahmedabad,Gujarat,380020,JOINT,VOTER_ID,UET4511686,Commercial,40,2026-05-14,,2026-05-16,Rejected,REV005,Vikram Singh,KYC failed
+EB100165,Diya Joshi,Female,New Delhi,Delhi,110028,INDIVIDUAL,AADHAR,914856467997,Residential,3,2026-03-12,,2026-03-15,Rejected,REV005,Vikram Singh,KYC failed
+EB100166,Aadhya Joshi,Female,Hyderabad,Telangana,500098,INDIVIDUAL,AADHAR,745054447132,Commercial,61,2026-07-18,,2026-07-20,Pending,REV004,Priya Patel,Documents verification in progress
+EB100167,Vihaan Reddy,Male,Bengaluru,Karnataka,560062,JOINT,PAN,BQZFC4862Y,Residential,3,2026-02-19,2026-02-22,2026-02-22,Approved,REV002,Sunita Rao,Installation pending
+EB100168,Krishna Sharma,Male,Hyderabad,Telangana,500035,JOINT,PAN,OQMUD0357T,Commercial,27,2026-05-02,,2026-05-04,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100169,Diya Patel,Female,Mumbai,Maharashtra,400059,INDIVIDUAL,VOTER_ID,SYG3334680,Residential,8,2026-02-03,2026-02-06,2026-02-06,Approved,REV002,Sunita Rao,Installation pending
+EB100170,Kavya Patel,Female,Chennai,Tamil Nadu,600064,JOINT,PAN,OIGOJ8969D,Residential,9,2026-06-19,,2026-06-22,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100171,Ahana Banerjee,Female,Pune,Maharashtra,411071,INDIVIDUAL,PAN,IUKII4328Y,Residential,15,2026-01-15,,2026-01-19,Rejected,REV002,Sunita Rao,KYC failed
+EB100172,Krishna Patel,Male,Chennai,Tamil Nadu,600063,JOINT,PASSPORT,X0993538,Commercial,50,2026-05-10,,2026-05-11,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100173,Arjun Verma,Male,Kolkata,West Bengal,700026,JOINT,VOTER_ID,VKU1353465,Commercial,38,2026-05-30,,2026-06-01,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100174,Aadhya Banerjee,Female,Pune,Maharashtra,411070,INDIVIDUAL,AADHAR,684602235697,Residential,6,2026-07-03,2026-07-07,2026-07-07,Approved,REV004,Priya Patel,Installation pending
+EB100175,Ananya Shah,Female,Mumbai,Maharashtra,400010,JOINT,PAN,GYYFS2712T,Commercial,59,2026-04-14,,2026-04-19,Rejected,REV004,Priya Patel,KYC failed
+EB100176,Aarav Nair,Male,Bengaluru,Karnataka,560057,INDIVIDUAL,PAN,YQGAV0335J,Residential,2,2026-04-09,,2026-04-10,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100177,Arjun Patel,Male,Kolkata,West Bengal,700076,JOINT,PASSPORT,V2575326,Residential,4,2026-02-27,2026-03-05,2026-03-05,Approved,REV001,Ramesh Kumar,Installation pending
+EB100178,Vivaan Shah,Male,Mumbai,Maharashtra,400058,JOINT,AADHAR,901001676184,Commercial,24,2026-02-22,2026-03-01,2026-03-06,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100179,Kavya Das,Female,New Delhi,Delhi,110063,INDIVIDUAL,AADHAR,411739348356,Commercial,25,2026-01-11,,2026-01-14,Rejected,REV004,Priya Patel,KYC failed
+EB100180,Pari Sharma,Female,Mumbai,Maharashtra,400095,INDIVIDUAL,AADHAR,972181143744,Commercial,11,2026-01-26,2026-01-29,2026-01-29,Approved,REV003,Amit Sharma,Installation pending
+EB100181,Saanvi Joshi,Female,Pune,Maharashtra,411022,INDIVIDUAL,AADHAR,225579415521,Commercial,56,2026-04-27,,2026-04-29,Pending,REV004,Priya Patel,Documents verification in progress
+EB100182,Ananya Verma,Female,New Delhi,Delhi,110099,INDIVIDUAL,VOTER_ID,DNS7972965,Residential,14,2026-06-25,2026-07-05,2026-07-05,Approved,REV004,Priya Patel,Installation pending
+EB100183,Reyansh Reddy,Male,Mumbai,Maharashtra,400018,JOINT,PAN,AWVQY9935Q,Residential,7,2026-06-19,2026-06-29,2026-06-29,Approved,REV003,Amit Sharma,Installation pending
+EB100184,Ananya Nair,Female,Mumbai,Maharashtra,400011,INDIVIDUAL,PASSPORT,P2175354,Residential,9,2026-02-27,,2026-03-04,Rejected,REV002,Sunita Rao,KYC failed
+EB100185,Krishna Reddy,Male,Kolkata,West Bengal,700021,JOINT,PASSPORT,K1701660,Residential,14,2026-01-24,,2026-01-27,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100186,Krishna Shah,Male,Hyderabad,Telangana,500016,INDIVIDUAL,PASSPORT,K8997571,Residential,13,2026-06-18,2026-06-21,2026-06-21,Approved,REV003,Amit Sharma,Installation pending
+EB100187,Ahana Nair,Female,Hyderabad,Telangana,500099,INDIVIDUAL,AADHAR,272614933163,Commercial,29,2026-07-03,,2026-07-04,Pending,REV004,Priya Patel,Documents verification in progress
+EB100188,Shaurya Verma,Male,Kolkata,West Bengal,700068,INDIVIDUAL,PASSPORT,A8086978,Residential,12,2026-05-29,2026-06-03,2026-06-03,Approved,REV001,Ramesh Kumar,Installation pending
+EB100189,Kavya Das,Female,Hyderabad,Telangana,500074,JOINT,PASSPORT,T3465472,Residential,7,2026-06-04,,2026-06-07,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100190,Aanya Banerjee,Female,Bengaluru,Karnataka,560035,INDIVIDUAL,PAN,VLVEW2885W,Residential,13,2026-04-01,,2026-04-06,Rejected,REV005,Vikram Singh,KYC failed
+EB100191,Prisha Sharma,Female,Pune,Maharashtra,411013,JOINT,VOTER_ID,BVB3424420,Commercial,31,2026-07-12,2026-07-20,2026-07-25,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100192,Ishaan Joshi,Male,Bengaluru,Karnataka,560075,JOINT,AADHAR,666580043973,Commercial,74,2026-07-09,2026-07-15,2026-07-15,Approved,REV003,Amit Sharma,Installation pending
+EB100193,Ananya Banerjee,Female,Pune,Maharashtra,411033,INDIVIDUAL,AADHAR,606484229405,Commercial,24,2026-01-11,2026-01-19,2026-01-19,Approved,REV005,Vikram Singh,Installation pending
+EB100194,Shaurya Banerjee,Male,Chennai,Tamil Nadu,600072,JOINT,AADHAR,583281826886,Residential,6,2026-02-26,2026-03-06,2026-03-06,Approved,REV003,Amit Sharma,Installation pending
+EB100195,Ahana Singh,Female,Kolkata,West Bengal,700081,INDIVIDUAL,AADHAR,573993056164,Commercial,8,2026-05-13,,2026-05-16,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100196,Anika Sharma,Female,Chennai,Tamil Nadu,600093,INDIVIDUAL,PAN,QCDFY8801G,Residential,14,2026-06-25,,2026-06-27,Rejected,REV002,Sunita Rao,KYC failed
+EB100197,Diya Mehta,Female,New Delhi,Delhi,110013,JOINT,PAN,BCCBF4819H,Commercial,57,2026-04-10,,2026-04-15,Rejected,REV004,Priya Patel,KYC failed
+EB100198,Aadhya Joshi,Female,Pune,Maharashtra,411078,INDIVIDUAL,AADHAR,901581449147,Commercial,55,2026-06-19,2026-06-29,2026-07-02,Connection Released,REV005,Vikram Singh,Installation completed
+EB100199,Aditya Mehta,Male,Ahmedabad,Gujarat,380079,JOINT,VOTER_ID,JVZ5088210,Residential,10,2026-06-02,,2026-06-04,Rejected,REV003,Amit Sharma,KYC failed
+EB100200,Sai Singh,Male,Ahmedabad,Gujarat,380092,INDIVIDUAL,VOTER_ID,FHT4312908,Commercial,75,2026-01-19,,2026-01-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100201,Diya Singh,Female,Kolkata,West Bengal,700052,JOINT,VOTER_ID,VUH1491357,Commercial,47,2026-06-07,,2026-06-10,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100202,Shaurya Das,Male,Hyderabad,Telangana,500050,JOINT,VOTER_ID,AKH3645257,Commercial,62,2026-04-02,,2026-04-04,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100203,Aditya Banerjee,Male,Pune,Maharashtra,411045,INDIVIDUAL,VOTER_ID,IXU1108099,Commercial,32,2026-01-10,,2026-01-13,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100204,Ananya Shah,Female,Ahmedabad,Gujarat,380038,JOINT,VOTER_ID,OQQ1658039,Residential,13,2026-05-12,2026-05-22,2026-05-22,Approved,REV002,Sunita Rao,Installation pending
+EB100205,Shaurya Das,Male,New Delhi,Delhi,110071,JOINT,AADHAR,373145303856,Commercial,63,2026-01-12,2026-01-20,2026-01-22,Connection Released,REV005,Vikram Singh,Installation completed
+EB100206,Ahana Das,Female,New Delhi,Delhi,110058,JOINT,PAN,SUCQI6386L,Commercial,67,2026-05-04,2026-05-09,2026-05-14,Connection Released,REV002,Sunita Rao,Installation completed
+EB100207,Vivaan Nair,Male,Chennai,Tamil Nadu,600037,INDIVIDUAL,VOTER_ID,FLT1365177,Commercial,31,2026-06-01,2026-06-10,2026-06-10,Approved,REV001,Ramesh Kumar,Installation pending
+EB100208,Aarav Kumar,Male,New Delhi,Delhi,110027,INDIVIDUAL,VOTER_ID,BFI2869904,Residential,4,2026-04-25,,2026-04-30,Rejected,REV002,Sunita Rao,KYC failed
+EB100209,Reyansh Das,Male,New Delhi,Delhi,110084,INDIVIDUAL,PAN,FXVKO9913M,Commercial,21,2026-01-28,2026-02-03,2026-02-09,Connection Released,REV005,Vikram Singh,Installation completed
+EB100210,Ananya Das,Female,Pune,Maharashtra,411032,JOINT,AADHAR,881172980686,Commercial,10,2026-06-28,,2026-07-01,Rejected,REV004,Priya Patel,KYC failed
+EB100211,Saanvi Das,Female,Pune,Maharashtra,411064,INDIVIDUAL,PAN,PYHCJ9864G,Residential,12,2026-07-10,2026-07-14,2026-07-20,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100212,Pari Mehta,Female,Hyderabad,Telangana,500062,JOINT,AADHAR,269448695946,Residential,7,2026-05-22,,2026-05-25,Rejected,REV003,Amit Sharma,KYC failed
+EB100213,Ahana Patel,Female,Hyderabad,Telangana,500060,INDIVIDUAL,AADHAR,372138658902,Commercial,5,2026-01-24,2026-02-03,2026-02-03,Approved,REV005,Vikram Singh,Installation pending
+EB100214,Diya Verma,Female,Chennai,Tamil Nadu,600038,JOINT,AADHAR,906698490277,Residential,4,2026-06-18,,2026-06-19,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100215,Shaurya Kumar,Male,Mumbai,Maharashtra,400056,INDIVIDUAL,AADHAR,214656693801,Residential,9,2026-03-14,,2026-03-16,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100216,Shaurya Singh,Male,Kolkata,West Bengal,700061,INDIVIDUAL,PAN,FNQDR1845D,Commercial,73,2026-05-28,,2026-05-31,Pending,REV004,Priya Patel,Documents verification in progress
+EB100217,Kavya Reddy,Female,Bengaluru,Karnataka,560053,JOINT,PASSPORT,S0714163,Residential,13,2026-03-22,,2026-03-26,Rejected,REV005,Vikram Singh,KYC failed
+EB100218,Arjun Singh,Male,Chennai,Tamil Nadu,600021,JOINT,PAN,CRFPK5394F,Residential,8,2026-07-08,2026-07-14,2026-07-14,Approved,REV002,Sunita Rao,Installation pending
+EB100219,Pari Singh,Female,Bengaluru,Karnataka,560041,JOINT,VOTER_ID,YDD1790807,Commercial,45,2026-05-07,,2026-05-09,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100220,Prisha Singh,Female,New Delhi,Delhi,110016,JOINT,PASSPORT,R0856271,Commercial,45,2026-06-26,2026-06-29,2026-07-06,Connection Released,REV002,Sunita Rao,Installation completed
+EB100221,Kavya Verma,Female,Hyderabad,Telangana,500056,JOINT,VOTER_ID,RIH4795527,Commercial,31,2026-04-18,,2026-04-20,Pending,REV004,Priya Patel,Documents verification in progress
+EB100222,Anika Kumar,Female,New Delhi,Delhi,110083,INDIVIDUAL,AADHAR,438663227026,Commercial,22,2026-06-11,,2026-06-13,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100223,Aanya Das,Female,Mumbai,Maharashtra,400060,INDIVIDUAL,VOTER_ID,BGI7175455,Commercial,49,2026-01-06,,2026-01-08,Rejected,REV003,Amit Sharma,KYC failed
+EB100224,Shaurya Das,Male,New Delhi,Delhi,110046,JOINT,PAN,VQPYX7169J,Commercial,23,2026-02-12,,2026-02-14,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100225,Diya Verma,Female,New Delhi,Delhi,110053,INDIVIDUAL,PAN,KUJWI9647Y,Commercial,71,2026-04-26,,2026-04-29,Rejected,REV002,Sunita Rao,KYC failed
+EB100226,Aditya Mehta,Male,Bengaluru,Karnataka,560094,JOINT,AADHAR,326111780068,Residential,2,2026-03-09,2026-03-13,2026-03-13,Approved,REV004,Priya Patel,Installation pending
+EB100227,Pari Singh,Female,Chennai,Tamil Nadu,600066,INDIVIDUAL,VOTER_ID,QFA0557784,Commercial,22,2026-06-28,2026-07-08,2026-07-08,Approved,REV005,Vikram Singh,Installation pending
+EB100228,Aanya Banerjee,Female,Chennai,Tamil Nadu,600054,JOINT,VOTER_ID,ZCO4564240,Residential,9,2026-07-14,2026-07-22,2026-07-22,Approved,REV003,Amit Sharma,Installation pending
+EB100229,Aanya Sharma,Female,Kolkata,West Bengal,700071,JOINT,AADHAR,649308536866,Residential,3,2026-07-03,,2026-07-08,Rejected,REV002,Sunita Rao,KYC failed
+EB100230,Diya Joshi,Female,Bengaluru,Karnataka,560076,JOINT,PAN,UXRZI6312E,Commercial,19,2026-06-13,,2026-06-18,Rejected,REV003,Amit Sharma,KYC failed
+EB100231,Pari Shah,Female,Mumbai,Maharashtra,400029,INDIVIDUAL,AADHAR,214427031207,Residential,6,2026-04-18,,2026-04-20,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100232,Aadhya Shah,Female,Pune,Maharashtra,411028,INDIVIDUAL,PAN,YMCRP2346A,Residential,13,2026-07-02,2026-07-11,2026-07-11,Approved,REV004,Priya Patel,Installation pending
+EB100233,Aarav Singh,Male,Kolkata,West Bengal,700022,INDIVIDUAL,PASSPORT,M4520881,Commercial,66,2026-06-13,,2026-06-14,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100234,Vihaan Verma,Male,Bengaluru,Karnataka,560091,JOINT,PAN,AFZIS1630B,Commercial,24,2026-04-06,2026-04-12,2026-04-15,Connection Released,REV004,Priya Patel,Installation completed
+EB100235,Shaurya Shah,Male,Mumbai,Maharashtra,400017,JOINT,VOTER_ID,WRZ1273585,Commercial,29,2026-01-06,,2026-01-10,Rejected,REV002,Sunita Rao,KYC failed
+EB100236,Aadhya Reddy,Female,Kolkata,West Bengal,700081,JOINT,PASSPORT,G9285574,Residential,2,2026-05-16,2026-05-26,2026-05-26,Approved,REV003,Amit Sharma,Installation pending
+EB100237,Aanya Shah,Female,Kolkata,West Bengal,700010,JOINT,VOTER_ID,ATL9351863,Commercial,75,2026-02-09,,2026-02-11,Pending,REV004,Priya Patel,Documents verification in progress
+EB100238,Diya Verma,Female,Pune,Maharashtra,411015,INDIVIDUAL,VOTER_ID,BGD7310967,Commercial,11,2026-04-04,2026-04-08,2026-04-08,Approved,REV001,Ramesh Kumar,Installation pending
+EB100239,Krishna Verma,Male,Kolkata,West Bengal,700091,INDIVIDUAL,PAN,RXNLZ0948B,Residential,14,2026-03-19,2026-03-25,2026-03-31,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100240,Vihaan Nair,Male,Ahmedabad,Gujarat,380034,INDIVIDUAL,VOTER_ID,SUF8861957,Commercial,18,2026-02-12,2026-02-21,2026-02-21,Approved,REV005,Vikram Singh,Installation pending
+EB100241,Ananya Nair,Female,Kolkata,West Bengal,700055,JOINT,PAN,LNYUN5939R,Residential,7,2026-07-16,,2026-07-18,Pending,REV004,Priya Patel,Documents verification in progress
+EB100242,Prisha Sharma,Female,Mumbai,Maharashtra,400046,INDIVIDUAL,VOTER_ID,JAJ3350488,Residential,2,2026-01-10,,2026-01-14,Rejected,REV002,Sunita Rao,KYC failed
+EB100243,Arjun Shah,Male,Bengaluru,Karnataka,560039,JOINT,PAN,CSMSG1572P,Residential,10,2026-06-14,,2026-06-15,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100244,Diya Sharma,Female,Hyderabad,Telangana,500054,JOINT,PASSPORT,D3906048,Residential,6,2026-05-19,2026-05-27,2026-05-27,Approved,REV005,Vikram Singh,Installation pending
+EB100245,Aditya Sharma,Male,Ahmedabad,Gujarat,380067,INDIVIDUAL,VOTER_ID,NJZ6225179,Residential,9,2026-04-13,,2026-04-14,Pending,REV004,Priya Patel,Documents verification in progress
+EB100246,Ananya Kumar,Female,Kolkata,West Bengal,700081,INDIVIDUAL,PASSPORT,M9389833,Residential,5,2026-07-18,,2026-07-22,Rejected,REV005,Vikram Singh,KYC failed
+EB100247,Vivaan Banerjee,Male,Ahmedabad,Gujarat,380064,JOINT,PAN,GKLTU0425T,Commercial,23,2026-04-23,2026-04-29,2026-05-02,Connection Released,REV003,Amit Sharma,Installation completed
+EB100248,Vivaan Verma,Male,Mumbai,Maharashtra,400041,INDIVIDUAL,PAN,AKWZD4770K,Residential,12,2026-05-18,2026-05-24,2026-05-24,Approved,REV005,Vikram Singh,Installation pending
+EB100249,Aanya Reddy,Female,New Delhi,Delhi,110098,INDIVIDUAL,PASSPORT,S8042043,Commercial,11,2026-04-30,2026-05-04,2026-05-09,Connection Released,REV003,Amit Sharma,Installation completed
+EB100250,Diya Sharma,Female,Chennai,Tamil Nadu,600093,JOINT,VOTER_ID,MQW1579812,Residential,9,2026-04-28,2026-05-01,2026-05-04,Connection Released,REV005,Vikram Singh,Installation completed
+EB100251,Saanvi Reddy,Female,Ahmedabad,Gujarat,380030,INDIVIDUAL,PAN,VLLUJ3840U,Commercial,54,2026-01-08,,2026-01-09,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100252,Prisha Banerjee,Female,New Delhi,Delhi,110021,JOINT,VOTER_ID,NHS2649578,Residential,4,2026-06-17,2026-06-23,2026-06-23,Approved,REV002,Sunita Rao,Installation pending
+EB100253,Aanya Kumar,Female,Ahmedabad,Gujarat,380028,INDIVIDUAL,PAN,CRRXD2520Y,Commercial,57,2026-04-16,,2026-04-18,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100254,Vihaan Verma,Male,New Delhi,Delhi,110033,INDIVIDUAL,PAN,TSTHT3305C,Commercial,22,2026-05-09,,2026-05-13,Rejected,REV002,Sunita Rao,KYC failed
+EB100255,Anika Reddy,Female,New Delhi,Delhi,110030,INDIVIDUAL,VOTER_ID,BNY0463331,Residential,15,2026-04-23,,2026-04-27,Rejected,REV004,Priya Patel,KYC failed
+EB100256,Reyansh Joshi,Male,Mumbai,Maharashtra,400087,JOINT,PAN,MTXST8808D,Commercial,63,2026-01-11,2026-01-20,2026-01-20,Approved,REV001,Ramesh Kumar,Installation pending
+EB100257,Aanya Banerjee,Female,Mumbai,Maharashtra,400034,JOINT,PASSPORT,M4472649,Residential,12,2026-05-13,2026-05-23,2026-05-23,Approved,REV004,Priya Patel,Installation pending
+EB100258,Ishaan Verma,Male,New Delhi,Delhi,110084,INDIVIDUAL,PASSPORT,N5702793,Commercial,16,2026-03-06,,2026-03-09,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100259,Vivaan Verma,Male,Kolkata,West Bengal,700091,JOINT,AADHAR,868926860259,Residential,3,2026-02-07,2026-02-10,2026-02-10,Approved,REV004,Priya Patel,Installation pending
+EB100260,Ahana Mehta,Female,Kolkata,West Bengal,700046,INDIVIDUAL,AADHAR,230940777809,Commercial,35,2026-02-25,,2026-03-02,Rejected,REV004,Priya Patel,KYC failed
+EB100261,Diya Das,Female,Mumbai,Maharashtra,400041,JOINT,VOTER_ID,BFE0502099,Commercial,47,2026-01-23,2026-01-27,2026-02-01,Connection Released,REV002,Sunita Rao,Installation completed
+EB100262,Arjun Das,Male,New Delhi,Delhi,110068,JOINT,AADHAR,145561681472,Residential,12,2026-03-12,,2026-03-15,Pending,REV004,Priya Patel,Documents verification in progress
+EB100263,Vihaan Das,Male,Mumbai,Maharashtra,400023,INDIVIDUAL,PASSPORT,X9469548,Commercial,21,2026-06-07,,2026-06-12,Rejected,REV004,Priya Patel,KYC failed
+EB100264,Shaurya Singh,Male,Chennai,Tamil Nadu,600034,INDIVIDUAL,AADHAR,071396605583,Residential,11,2026-02-21,,2026-02-23,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100265,Ahana Nair,Female,Hyderabad,Telangana,500010,INDIVIDUAL,PAN,KMXST0235K,Commercial,65,2026-01-10,2026-01-20,2026-01-20,Approved,REV002,Sunita Rao,Installation pending
+EB100266,Aanya Shah,Female,Kolkata,West Bengal,700062,INDIVIDUAL,PAN,SXVKR8039V,Commercial,50,2026-01-17,2026-01-24,2026-01-24,Approved,REV001,Ramesh Kumar,Installation pending
+EB100267,Prisha Banerjee,Female,New Delhi,Delhi,110083,JOINT,VOTER_ID,TDZ4504617,Residential,6,2026-04-26,,2026-04-27,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100268,Ananya Verma,Female,Hyderabad,Telangana,500014,INDIVIDUAL,AADHAR,780782357845,Residential,13,2026-01-26,2026-02-01,2026-02-01,Approved,REV001,Ramesh Kumar,Installation pending
+EB100269,Prisha Mehta,Female,Pune,Maharashtra,411010,JOINT,AADHAR,915701840943,Commercial,30,2026-02-19,,2026-02-21,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100270,Anika Banerjee,Female,Pune,Maharashtra,411044,INDIVIDUAL,VOTER_ID,IDA9881385,Commercial,39,2026-02-06,,2026-02-09,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100271,Vivaan Patel,Male,Hyderabad,Telangana,500079,JOINT,AADHAR,207016016629,Commercial,50,2026-03-21,,2026-03-22,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100272,Krishna Das,Male,New Delhi,Delhi,110021,JOINT,AADHAR,747733294562,Commercial,46,2026-04-27,,2026-04-29,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100273,Diya Shah,Female,Kolkata,West Bengal,700069,INDIVIDUAL,PAN,YLTSE8161K,Residential,13,2026-03-19,,2026-03-24,Rejected,REV005,Vikram Singh,KYC failed
+EB100274,Pari Das,Female,Bengaluru,Karnataka,560080,INDIVIDUAL,PASSPORT,M1539669,Commercial,74,2026-06-27,2026-07-02,2026-07-02,Approved,REV001,Ramesh Kumar,Installation pending
+EB100275,Diya Das,Female,Kolkata,West Bengal,700051,INDIVIDUAL,PASSPORT,F4619196,Commercial,68,2026-06-15,2026-06-19,2026-06-22,Connection Released,REV002,Sunita Rao,Installation completed
+EB100276,Aditya Banerjee,Male,New Delhi,Delhi,110067,JOINT,PASSPORT,T9733549,Commercial,60,2026-07-03,,2026-07-04,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100277,Shaurya Nair,Male,Ahmedabad,Gujarat,380026,JOINT,AADHAR,580085140369,Commercial,45,2026-07-02,,2026-07-07,Rejected,REV004,Priya Patel,KYC failed
+EB100278,Aanya Singh,Female,New Delhi,Delhi,110070,INDIVIDUAL,VOTER_ID,RML6242201,Residential,3,2026-07-04,,2026-07-09,Rejected,REV002,Sunita Rao,KYC failed
+EB100279,Aditya Banerjee,Male,Ahmedabad,Gujarat,380068,JOINT,VOTER_ID,OQN8765326,Residential,10,2026-05-08,2026-05-15,2026-05-15,Approved,REV004,Priya Patel,Installation pending
+EB100280,Aadhya Sharma,Female,Kolkata,West Bengal,700057,INDIVIDUAL,PASSPORT,W1284781,Residential,4,2026-05-01,2026-05-08,2026-05-14,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100281,Aanya Sharma,Female,Kolkata,West Bengal,700068,JOINT,PAN,NLZJJ2094X,Commercial,12,2026-06-11,,2026-06-14,Rejected,REV005,Vikram Singh,KYC failed
+EB100282,Arjun Mehta,Male,Mumbai,Maharashtra,400046,JOINT,AADHAR,281442944401,Residential,15,2026-06-01,2026-06-11,2026-06-11,Approved,REV003,Amit Sharma,Installation pending
+EB100283,Arjun Mehta,Male,Bengaluru,Karnataka,560072,INDIVIDUAL,AADHAR,512927663723,Commercial,11,2026-06-14,,2026-06-15,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100284,Krishna Joshi,Male,Kolkata,West Bengal,700048,JOINT,VOTER_ID,MVW6742860,Commercial,62,2026-04-08,,2026-04-11,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100285,Ishaan Banerjee,Male,Hyderabad,Telangana,500065,JOINT,PAN,IIZDI9673X,Residential,9,2026-03-28,2026-04-05,2026-04-05,Approved,REV005,Vikram Singh,Installation pending
+EB100286,Aarav Verma,Male,Mumbai,Maharashtra,400062,INDIVIDUAL,AADHAR,753443009109,Residential,10,2026-06-13,2026-06-17,2026-06-19,Connection Released,REV005,Vikram Singh,Installation completed
+EB100287,Reyansh Banerjee,Male,New Delhi,Delhi,110024,INDIVIDUAL,PAN,JOVCU7465I,Residential,13,2026-01-19,,2026-01-20,Pending,REV004,Priya Patel,Documents verification in progress
+EB100288,Saanvi Sharma,Female,Chennai,Tamil Nadu,600043,INDIVIDUAL,PASSPORT,C7396271,Residential,9,2026-07-16,,2026-07-19,Rejected,REV005,Vikram Singh,KYC failed
+EB100289,Krishna Mehta,Male,Chennai,Tamil Nadu,600023,INDIVIDUAL,AADHAR,194707200642,Commercial,55,2026-05-28,2026-06-07,2026-06-12,Connection Released,REV004,Priya Patel,Installation completed
+EB100290,Diya Nair,Female,Bengaluru,Karnataka,560010,JOINT,PASSPORT,D9855460,Residential,6,2026-05-17,,2026-05-18,Pending,REV004,Priya Patel,Documents verification in progress
+EB100291,Pari Kumar,Female,Mumbai,Maharashtra,400059,INDIVIDUAL,PAN,WMDUW5717X,Residential,3,2026-01-10,2026-01-13,2026-01-13,Approved,REV005,Vikram Singh,Installation pending
+EB100292,Krishna Joshi,Male,Pune,Maharashtra,411079,JOINT,PASSPORT,R7005050,Commercial,20,2026-02-24,,2026-02-27,Rejected,REV005,Vikram Singh,KYC failed
+EB100293,Vivaan Sharma,Male,New Delhi,Delhi,110072,INDIVIDUAL,PASSPORT,T0320204,Residential,8,2026-06-06,2026-06-10,2026-06-10,Approved,REV001,Ramesh Kumar,Installation pending
+EB100294,Krishna Das,Male,Bengaluru,Karnataka,560018,INDIVIDUAL,PASSPORT,K6519825,Residential,13,2026-01-12,2026-01-20,2026-01-20,Approved,REV001,Ramesh Kumar,Installation pending
+EB100295,Arjun Kumar,Male,Ahmedabad,Gujarat,380031,JOINT,VOTER_ID,OHS0219620,Commercial,15,2026-01-02,2026-01-07,2026-01-09,Connection Released,REV005,Vikram Singh,Installation completed
+EB100296,Prisha Mehta,Female,Kolkata,West Bengal,700098,INDIVIDUAL,VOTER_ID,EUI8763290,Residential,12,2026-05-08,2026-05-15,2026-05-19,Connection Released,REV004,Priya Patel,Installation completed
+EB100297,Ishaan Singh,Male,Bengaluru,Karnataka,560025,INDIVIDUAL,PAN,YRQHO3403D,Residential,11,2026-05-02,,2026-05-05,Rejected,REV002,Sunita Rao,KYC failed
+EB100298,Aarav Banerjee,Male,Hyderabad,Telangana,500046,INDIVIDUAL,PASSPORT,I5970108,Residential,3,2026-01-08,,2026-01-10,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100299,Krishna Das,Male,Hyderabad,Telangana,500063,INDIVIDUAL,PAN,HYDKH1363M,Residential,2,2026-05-01,,2026-05-03,Rejected,REV004,Priya Patel,KYC failed
+EB100300,Vihaan Das,Male,Kolkata,West Bengal,700032,JOINT,PAN,EOXGU5435E,Residential,12,2026-05-26,2026-06-02,2026-06-05,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100301,Anika Joshi,Female,New Delhi,Delhi,110053,INDIVIDUAL,PAN,TFZZU9298H,Residential,7,2026-05-14,,2026-05-17,Rejected,REV005,Vikram Singh,KYC failed
+EB100302,Anika Patel,Female,Mumbai,Maharashtra,400064,INDIVIDUAL,VOTER_ID,KNS3929060,Residential,8,2026-07-07,2026-07-16,2026-07-22,Connection Released,REV004,Priya Patel,Installation completed
+EB100303,Diya Reddy,Female,Kolkata,West Bengal,700040,INDIVIDUAL,AADHAR,632543107427,Residential,8,2026-04-29,2026-05-08,2026-05-08,Approved,REV002,Sunita Rao,Installation pending
+EB100304,Anika Mehta,Female,Mumbai,Maharashtra,400090,INDIVIDUAL,PASSPORT,W5804649,Residential,13,2026-06-25,2026-07-03,2026-07-10,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100305,Aadhya Verma,Female,Ahmedabad,Gujarat,380056,JOINT,AADHAR,552818325381,Commercial,31,2026-07-12,2026-07-20,2026-07-20,Approved,REV003,Amit Sharma,Installation pending
+EB100306,Aanya Banerjee,Female,Ahmedabad,Gujarat,380045,INDIVIDUAL,AADHAR,557788178847,Commercial,13,2026-02-18,,2026-02-20,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100307,Ananya Patel,Female,Pune,Maharashtra,411023,INDIVIDUAL,PAN,DWEPE3804N,Residential,8,2026-03-30,,2026-04-04,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100308,Pari Verma,Female,Mumbai,Maharashtra,400039,JOINT,PASSPORT,S5579887,Commercial,43,2026-05-26,2026-06-02,2026-06-02,Approved,REV002,Sunita Rao,Installation pending
+EB100309,Pari Reddy,Female,Hyderabad,Telangana,500046,INDIVIDUAL,VOTER_ID,LJO2928422,Residential,3,2026-03-02,2026-03-05,2026-03-09,Connection Released,REV005,Vikram Singh,Installation completed
+EB100310,Krishna Patel,Male,Hyderabad,Telangana,500033,INDIVIDUAL,AADHAR,552578284106,Commercial,23,2026-04-28,,2026-04-29,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100311,Ahana Reddy,Female,Chennai,Tamil Nadu,600083,INDIVIDUAL,PASSPORT,K1702814,Residential,7,2026-06-08,2026-06-18,2026-06-18,Approved,REV003,Amit Sharma,Installation pending
+EB100312,Sai Sharma,Male,Bengaluru,Karnataka,560084,INDIVIDUAL,PAN,GACRO1863P,Commercial,70,2026-01-15,,2026-01-17,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100313,Saanvi Joshi,Female,Hyderabad,Telangana,500011,JOINT,PAN,LJORC3767J,Residential,13,2026-07-06,,2026-07-11,Rejected,REV002,Sunita Rao,KYC failed
+EB100314,Aditya Singh,Male,Chennai,Tamil Nadu,600070,JOINT,AADHAR,961064628792,Residential,3,2026-04-08,,2026-04-11,Pending,REV004,Priya Patel,Documents verification in progress
+EB100315,Arjun Das,Male,Chennai,Tamil Nadu,600073,JOINT,VOTER_ID,AZA2447146,Residential,8,2026-06-26,2026-06-29,2026-06-29,Approved,REV001,Ramesh Kumar,Installation pending
+EB100316,Anika Verma,Female,Hyderabad,Telangana,500084,JOINT,PASSPORT,I7158904,Residential,10,2026-01-15,2026-01-23,2026-01-23,Approved,REV004,Priya Patel,Installation pending
+EB100317,Sai Kumar,Male,Mumbai,Maharashtra,400044,JOINT,PASSPORT,U5044818,Residential,13,2026-06-10,2026-06-14,2026-06-14,Approved,REV005,Vikram Singh,Installation pending
+EB100318,Ishaan Shah,Male,Hyderabad,Telangana,500097,JOINT,PAN,VWWLD8952A,Residential,9,2026-03-14,,2026-03-16,Pending,REV004,Priya Patel,Documents verification in progress
+EB100319,Ananya Verma,Female,Bengaluru,Karnataka,560029,INDIVIDUAL,VOTER_ID,ZRT8881671,Residential,14,2026-02-03,2026-02-13,2026-02-17,Connection Released,REV003,Amit Sharma,Installation completed
+EB100320,Ananya Reddy,Female,Hyderabad,Telangana,500032,JOINT,AADHAR,132234232161,Residential,1,2026-07-18,,2026-07-23,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100321,Vivaan Sharma,Male,Mumbai,Maharashtra,400070,INDIVIDUAL,PAN,BCJVA1193S,Residential,3,2026-06-21,,2026-06-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100322,Arjun Das,Male,Hyderabad,Telangana,500055,INDIVIDUAL,VOTER_ID,QSC1908334,Residential,15,2026-07-13,2026-07-17,2026-07-20,Connection Released,REV005,Vikram Singh,Installation completed
+EB100323,Saanvi Mehta,Female,New Delhi,Delhi,110066,INDIVIDUAL,VOTER_ID,LMN3836151,Commercial,19,2026-05-14,2026-05-24,2026-05-24,Approved,REV003,Amit Sharma,Installation pending
+EB100324,Aanya Mehta,Female,Mumbai,Maharashtra,400020,JOINT,PASSPORT,D6479473,Commercial,42,2026-04-20,2026-04-24,2026-04-24,Approved,REV004,Priya Patel,Installation pending
+EB100325,Ananya Sharma,Female,Kolkata,West Bengal,700096,INDIVIDUAL,PASSPORT,O8112669,Residential,12,2026-02-13,2026-02-21,2026-02-24,Connection Released,REV003,Amit Sharma,Installation completed
+EB100326,Shaurya Joshi,Male,Pune,Maharashtra,411039,JOINT,PASSPORT,I9946579,Commercial,67,2026-05-11,,2026-05-12,Pending,REV004,Priya Patel,Documents verification in progress
+EB100327,Vivaan Patel,Male,Kolkata,West Bengal,700073,INDIVIDUAL,VOTER_ID,ADX0170269,Commercial,24,2026-03-19,2026-03-23,2026-03-30,Connection Released,REV005,Vikram Singh,Installation completed
+EB100328,Anika Singh,Female,Chennai,Tamil Nadu,600094,JOINT,PASSPORT,Q4858800,Commercial,20,2026-04-09,,2026-04-13,Rejected,REV004,Priya Patel,KYC failed
+EB100329,Anika Sharma,Female,Mumbai,Maharashtra,400032,JOINT,VOTER_ID,PNE4671978,Commercial,65,2026-05-24,2026-05-27,2026-05-27,Approved,REV004,Priya Patel,Installation pending
+EB100330,Anika Das,Female,Ahmedabad,Gujarat,380088,JOINT,PAN,KBASB2559A,Commercial,53,2026-01-25,,2026-01-29,Rejected,REV003,Amit Sharma,KYC failed
+EB100331,Saanvi Sharma,Female,Bengaluru,Karnataka,560041,INDIVIDUAL,PAN,SCWCJ1520R,Commercial,9,2026-04-28,,2026-05-03,Rejected,REV003,Amit Sharma,KYC failed
+EB100332,Krishna Das,Male,Mumbai,Maharashtra,400050,JOINT,PASSPORT,K9171357,Commercial,26,2026-06-07,,2026-06-09,Pending,REV004,Priya Patel,Documents verification in progress
+EB100333,Krishna Banerjee,Male,Pune,Maharashtra,411078,INDIVIDUAL,PAN,IBJSM3919D,Commercial,39,2026-01-18,,2026-01-23,Rejected,REV002,Sunita Rao,KYC failed
+EB100334,Diya Banerjee,Female,Chennai,Tamil Nadu,600074,JOINT,PASSPORT,V8536649,Commercial,75,2026-02-16,2026-02-21,2026-02-27,Connection Released,REV004,Priya Patel,Installation completed
+EB100335,Krishna Patel,Male,Ahmedabad,Gujarat,380082,INDIVIDUAL,VOTER_ID,LOE3246651,Residential,14,2026-04-16,,2026-04-18,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100336,Kavya Singh,Female,Ahmedabad,Gujarat,380040,INDIVIDUAL,VOTER_ID,GAH4778660,Residential,3,2026-03-11,2026-03-14,2026-03-14,Approved,REV003,Amit Sharma,Installation pending
+EB100337,Aanya Kumar,Female,Mumbai,Maharashtra,400072,INDIVIDUAL,AADHAR,159416516231,Residential,9,2026-06-20,,2026-06-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100338,Shaurya Verma,Male,Hyderabad,Telangana,500052,JOINT,VOTER_ID,NGE1234764,Residential,8,2026-05-17,,2026-05-20,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100339,Aanya Joshi,Female,Kolkata,West Bengal,700097,INDIVIDUAL,PAN,ZELPW5409B,Residential,12,2026-06-21,2026-06-28,2026-06-28,Approved,REV005,Vikram Singh,Installation pending
+EB100340,Ahana Banerjee,Female,Hyderabad,Telangana,500097,INDIVIDUAL,VOTER_ID,OMA6441343,Residential,15,2026-04-23,,2026-04-26,Pending,REV004,Priya Patel,Documents verification in progress
+EB100341,Arjun Verma,Male,Kolkata,West Bengal,700070,JOINT,PAN,WNDFW4815N,Commercial,63,2026-06-27,2026-06-30,2026-07-07,Connection Released,REV002,Sunita Rao,Installation completed
+EB100342,Ananya Sharma,Female,Ahmedabad,Gujarat,380035,JOINT,PAN,SCDFH8296Z,Commercial,62,2026-05-03,2026-05-10,2026-05-10,Approved,REV002,Sunita Rao,Installation pending
+EB100343,Ahana Singh,Female,Pune,Maharashtra,411063,JOINT,VOTER_ID,MMS3008931,Commercial,30,2026-03-09,2026-03-12,2026-03-12,Approved,REV004,Priya Patel,Installation pending
+EB100344,Kavya Patel,Female,New Delhi,Delhi,110021,JOINT,VOTER_ID,SDA8677133,Residential,14,2026-07-20,,2026-07-22,Pending,REV004,Priya Patel,Documents verification in progress
+EB100345,Ananya Joshi,Female,Bengaluru,Karnataka,560086,INDIVIDUAL,PAN,XVGNF6204I,Residential,10,2026-04-26,2026-05-04,2026-05-04,Approved,REV005,Vikram Singh,Installation pending
+EB100346,Diya Sharma,Female,Kolkata,West Bengal,700027,JOINT,PASSPORT,V3669411,Residential,1,2026-03-27,2026-04-06,2026-04-06,Approved,REV003,Amit Sharma,Installation pending
+EB100347,Aarav Patel,Male,Ahmedabad,Gujarat,380048,JOINT,PAN,ERBSF4287K,Commercial,21,2026-01-23,,2026-01-26,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100348,Ananya Patel,Female,Pune,Maharashtra,411050,INDIVIDUAL,VOTER_ID,PIX5644948,Commercial,60,2026-02-12,,2026-02-15,Pending,REV004,Priya Patel,Documents verification in progress
+EB100349,Ishaan Banerjee,Male,Kolkata,West Bengal,700016,INDIVIDUAL,VOTER_ID,BHF0742761,Commercial,10,2026-04-24,,2026-04-27,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100350,Anika Reddy,Female,Pune,Maharashtra,411028,INDIVIDUAL,PAN,CGJFF8499G,Residential,9,2026-07-16,2026-07-25,2026-07-25,Approved,REV001,Ramesh Kumar,Installation pending
+EB100351,Krishna Banerjee,Male,Pune,Maharashtra,411052,INDIVIDUAL,PAN,VVDML9152A,Residential,8,2026-07-01,,2026-07-06,Rejected,REV003,Amit Sharma,KYC failed
+EB100352,Sai Sharma,Male,Kolkata,West Bengal,700051,INDIVIDUAL,VOTER_ID,BZU4501896,Residential,7,2026-03-07,2026-03-13,2026-03-13,Approved,REV004,Priya Patel,Installation pending
+EB100353,Aarav Singh,Male,New Delhi,Delhi,110059,JOINT,PAN,UYUED4764V,Residential,6,2026-06-20,2026-06-28,2026-07-04,Connection Released,REV002,Sunita Rao,Installation completed
+EB100354,Anika Joshi,Female,Kolkata,West Bengal,700044,JOINT,AADHAR,659266108573,Residential,15,2026-05-07,2026-05-14,2026-05-19,Connection Released,REV004,Priya Patel,Installation completed
+EB100355,Krishna Patel,Male,New Delhi,Delhi,110026,JOINT,VOTER_ID,QNJ9081081,Commercial,57,2026-01-25,,2026-01-29,Rejected,REV003,Amit Sharma,KYC failed
+EB100356,Kavya Verma,Female,Mumbai,Maharashtra,400024,JOINT,VOTER_ID,ZFM0164597,Commercial,38,2026-03-29,2026-04-04,2026-04-04,Approved,REV002,Sunita Rao,Installation pending
+EB100357,Shaurya Patel,Male,Pune,Maharashtra,411065,INDIVIDUAL,AADHAR,610277697499,Commercial,55,2026-03-19,2026-03-24,2026-03-27,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100358,Vivaan Sharma,Male,Bengaluru,Karnataka,560013,INDIVIDUAL,PASSPORT,U2368314,Commercial,23,2026-05-02,,2026-05-04,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100359,Aditya Mehta,Male,Kolkata,West Bengal,700072,JOINT,AADHAR,793349605016,Commercial,68,2026-07-08,,2026-07-09,Pending,REV004,Priya Patel,Documents verification in progress
+EB100360,Anika Nair,Female,Kolkata,West Bengal,700039,INDIVIDUAL,AADHAR,695814671795,Commercial,60,2026-01-06,2026-01-13,2026-01-13,Approved,REV002,Sunita Rao,Installation pending
+EB100361,Saanvi Reddy,Female,Bengaluru,Karnataka,560074,INDIVIDUAL,PAN,TWVOE4665Z,Commercial,25,2026-06-09,2026-06-16,2026-06-16,Approved,REV001,Ramesh Kumar,Installation pending
+EB100362,Ananya Kumar,Female,Bengaluru,Karnataka,560030,JOINT,AADHAR,674338005452,Residential,14,2026-05-09,2026-05-13,2026-05-17,Connection Released,REV004,Priya Patel,Installation completed
+EB100363,Shaurya Singh,Male,Pune,Maharashtra,411081,INDIVIDUAL,PASSPORT,I5508428,Residential,12,2026-01-13,,2026-01-18,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100364,Shaurya Das,Male,Pune,Maharashtra,411081,INDIVIDUAL,AADHAR,213524787125,Commercial,22,2026-02-01,2026-02-11,2026-02-11,Approved,REV004,Priya Patel,Installation pending
+EB100365,Vihaan Reddy,Male,Hyderabad,Telangana,500046,INDIVIDUAL,AADHAR,456532863266,Commercial,63,2026-05-13,,2026-05-14,Pending,REV004,Priya Patel,Documents verification in progress
+EB100366,Aarav Mehta,Male,Pune,Maharashtra,411020,JOINT,PAN,MYFNB6029B,Commercial,58,2026-04-13,,2026-04-16,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100367,Aadhya Patel,Female,New Delhi,Delhi,110099,JOINT,PASSPORT,U3899756,Residential,15,2026-03-19,2026-03-22,2026-03-28,Connection Released,REV003,Amit Sharma,Installation completed
+EB100368,Ananya Nair,Female,Chennai,Tamil Nadu,600037,INDIVIDUAL,PAN,QKYUF0089I,Residential,14,2026-07-18,,2026-07-21,Pending,REV004,Priya Patel,Documents verification in progress
+EB100369,Aarav Shah,Male,Chennai,Tamil Nadu,600090,JOINT,AADHAR,017490753998,Residential,6,2026-03-18,,2026-03-21,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100370,Reyansh Nair,Male,Bengaluru,Karnataka,560023,JOINT,VOTER_ID,YLO1266110,Commercial,21,2026-05-02,2026-05-12,2026-05-12,Approved,REV001,Ramesh Kumar,Installation pending
+EB100371,Aanya Joshi,Female,Ahmedabad,Gujarat,380043,JOINT,PASSPORT,O7622827,Commercial,21,2026-06-30,2026-07-06,2026-07-11,Connection Released,REV004,Priya Patel,Installation completed
+EB100372,Aditya Nair,Male,Hyderabad,Telangana,500025,JOINT,AADHAR,159408215454,Commercial,67,2026-01-08,2026-01-13,2026-01-13,Approved,REV005,Vikram Singh,Installation pending
+EB100373,Aadhya Patel,Female,Chennai,Tamil Nadu,600037,INDIVIDUAL,PASSPORT,A1851067,Commercial,62,2026-03-28,,2026-04-02,Rejected,REV005,Vikram Singh,KYC failed
+EB100374,Aditya Nair,Male,Kolkata,West Bengal,700067,JOINT,VOTER_ID,XKC9966365,Residential,11,2026-04-24,,2026-04-27,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100375,Aarav Das,Male,Chennai,Tamil Nadu,600081,INDIVIDUAL,AADHAR,398909837801,Residential,1,2026-03-12,2026-03-18,2026-03-18,Approved,REV005,Vikram Singh,Installation pending
+EB100376,Diya Nair,Female,Hyderabad,Telangana,500061,INDIVIDUAL,PASSPORT,A5626085,Commercial,37,2026-01-24,2026-01-28,2026-02-03,Connection Released,REV002,Sunita Rao,Installation completed
+EB100377,Ananya Kumar,Female,Chennai,Tamil Nadu,600021,INDIVIDUAL,PAN,NVFBT5200J,Commercial,17,2026-03-23,2026-04-01,2026-04-01,Approved,REV003,Amit Sharma,Installation pending
+EB100378,Prisha Verma,Female,Mumbai,Maharashtra,400035,INDIVIDUAL,VOTER_ID,PQY8614057,Commercial,13,2026-05-04,2026-05-13,2026-05-20,Connection Released,REV002,Sunita Rao,Installation completed
+EB100379,Arjun Nair,Male,Pune,Maharashtra,411041,INDIVIDUAL,PAN,SNOCU8325R,Residential,13,2026-03-04,,2026-03-09,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100380,Krishna Das,Male,Chennai,Tamil Nadu,600093,INDIVIDUAL,AADHAR,074946539840,Residential,12,2026-05-17,2026-05-24,2026-05-26,Connection Released,REV004,Priya Patel,Installation completed
+EB100381,Aditya Mehta,Male,Chennai,Tamil Nadu,600065,INDIVIDUAL,PAN,VKUIY7435K,Residential,8,2026-06-03,,2026-06-04,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100382,Shaurya Reddy,Male,Mumbai,Maharashtra,400011,INDIVIDUAL,PASSPORT,R7681180,Commercial,20,2026-04-01,,2026-04-05,Rejected,REV004,Priya Patel,KYC failed
+EB100383,Aarav Verma,Male,Kolkata,West Bengal,700057,INDIVIDUAL,PASSPORT,A3045319,Commercial,33,2026-03-01,,2026-03-05,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100384,Anika Mehta,Female,Bengaluru,Karnataka,560010,INDIVIDUAL,PASSPORT,D4987283,Residential,2,2026-05-31,2026-06-04,2026-06-04,Approved,REV002,Sunita Rao,Installation pending
+EB100385,Kavya Singh,Female,Chennai,Tamil Nadu,600034,INDIVIDUAL,PAN,VROAN0566I,Residential,11,2026-05-13,,2026-05-18,Rejected,REV003,Amit Sharma,KYC failed
+EB100386,Vihaan Sharma,Male,Chennai,Tamil Nadu,600063,JOINT,PAN,AMGKC9036C,Residential,4,2026-02-12,,2026-02-14,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100387,Aarav Reddy,Male,Ahmedabad,Gujarat,380013,JOINT,PAN,HDPHK0583C,Commercial,17,2026-06-10,,2026-06-12,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100388,Aarav Joshi,Male,Hyderabad,Telangana,500098,INDIVIDUAL,VOTER_ID,BZO0496110,Residential,5,2026-04-08,,2026-04-10,Rejected,REV005,Vikram Singh,KYC failed
+EB100389,Pari Das,Female,Mumbai,Maharashtra,400068,JOINT,PASSPORT,Z6991507,Commercial,29,2026-01-28,2026-01-31,2026-02-06,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100390,Shaurya Kumar,Male,Chennai,Tamil Nadu,600055,JOINT,PASSPORT,X9723200,Residential,5,2026-05-30,,2026-06-03,Rejected,REV003,Amit Sharma,KYC failed
+EB100391,Aditya Reddy,Male,Chennai,Tamil Nadu,600087,JOINT,PAN,LAQSV2038R,Residential,7,2026-03-30,2026-04-05,2026-04-05,Approved,REV002,Sunita Rao,Installation pending
+EB100392,Sai Singh,Male,Kolkata,West Bengal,700098,JOINT,PAN,SSKTJ6521O,Residential,8,2026-02-26,2026-03-04,2026-03-11,Connection Released,REV002,Sunita Rao,Installation completed
+EB100393,Kavya Singh,Female,Bengaluru,Karnataka,560071,JOINT,PASSPORT,G6205015,Residential,9,2026-01-30,2026-02-06,2026-02-06,Approved,REV004,Priya Patel,Installation pending
+EB100394,Shaurya Shah,Male,Mumbai,Maharashtra,400013,INDIVIDUAL,VOTER_ID,JFH4258323,Residential,3,2026-03-09,2026-03-12,2026-03-19,Connection Released,REV002,Sunita Rao,Installation completed
+EB100395,Diya Shah,Female,Bengaluru,Karnataka,560049,JOINT,VOTER_ID,LZL2896112,Residential,13,2026-02-18,2026-02-27,2026-02-27,Approved,REV003,Amit Sharma,Installation pending
+EB100396,Kavya Joshi,Female,Bengaluru,Karnataka,560015,INDIVIDUAL,PAN,ZEKHB4289P,Residential,12,2026-01-21,,2026-01-23,Rejected,REV002,Sunita Rao,KYC failed
+EB100397,Aanya Shah,Female,Kolkata,West Bengal,700076,JOINT,VOTER_ID,KWL8777496,Residential,4,2026-02-26,2026-03-08,2026-03-08,Approved,REV002,Sunita Rao,Installation pending
+EB100398,Pari Patel,Female,Ahmedabad,Gujarat,380058,INDIVIDUAL,PAN,IRCEY1478L,Residential,10,2026-01-11,,2026-01-15,Rejected,REV004,Priya Patel,KYC failed
+EB100399,Anika Joshi,Female,Ahmedabad,Gujarat,380057,JOINT,PAN,IMAFO3415C,Commercial,69,2026-05-12,2026-05-19,2026-05-22,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100400,Vivaan Shah,Male,Mumbai,Maharashtra,400079,INDIVIDUAL,PAN,GVKIJ4392Y,Commercial,6,2026-07-17,,2026-07-19,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100401,Prisha Das,Female,Mumbai,Maharashtra,400070,INDIVIDUAL,PASSPORT,H3373898,Commercial,64,2026-03-29,2026-04-06,2026-04-09,Connection Released,REV004,Priya Patel,Installation completed
+EB100402,Pari Reddy,Female,Kolkata,West Bengal,700081,INDIVIDUAL,PAN,ESEJX0755H,Commercial,59,2026-06-25,,2026-06-29,Rejected,REV003,Amit Sharma,KYC failed
+EB100403,Shaurya Sharma,Male,New Delhi,Delhi,110029,JOINT,PASSPORT,M3618637,Residential,6,2026-05-26,,2026-05-30,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100404,Vivaan Banerjee,Male,New Delhi,Delhi,110014,JOINT,AADHAR,231643348170,Commercial,71,2026-01-03,2026-01-11,2026-01-11,Approved,REV004,Priya Patel,Installation pending
+EB100405,Ananya Verma,Female,New Delhi,Delhi,110078,JOINT,PASSPORT,X1632346,Commercial,25,2026-06-04,,2026-06-07,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100406,Ahana Singh,Female,Mumbai,Maharashtra,400028,JOINT,AADHAR,693859777901,Commercial,63,2026-03-30,,2026-04-01,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100407,Reyansh Singh,Male,New Delhi,Delhi,110089,JOINT,PASSPORT,M2916032,Commercial,73,2026-03-16,2026-03-22,2026-03-27,Connection Released,REV004,Priya Patel,Installation completed
+EB100408,Sai Verma,Male,Pune,Maharashtra,411074,JOINT,PASSPORT,O2438070,Residential,11,2026-06-27,,2026-07-02,Rejected,REV003,Amit Sharma,KYC failed
+EB100409,Pari Joshi,Female,Mumbai,Maharashtra,400011,JOINT,AADHAR,257771183727,Commercial,25,2026-02-13,2026-02-17,2026-02-20,Connection Released,REV003,Amit Sharma,Installation completed
+EB100410,Ishaan Mehta,Male,Ahmedabad,Gujarat,380031,INDIVIDUAL,AADHAR,427523083708,Residential,7,2026-06-26,,2026-06-28,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100411,Aarav Joshi,Male,Bengaluru,Karnataka,560041,JOINT,VOTER_ID,GCA6005313,Residential,13,2026-06-20,2026-06-25,2026-06-25,Approved,REV001,Ramesh Kumar,Installation pending
+EB100412,Aanya Verma,Female,Hyderabad,Telangana,500051,INDIVIDUAL,VOTER_ID,RMN1331552,Residential,7,2026-06-17,,2026-06-18,Pending,REV004,Priya Patel,Documents verification in progress
+EB100413,Krishna Singh,Male,Pune,Maharashtra,411094,JOINT,PAN,BCGNJ9718Z,Residential,5,2026-01-25,,2026-01-28,Pending,REV004,Priya Patel,Documents verification in progress
+EB100414,Sai Kumar,Male,Hyderabad,Telangana,500095,JOINT,AADHAR,509976838903,Residential,10,2026-07-14,2026-07-21,2026-07-24,Connection Released,REV004,Priya Patel,Installation completed
+EB100415,Shaurya Verma,Male,Mumbai,Maharashtra,400027,JOINT,PASSPORT,J3263039,Commercial,47,2026-02-04,,2026-02-06,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100416,Ahana Sharma,Female,Bengaluru,Karnataka,560052,JOINT,VOTER_ID,GRB3396852,Commercial,5,2026-01-17,,2026-01-19,Rejected,REV002,Sunita Rao,KYC failed
+EB100417,Aditya Singh,Male,New Delhi,Delhi,110021,INDIVIDUAL,VOTER_ID,HQC6742336,Residential,10,2026-03-05,,2026-03-07,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100418,Pari Patel,Female,Kolkata,West Bengal,700020,JOINT,PASSPORT,M2776896,Residential,14,2026-05-04,2026-05-13,2026-05-18,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100419,Kavya Nair,Female,New Delhi,Delhi,110080,INDIVIDUAL,PAN,MOJOJ6897C,Commercial,22,2026-07-03,,2026-07-06,Rejected,REV002,Sunita Rao,KYC failed
+EB100420,Aarav Sharma,Male,Hyderabad,Telangana,500072,JOINT,PASSPORT,M5674916,Residential,15,2026-02-01,,2026-02-04,Rejected,REV002,Sunita Rao,KYC failed
+EB100421,Ahana Mehta,Female,Hyderabad,Telangana,500075,JOINT,PAN,WBUMN3370L,Residential,12,2026-06-20,2026-06-27,2026-06-27,Approved,REV005,Vikram Singh,Installation pending
+EB100422,Ananya Patel,Female,Bengaluru,Karnataka,560087,INDIVIDUAL,AADHAR,116691836264,Commercial,69,2026-05-17,,2026-05-21,Rejected,REV004,Priya Patel,KYC failed
+EB100423,Vivaan Banerjee,Male,Hyderabad,Telangana,500028,JOINT,VOTER_ID,XMW4027011,Commercial,72,2026-04-17,,2026-04-20,Pending,REV004,Priya Patel,Documents verification in progress
+EB100424,Aditya Shah,Male,New Delhi,Delhi,110027,INDIVIDUAL,PASSPORT,F8179323,Residential,12,2026-02-16,2026-02-23,2026-02-23,Approved,REV004,Priya Patel,Installation pending
+EB100425,Kavya Verma,Female,New Delhi,Delhi,110020,JOINT,AADHAR,614150937710,Residential,5,2026-07-12,2026-07-15,2026-07-17,Connection Released,REV002,Sunita Rao,Installation completed
+EB100426,Reyansh Das,Male,Chennai,Tamil Nadu,600072,JOINT,PAN,TNKLV5535V,Commercial,53,2026-06-06,2026-06-14,2026-06-18,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100427,Krishna Mehta,Male,Ahmedabad,Gujarat,380027,INDIVIDUAL,AADHAR,843579786305,Residential,11,2026-04-03,2026-04-11,2026-04-18,Connection Released,REV004,Priya Patel,Installation completed
+EB100428,Shaurya Reddy,Male,Ahmedabad,Gujarat,380088,INDIVIDUAL,PAN,NPVWD6493W,Residential,14,2026-05-14,2026-05-19,2026-05-24,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100429,Aanya Reddy,Female,New Delhi,Delhi,110067,INDIVIDUAL,PASSPORT,V8333211,Commercial,8,2026-02-11,,2026-02-13,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100430,Arjun Banerjee,Male,Kolkata,West Bengal,700095,INDIVIDUAL,VOTER_ID,RUX7153991,Commercial,53,2026-07-03,,2026-07-08,Rejected,REV002,Sunita Rao,KYC failed
+EB100431,Arjun Verma,Male,Chennai,Tamil Nadu,600021,INDIVIDUAL,AADHAR,593195256904,Residential,10,2026-05-18,2026-05-27,2026-05-27,Approved,REV004,Priya Patel,Installation pending
+EB100432,Saanvi Banerjee,Female,New Delhi,Delhi,110076,INDIVIDUAL,AADHAR,608752437729,Commercial,23,2026-07-11,2026-07-19,2026-07-23,Connection Released,REV005,Vikram Singh,Installation completed
+EB100433,Arjun Mehta,Male,Kolkata,West Bengal,700090,INDIVIDUAL,PASSPORT,J6052330,Residential,14,2026-05-05,,2026-05-09,Rejected,REV002,Sunita Rao,KYC failed
+EB100434,Ishaan Joshi,Male,Hyderabad,Telangana,500064,JOINT,PAN,YMMCQ4438M,Residential,3,2026-03-24,2026-03-31,2026-04-05,Connection Released,REV002,Sunita Rao,Installation completed
+EB100435,Krishna Mehta,Male,Kolkata,West Bengal,700047,INDIVIDUAL,VOTER_ID,GZX3059126,Commercial,26,2026-01-15,2026-01-23,2026-01-28,Connection Released,REV002,Sunita Rao,Installation completed
+EB100436,Vivaan Nair,Male,Hyderabad,Telangana,500085,JOINT,VOTER_ID,UXM3013674,Residential,11,2026-07-10,,2026-07-12,Rejected,REV004,Priya Patel,KYC failed
+EB100437,Ahana Banerjee,Female,Kolkata,West Bengal,700057,INDIVIDUAL,AADHAR,111783099974,Residential,13,2026-06-01,2026-06-10,2026-06-10,Approved,REV004,Priya Patel,Installation pending
+EB100438,Ahana Das,Female,New Delhi,Delhi,110022,JOINT,AADHAR,826068887189,Residential,13,2026-07-12,2026-07-16,2026-07-16,Approved,REV002,Sunita Rao,Installation pending
+EB100439,Aarav Nair,Male,Kolkata,West Bengal,700050,INDIVIDUAL,AADHAR,293218401184,Commercial,74,2026-02-13,,2026-02-15,Rejected,REV002,Sunita Rao,KYC failed
+EB100440,Aadhya Nair,Female,Chennai,Tamil Nadu,600094,JOINT,VOTER_ID,SPW5859883,Residential,11,2026-01-12,2026-01-15,2026-01-15,Approved,REV002,Sunita Rao,Installation pending
+EB100441,Arjun Singh,Male,New Delhi,Delhi,110087,INDIVIDUAL,PAN,IEXTN1844M,Residential,7,2026-04-27,2026-05-04,2026-05-11,Connection Released,REV004,Priya Patel,Installation completed
+EB100442,Ishaan Singh,Male,Pune,Maharashtra,411090,JOINT,VOTER_ID,WLS8926256,Commercial,8,2026-06-04,2026-06-08,2026-06-08,Approved,REV003,Amit Sharma,Installation pending
+EB100443,Ishaan Verma,Male,Ahmedabad,Gujarat,380018,JOINT,AADHAR,554234016361,Residential,3,2026-05-15,,2026-05-18,Pending,REV004,Priya Patel,Documents verification in progress
+EB100444,Ishaan Shah,Male,Chennai,Tamil Nadu,600080,JOINT,AADHAR,025625889679,Residential,5,2026-01-03,2026-01-08,2026-01-08,Approved,REV002,Sunita Rao,Installation pending
+EB100445,Kavya Mehta,Female,Chennai,Tamil Nadu,600016,JOINT,VOTER_ID,VTN7275784,Commercial,59,2026-05-14,2026-05-21,2026-05-21,Approved,REV001,Ramesh Kumar,Installation pending
+EB100446,Prisha Shah,Female,Pune,Maharashtra,411091,INDIVIDUAL,AADHAR,312901487068,Residential,8,2026-05-08,2026-05-17,2026-05-19,Connection Released,REV005,Vikram Singh,Installation completed
+EB100447,Aarav Mehta,Male,Ahmedabad,Gujarat,380099,JOINT,VOTER_ID,XVQ9097283,Residential,2,2026-04-04,2026-04-12,2026-04-12,Approved,REV001,Ramesh Kumar,Installation pending
+EB100448,Anika Joshi,Female,New Delhi,Delhi,110057,INDIVIDUAL,PAN,VHRYD4474I,Residential,1,2026-07-08,,2026-07-11,Rejected,REV003,Amit Sharma,KYC failed
+EB100449,Krishna Das,Male,Kolkata,West Bengal,700017,JOINT,AADHAR,975451052650,Residential,7,2026-05-06,2026-05-10,2026-05-10,Approved,REV005,Vikram Singh,Installation pending
+EB100450,Reyansh Verma,Male,Kolkata,West Bengal,700010,INDIVIDUAL,PAN,HPMLJ5628Z,Commercial,18,2026-04-23,,2026-04-26,Rejected,REV002,Sunita Rao,KYC failed
+EB100451,Prisha Sharma,Female,Hyderabad,Telangana,500035,INDIVIDUAL,VOTER_ID,JBE6650237,Commercial,20,2026-04-18,,2026-04-23,Rejected,REV002,Sunita Rao,KYC failed
+EB100452,Prisha Nair,Female,Ahmedabad,Gujarat,380026,INDIVIDUAL,AADHAR,022580305690,Commercial,66,2026-03-16,,2026-03-18,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100453,Pari Das,Female,New Delhi,Delhi,110075,INDIVIDUAL,VOTER_ID,IYD4363718,Residential,4,2026-06-01,2026-06-07,2026-06-07,Approved,REV001,Ramesh Kumar,Installation pending
+EB100454,Reyansh Sharma,Male,Chennai,Tamil Nadu,600034,INDIVIDUAL,PASSPORT,A9310668,Commercial,34,2026-02-26,,2026-02-28,Pending,REV004,Priya Patel,Documents verification in progress
+EB100455,Ishaan Joshi,Male,Mumbai,Maharashtra,400048,INDIVIDUAL,PAN,LILWN3502B,Residential,1,2026-06-19,,2026-06-20,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100456,Ahana Das,Female,Pune,Maharashtra,411065,INDIVIDUAL,PAN,PLKJD1082K,Commercial,51,2026-07-10,,2026-07-11,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100457,Shaurya Joshi,Male,Pune,Maharashtra,411023,INDIVIDUAL,AADHAR,093371189547,Residential,9,2026-07-04,2026-07-07,2026-07-07,Approved,REV002,Sunita Rao,Installation pending
+EB100458,Reyansh Nair,Male,Chennai,Tamil Nadu,600081,JOINT,PAN,OUWDN1768Q,Residential,3,2026-06-03,,2026-06-06,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100459,Aadhya Das,Female,Mumbai,Maharashtra,400098,INDIVIDUAL,PASSPORT,P8812786,Commercial,56,2026-06-05,,2026-06-06,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100460,Aditya Das,Male,Bengaluru,Karnataka,560085,INDIVIDUAL,PASSPORT,Q8443448,Residential,3,2026-02-27,2026-03-05,2026-03-09,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100461,Arjun Kumar,Male,Chennai,Tamil Nadu,600016,INDIVIDUAL,VOTER_ID,RDA5955184,Residential,7,2026-06-06,,2026-06-08,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100462,Sai Singh,Male,Chennai,Tamil Nadu,600032,JOINT,AADHAR,891649837354,Residential,10,2026-06-11,,2026-06-14,Rejected,REV004,Priya Patel,KYC failed
+EB100463,Reyansh Shah,Male,New Delhi,Delhi,110071,INDIVIDUAL,PASSPORT,F7223972,Commercial,7,2026-03-21,2026-03-26,2026-03-26,Approved,REV004,Priya Patel,Installation pending
+EB100464,Vivaan Kumar,Male,Pune,Maharashtra,411064,INDIVIDUAL,PASSPORT,U6182091,Commercial,54,2026-01-06,2026-01-09,2026-01-16,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100465,Vihaan Verma,Male,Chennai,Tamil Nadu,600028,INDIVIDUAL,AADHAR,185132797245,Commercial,24,2026-03-04,2026-03-11,2026-03-18,Connection Released,REV005,Vikram Singh,Installation completed
+EB100466,Aarav Sharma,Male,Pune,Maharashtra,411079,JOINT,AADHAR,862030366254,Residential,15,2026-06-25,,2026-06-27,Rejected,REV004,Priya Patel,KYC failed
+EB100467,Vivaan Singh,Male,Pune,Maharashtra,411046,JOINT,AADHAR,951510922685,Residential,11,2026-04-19,2026-04-26,2026-04-26,Approved,REV005,Vikram Singh,Installation pending
+EB100468,Saanvi Verma,Female,Chennai,Tamil Nadu,600073,JOINT,PAN,ZWZCZ0225E,Commercial,62,2026-07-04,,2026-07-06,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100469,Ahana Kumar,Female,Pune,Maharashtra,411051,INDIVIDUAL,VOTER_ID,YML5767695,Residential,13,2026-06-17,2026-06-26,2026-06-26,Approved,REV004,Priya Patel,Installation pending
+EB100470,Aanya Nair,Female,Kolkata,West Bengal,700078,INDIVIDUAL,PASSPORT,C9689313,Commercial,5,2026-02-22,2026-03-02,2026-03-08,Connection Released,REV004,Priya Patel,Installation completed
+EB100471,Vivaan Sharma,Male,Hyderabad,Telangana,500056,INDIVIDUAL,PAN,OERNH3302D,Residential,7,2026-07-07,2026-07-16,2026-07-20,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100472,Shaurya Verma,Male,Kolkata,West Bengal,700086,INDIVIDUAL,AADHAR,252131096227,Residential,12,2026-05-16,,2026-05-18,Pending,REV004,Priya Patel,Documents verification in progress
+EB100473,Anika Banerjee,Female,Mumbai,Maharashtra,400046,INDIVIDUAL,VOTER_ID,BUB9282066,Commercial,75,2026-07-02,,2026-07-05,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100474,Pari Joshi,Female,New Delhi,Delhi,110044,INDIVIDUAL,PASSPORT,E3690362,Residential,14,2026-06-27,,2026-07-02,Rejected,REV003,Amit Sharma,KYC failed
+EB100475,Prisha Kumar,Female,Mumbai,Maharashtra,400057,JOINT,VOTER_ID,IDD1595034,Residential,9,2026-01-28,2026-02-03,2026-02-09,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100476,Pari Nair,Female,Bengaluru,Karnataka,560091,INDIVIDUAL,VOTER_ID,ICS9097005,Residential,5,2026-01-03,,2026-01-05,Pending,REV004,Priya Patel,Documents verification in progress
+EB100477,Sai Joshi,Male,Hyderabad,Telangana,500026,INDIVIDUAL,PAN,NXQDQ2096P,Residential,5,2026-02-11,2026-02-21,2026-02-21,Approved,REV001,Ramesh Kumar,Installation pending
+EB100478,Vihaan Singh,Male,New Delhi,Delhi,110030,JOINT,PASSPORT,Z2545960,Commercial,35,2026-02-23,2026-02-28,2026-03-06,Connection Released,REV004,Priya Patel,Installation completed
+EB100479,Aarav Kumar,Male,Chennai,Tamil Nadu,600080,INDIVIDUAL,PASSPORT,D7524214,Commercial,50,2026-01-23,2026-01-28,2026-02-04,Connection Released,REV004,Priya Patel,Installation completed
+EB100480,Anika Patel,Female,Kolkata,West Bengal,700093,INDIVIDUAL,AADHAR,970546692758,Commercial,52,2026-01-22,,2026-01-27,Rejected,REV003,Amit Sharma,KYC failed
+EB100481,Shaurya Banerjee,Male,Mumbai,Maharashtra,400041,INDIVIDUAL,VOTER_ID,DJM2961367,Residential,6,2026-04-30,,2026-05-05,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100482,Aditya Mehta,Male,Pune,Maharashtra,411060,JOINT,VOTER_ID,MKC5597371,Commercial,63,2026-01-10,2026-01-20,2026-01-20,Approved,REV002,Sunita Rao,Installation pending
+EB100483,Sai Das,Male,Mumbai,Maharashtra,400086,JOINT,AADHAR,567303064421,Residential,2,2026-03-12,,2026-03-14,Rejected,REV003,Amit Sharma,KYC failed
+EB100484,Prisha Nair,Female,Bengaluru,Karnataka,560095,JOINT,VOTER_ID,BCN5423567,Commercial,73,2026-06-26,2026-07-05,2026-07-05,Approved,REV003,Amit Sharma,Installation pending
+EB100485,Aadhya Nair,Female,Bengaluru,Karnataka,560019,INDIVIDUAL,PAN,VXXXX5027E,Commercial,45,2026-01-30,,2026-02-03,Rejected,REV005,Vikram Singh,KYC failed
+EB100486,Krishna Kumar,Male,Kolkata,West Bengal,700091,INDIVIDUAL,AADHAR,336829635339,Residential,6,2026-04-04,2026-04-11,2026-04-15,Connection Released,REV005,Vikram Singh,Installation completed
+EB100487,Krishna Banerjee,Male,Kolkata,West Bengal,700062,JOINT,PAN,LRNQY5127N,Commercial,27,2026-05-22,2026-05-31,2026-05-31,Approved,REV004,Priya Patel,Installation pending
+EB100488,Prisha Banerjee,Female,Chennai,Tamil Nadu,600099,INDIVIDUAL,AADHAR,110961798178,Residential,11,2026-03-16,,2026-03-19,Rejected,REV002,Sunita Rao,KYC failed
+EB100489,Aanya Joshi,Female,Pune,Maharashtra,411035,JOINT,AADHAR,576605384444,Commercial,35,2026-01-02,,2026-01-04,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100490,Aditya Shah,Male,Hyderabad,Telangana,500052,INDIVIDUAL,PASSPORT,H8639609,Commercial,21,2026-06-12,,2026-06-15,Rejected,REV004,Priya Patel,KYC failed
+EB100491,Aanya Kumar,Female,Ahmedabad,Gujarat,380039,INDIVIDUAL,VOTER_ID,QDU9648253,Residential,2,2026-01-07,,2026-01-09,Rejected,REV005,Vikram Singh,KYC failed
+EB100492,Aarav Das,Male,Pune,Maharashtra,411083,JOINT,AADHAR,275233438364,Residential,5,2026-01-22,2026-01-25,2026-01-25,Approved,REV005,Vikram Singh,Installation pending
+EB100493,Vivaan Reddy,Male,Pune,Maharashtra,411023,INDIVIDUAL,PAN,IFCCP5361P,Residential,7,2026-01-19,,2026-01-21,Rejected,REV002,Sunita Rao,KYC failed
+EB100494,Prisha Shah,Female,Kolkata,West Bengal,700030,INDIVIDUAL,PAN,AFVSU9015L,Commercial,74,2026-01-02,2026-01-09,2026-01-09,Approved,REV001,Ramesh Kumar,Installation pending
+EB100495,Shaurya Sharma,Male,Mumbai,Maharashtra,400076,INDIVIDUAL,VOTER_ID,LDG0523124,Commercial,66,2026-02-21,2026-03-01,2026-03-08,Connection Released,REV005,Vikram Singh,Installation completed
+EB100496,Anika Mehta,Female,Kolkata,West Bengal,700065,JOINT,VOTER_ID,IFG4619942,Residential,12,2026-05-05,,2026-05-10,Rejected,REV004,Priya Patel,KYC failed
+EB100497,Saanvi Das,Female,Pune,Maharashtra,411087,JOINT,PASSPORT,G9551720,Commercial,57,2026-03-17,,2026-03-19,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100498,Aditya Shah,Male,Ahmedabad,Gujarat,380033,JOINT,VOTER_ID,CGV5525105,Residential,12,2026-03-26,2026-04-05,2026-04-05,Approved,REV005,Vikram Singh,Installation pending
+EB100499,Pari Nair,Female,Pune,Maharashtra,411059,JOINT,VOTER_ID,QGD8491966,Commercial,45,2026-02-20,2026-02-23,2026-02-23,Approved,REV004,Priya Patel,Installation pending
+EB100500,Aadhya Patel,Female,Ahmedabad,Gujarat,380025,INDIVIDUAL,PASSPORT,F9596390,Commercial,7,2026-06-14,2026-06-24,2026-06-28,Connection Released,REV002,Sunita Rao,Installation completed
+EB100501,Aadhya Nair,Female,Mumbai,Maharashtra,400053,INDIVIDUAL,AADHAR,716445561857,Residential,7,2026-03-18,,2026-03-23,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100502,Kavya Verma,Female,Mumbai,Maharashtra,400038,INDIVIDUAL,AADHAR,215632135800,Commercial,10,2026-01-29,2026-02-05,2026-02-07,Connection Released,REV003,Amit Sharma,Installation completed
+EB100503,Kavya Joshi,Female,Chennai,Tamil Nadu,600099,INDIVIDUAL,VOTER_ID,SOD2529671,Residential,10,2026-05-03,,2026-05-07,Rejected,REV003,Amit Sharma,KYC failed
+EB100504,Pari Verma,Female,Chennai,Tamil Nadu,600047,INDIVIDUAL,PAN,RHVUX3117B,Residential,1,2026-06-21,2026-07-01,2026-07-01,Approved,REV004,Priya Patel,Installation pending
+EB100505,Krishna Verma,Male,Hyderabad,Telangana,500036,JOINT,PAN,WOUEQ1235M,Commercial,70,2026-02-21,,2026-02-24,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100506,Prisha Kumar,Female,Chennai,Tamil Nadu,600083,INDIVIDUAL,VOTER_ID,ODX1307240,Commercial,72,2026-04-26,,2026-04-28,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100507,Sai Joshi,Male,Bengaluru,Karnataka,560029,JOINT,PASSPORT,Q5074510,Commercial,59,2026-02-19,,2026-02-20,Pending,REV004,Priya Patel,Documents verification in progress
+EB100508,Shaurya Patel,Male,Kolkata,West Bengal,700076,JOINT,AADHAR,031310094318,Residential,5,2026-02-27,,2026-03-04,Rejected,REV004,Priya Patel,KYC failed
+EB100509,Vihaan Mehta,Male,Chennai,Tamil Nadu,600073,INDIVIDUAL,VOTER_ID,ZGL4940128,Commercial,44,2026-06-26,2026-07-01,2026-07-01,Approved,REV003,Amit Sharma,Installation pending
+EB100510,Aditya Kumar,Male,Hyderabad,Telangana,500068,INDIVIDUAL,AADHAR,765024120957,Residential,8,2026-03-05,,2026-03-07,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100511,Shaurya Banerjee,Male,Chennai,Tamil Nadu,600039,INDIVIDUAL,VOTER_ID,YDD4577584,Commercial,37,2026-04-04,,2026-04-06,Rejected,REV003,Amit Sharma,KYC failed
+EB100512,Saanvi Nair,Female,Kolkata,West Bengal,700024,JOINT,AADHAR,263257039653,Residential,4,2026-04-07,2026-04-14,2026-04-21,Connection Released,REV005,Vikram Singh,Installation completed
+EB100513,Aanya Kumar,Female,Chennai,Tamil Nadu,600096,JOINT,PAN,MSNIJ3098W,Commercial,20,2026-04-21,,2026-04-25,Rejected,REV003,Amit Sharma,KYC failed
+EB100514,Aarav Reddy,Male,New Delhi,Delhi,110069,INDIVIDUAL,PAN,TRVFJ7414A,Commercial,10,2026-02-25,,2026-02-28,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100515,Krishna Patel,Male,Mumbai,Maharashtra,400065,JOINT,AADHAR,042548821423,Commercial,15,2026-03-16,2026-03-19,2026-03-19,Approved,REV004,Priya Patel,Installation pending
+EB100516,Pari Banerjee,Female,Ahmedabad,Gujarat,380064,JOINT,AADHAR,449429659234,Residential,7,2026-05-22,2026-05-29,2026-05-29,Approved,REV003,Amit Sharma,Installation pending
+EB100517,Arjun Das,Male,Kolkata,West Bengal,700079,INDIVIDUAL,PASSPORT,Z6128758,Commercial,64,2026-04-01,,2026-04-06,Rejected,REV004,Priya Patel,KYC failed
+EB100518,Anika Sharma,Female,Mumbai,Maharashtra,400063,INDIVIDUAL,VOTER_ID,TJZ3985298,Commercial,11,2026-07-13,,2026-07-16,Rejected,REV004,Priya Patel,KYC failed
+EB100519,Krishna Nair,Male,Kolkata,West Bengal,700016,INDIVIDUAL,AADHAR,415914975019,Residential,12,2026-02-22,2026-03-04,2026-03-04,Approved,REV002,Sunita Rao,Installation pending
+EB100520,Aditya Patel,Male,Chennai,Tamil Nadu,600010,JOINT,VOTER_ID,DCA2918133,Residential,8,2026-01-07,,2026-01-12,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100521,Arjun Joshi,Male,Kolkata,West Bengal,700033,INDIVIDUAL,PAN,TVOVT1620F,Residential,14,2026-07-10,2026-07-15,2026-07-15,Approved,REV005,Vikram Singh,Installation pending
+EB100522,Krishna Reddy,Male,Chennai,Tamil Nadu,600047,INDIVIDUAL,PASSPORT,L4661766,Residential,1,2026-03-14,,2026-03-16,Rejected,REV005,Vikram Singh,KYC failed
+EB100523,Aadhya Das,Female,Chennai,Tamil Nadu,600014,JOINT,AADHAR,527740258835,Commercial,70,2026-01-17,2026-01-22,2026-01-22,Approved,REV003,Amit Sharma,Installation pending
+EB100524,Anika Mehta,Female,New Delhi,Delhi,110045,JOINT,PASSPORT,C7679298,Commercial,21,2026-06-28,,2026-07-01,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100525,Kavya Das,Female,Ahmedabad,Gujarat,380018,INDIVIDUAL,AADHAR,231177533126,Commercial,13,2026-01-16,,2026-01-17,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100526,Krishna Shah,Male,Mumbai,Maharashtra,400032,JOINT,AADHAR,762983347743,Residential,12,2026-02-11,,2026-02-14,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100527,Vivaan Singh,Male,Mumbai,Maharashtra,400027,INDIVIDUAL,PAN,YNSRC5287G,Residential,10,2026-05-02,,2026-05-04,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100528,Vivaan Reddy,Male,Ahmedabad,Gujarat,380090,JOINT,AADHAR,912841173098,Commercial,7,2026-02-27,,2026-03-01,Pending,REV004,Priya Patel,Documents verification in progress
+EB100529,Diya Kumar,Female,Chennai,Tamil Nadu,600019,INDIVIDUAL,PAN,MTBRW1974U,Residential,1,2026-03-28,,2026-04-01,Rejected,REV002,Sunita Rao,KYC failed
+EB100530,Aadhya Kumar,Female,Bengaluru,Karnataka,560080,JOINT,AADHAR,371990516991,Commercial,21,2026-03-11,2026-03-15,2026-03-17,Connection Released,REV004,Priya Patel,Installation completed
+EB100531,Sai Joshi,Male,Kolkata,West Bengal,700048,INDIVIDUAL,AADHAR,003896087066,Residential,7,2026-06-29,,2026-07-02,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100532,Diya Das,Female,Hyderabad,Telangana,500055,INDIVIDUAL,PAN,NBHHC9036X,Residential,13,2026-01-04,2026-01-07,2026-01-07,Approved,REV001,Ramesh Kumar,Installation pending
+EB100533,Aditya Reddy,Male,New Delhi,Delhi,110046,INDIVIDUAL,PAN,LTUHJ2967V,Residential,11,2026-01-20,2026-01-27,2026-02-02,Connection Released,REV002,Sunita Rao,Installation completed
+EB100534,Saanvi Singh,Female,Kolkata,West Bengal,700048,JOINT,PAN,UHQIK8810L,Commercial,67,2026-03-13,2026-03-19,2026-03-22,Connection Released,REV005,Vikram Singh,Installation completed
+EB100535,Arjun Mehta,Male,Bengaluru,Karnataka,560025,JOINT,VOTER_ID,BHW7710704,Commercial,54,2026-03-18,2026-03-21,2026-03-25,Connection Released,REV005,Vikram Singh,Installation completed
+EB100536,Anika Sharma,Female,Ahmedabad,Gujarat,380059,JOINT,AADHAR,336268040850,Commercial,38,2026-07-12,2026-07-15,2026-07-15,Approved,REV003,Amit Sharma,Installation pending
+EB100537,Prisha Mehta,Female,Mumbai,Maharashtra,400023,JOINT,PAN,RONSX9842M,Commercial,35,2026-02-03,2026-02-10,2026-02-17,Connection Released,REV003,Amit Sharma,Installation completed
+EB100538,Vihaan Nair,Male,Chennai,Tamil Nadu,600053,JOINT,AADHAR,945449014954,Residential,8,2026-04-29,2026-05-09,2026-05-11,Connection Released,REV004,Priya Patel,Installation completed
+EB100539,Sai Reddy,Male,Bengaluru,Karnataka,560062,INDIVIDUAL,AADHAR,498517244472,Residential,11,2026-02-14,2026-02-17,2026-02-17,Approved,REV002,Sunita Rao,Installation pending
+EB100540,Aarav Kumar,Male,Kolkata,West Bengal,700084,JOINT,AADHAR,830440580935,Residential,2,2026-05-10,,2026-05-12,Rejected,REV005,Vikram Singh,KYC failed
+EB100541,Vihaan Singh,Male,Hyderabad,Telangana,500083,JOINT,PASSPORT,C6420595,Commercial,57,2026-06-16,,2026-06-18,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100542,Aditya Shah,Male,Mumbai,Maharashtra,400047,INDIVIDUAL,AADHAR,193588953690,Residential,7,2026-07-15,2026-07-19,2026-07-22,Connection Released,REV005,Vikram Singh,Installation completed
+EB100543,Aanya Mehta,Female,Pune,Maharashtra,411077,INDIVIDUAL,PASSPORT,V8875439,Commercial,36,2026-03-26,2026-04-03,2026-04-03,Approved,REV002,Sunita Rao,Installation pending
+EB100544,Saanvi Mehta,Female,Pune,Maharashtra,411098,INDIVIDUAL,PASSPORT,X6515881,Commercial,66,2026-06-04,2026-06-14,2026-06-14,Approved,REV004,Priya Patel,Installation pending
+EB100545,Shaurya Kumar,Male,Bengaluru,Karnataka,560062,INDIVIDUAL,PAN,ZJKKD1668E,Commercial,30,2026-02-16,,2026-02-18,Rejected,REV002,Sunita Rao,KYC failed
+EB100546,Reyansh Patel,Male,Kolkata,West Bengal,700022,INDIVIDUAL,AADHAR,602128866526,Residential,12,2026-03-17,2026-03-25,2026-03-29,Connection Released,REV005,Vikram Singh,Installation completed
+EB100547,Aarav Verma,Male,Hyderabad,Telangana,500067,JOINT,PASSPORT,X6472298,Residential,3,2026-01-02,,2026-01-05,Pending,REV004,Priya Patel,Documents verification in progress
+EB100548,Saanvi Reddy,Female,New Delhi,Delhi,110075,JOINT,AADHAR,347509889864,Commercial,54,2026-03-23,2026-03-28,2026-03-28,Approved,REV001,Ramesh Kumar,Installation pending
+EB100549,Reyansh Nair,Male,Chennai,Tamil Nadu,600083,JOINT,AADHAR,542144773244,Residential,15,2026-03-01,,2026-03-02,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100550,Ishaan Nair,Male,New Delhi,Delhi,110013,INDIVIDUAL,VOTER_ID,APA5349678,Residential,14,2026-04-27,,2026-04-28,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100551,Prisha Reddy,Female,Chennai,Tamil Nadu,600021,INDIVIDUAL,PAN,XVDLZ1315F,Commercial,40,2026-04-27,2026-05-05,2026-05-07,Connection Released,REV004,Priya Patel,Installation completed
+EB100552,Ishaan Shah,Male,Bengaluru,Karnataka,560081,INDIVIDUAL,AADHAR,329633472727,Commercial,21,2026-02-20,2026-02-26,2026-02-28,Connection Released,REV004,Priya Patel,Installation completed
+EB100553,Krishna Nair,Male,Bengaluru,Karnataka,560032,INDIVIDUAL,PASSPORT,W4969357,Residential,15,2026-03-18,2026-03-25,2026-03-25,Approved,REV004,Priya Patel,Installation pending
+EB100554,Prisha Das,Female,Hyderabad,Telangana,500079,JOINT,PAN,DHDYY4675H,Commercial,19,2026-02-15,,2026-02-19,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100555,Prisha Mehta,Female,New Delhi,Delhi,110071,JOINT,PASSPORT,V3044836,Residential,9,2026-07-17,,2026-07-19,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100556,Prisha Reddy,Female,Ahmedabad,Gujarat,380061,JOINT,AADHAR,473504763928,Residential,13,2026-06-10,2026-06-18,2026-06-21,Connection Released,REV005,Vikram Singh,Installation completed
+EB100557,Aarav Joshi,Male,Pune,Maharashtra,411052,JOINT,AADHAR,083583286342,Commercial,47,2026-04-16,2026-04-22,2026-04-22,Approved,REV001,Ramesh Kumar,Installation pending
+EB100558,Aarav Nair,Male,Pune,Maharashtra,411074,JOINT,PASSPORT,B2440330,Commercial,20,2026-07-20,,2026-07-25,Rejected,REV002,Sunita Rao,KYC failed
+EB100559,Diya Verma,Female,Pune,Maharashtra,411074,JOINT,AADHAR,089219639456,Residential,5,2026-03-12,,2026-03-15,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100560,Kavya Reddy,Female,Ahmedabad,Gujarat,380047,JOINT,AADHAR,368474883607,Commercial,52,2026-07-15,2026-07-25,2026-07-28,Connection Released,REV005,Vikram Singh,Installation completed
+EB100561,Reyansh Singh,Male,Kolkata,West Bengal,700057,JOINT,AADHAR,452118237931,Residential,7,2026-06-07,,2026-06-10,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100562,Ahana Joshi,Female,Chennai,Tamil Nadu,600053,INDIVIDUAL,AADHAR,599604387875,Residential,6,2026-04-29,,2026-05-01,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100563,Diya Joshi,Female,New Delhi,Delhi,110011,INDIVIDUAL,AADHAR,237106728728,Commercial,56,2026-01-03,,2026-01-04,Pending,REV004,Priya Patel,Documents verification in progress
+EB100564,Ahana Nair,Female,Hyderabad,Telangana,500088,JOINT,VOTER_ID,EJQ3958947,Commercial,31,2026-03-26,2026-03-31,2026-03-31,Approved,REV005,Vikram Singh,Installation pending
+EB100565,Aadhya Shah,Female,Ahmedabad,Gujarat,380032,INDIVIDUAL,PASSPORT,C0433187,Commercial,17,2026-01-16,,2026-01-19,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100566,Aanya Singh,Female,Hyderabad,Telangana,500090,INDIVIDUAL,VOTER_ID,IJN9459648,Residential,2,2026-06-01,2026-06-05,2026-06-05,Approved,REV002,Sunita Rao,Installation pending
+EB100567,Ananya Patel,Female,Pune,Maharashtra,411026,JOINT,PAN,SYSTI9732A,Residential,4,2026-01-24,2026-01-29,2026-01-29,Approved,REV002,Sunita Rao,Installation pending
+EB100568,Aadhya Shah,Female,Pune,Maharashtra,411016,INDIVIDUAL,PASSPORT,N7548138,Commercial,53,2026-07-18,,2026-07-23,Rejected,REV003,Amit Sharma,KYC failed
+EB100569,Aanya Shah,Female,Pune,Maharashtra,411087,INDIVIDUAL,VOTER_ID,UIW2687741,Commercial,49,2026-02-15,2026-02-23,2026-02-28,Connection Released,REV003,Amit Sharma,Installation completed
+EB100570,Pari Das,Female,Bengaluru,Karnataka,560058,JOINT,VOTER_ID,XAG7583094,Commercial,17,2026-04-05,,2026-04-08,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100571,Aadhya Banerjee,Female,Chennai,Tamil Nadu,600092,JOINT,PASSPORT,B4409079,Commercial,67,2026-02-14,,2026-02-16,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100572,Aadhya Das,Female,New Delhi,Delhi,110032,INDIVIDUAL,AADHAR,610705184390,Commercial,45,2026-07-01,2026-07-09,2026-07-09,Approved,REV005,Vikram Singh,Installation pending
+EB100573,Reyansh Joshi,Male,Mumbai,Maharashtra,400018,INDIVIDUAL,VOTER_ID,XIC2704938,Commercial,27,2026-06-12,2026-06-19,2026-06-23,Connection Released,REV005,Vikram Singh,Installation completed
+EB100574,Diya Shah,Female,Kolkata,West Bengal,700082,INDIVIDUAL,PASSPORT,C1121259,Residential,13,2026-02-13,2026-02-19,2026-02-26,Connection Released,REV003,Amit Sharma,Installation completed
+EB100575,Diya Mehta,Female,Bengaluru,Karnataka,560049,INDIVIDUAL,VOTER_ID,JBM4242956,Residential,14,2026-02-18,,2026-02-19,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100576,Ahana Mehta,Female,Kolkata,West Bengal,700043,INDIVIDUAL,PASSPORT,L9558720,Commercial,24,2026-05-18,2026-05-27,2026-05-27,Approved,REV003,Amit Sharma,Installation pending
+EB100577,Pari Shah,Female,Chennai,Tamil Nadu,600021,INDIVIDUAL,PAN,GOIBD8272O,Commercial,52,2026-05-25,,2026-05-27,Rejected,REV003,Amit Sharma,KYC failed
+EB100578,Sai Sharma,Male,New Delhi,Delhi,110063,JOINT,PAN,KUDFL4278F,Residential,8,2026-06-07,,2026-06-12,Rejected,REV004,Priya Patel,KYC failed
+EB100579,Pari Patel,Female,Hyderabad,Telangana,500086,JOINT,PASSPORT,V6403816,Commercial,39,2026-05-28,,2026-05-30,Rejected,REV002,Sunita Rao,KYC failed
+EB100580,Arjun Das,Male,Bengaluru,Karnataka,560082,INDIVIDUAL,VOTER_ID,VKZ0142576,Residential,8,2026-01-01,2026-01-07,2026-01-07,Approved,REV002,Sunita Rao,Installation pending
+EB100581,Ahana Verma,Female,New Delhi,Delhi,110040,INDIVIDUAL,PASSPORT,C3285072,Commercial,17,2026-05-01,,2026-05-04,Rejected,REV004,Priya Patel,KYC failed
+EB100582,Anika Mehta,Female,Bengaluru,Karnataka,560022,JOINT,VOTER_ID,KYE6546968,Residential,6,2026-05-06,2026-05-12,2026-05-18,Connection Released,REV002,Sunita Rao,Installation completed
+EB100583,Sai Shah,Male,Hyderabad,Telangana,500074,INDIVIDUAL,PASSPORT,C3273034,Commercial,16,2026-03-28,,2026-03-31,Rejected,REV004,Priya Patel,KYC failed
+EB100584,Arjun Patel,Male,Ahmedabad,Gujarat,380096,JOINT,AADHAR,462268171516,Residential,3,2026-03-23,2026-04-01,2026-04-01,Approved,REV004,Priya Patel,Installation pending
+EB100585,Krishna Banerjee,Male,Ahmedabad,Gujarat,380064,INDIVIDUAL,PAN,NIXUD9785Y,Commercial,47,2026-05-17,,2026-05-18,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100586,Aanya Joshi,Female,Pune,Maharashtra,411029,INDIVIDUAL,PAN,WSIGQ9760O,Commercial,10,2026-02-01,,2026-02-06,Rejected,REV003,Amit Sharma,KYC failed
+EB100587,Shaurya Banerjee,Male,Hyderabad,Telangana,500042,JOINT,PAN,VJYAR4245N,Residential,8,2026-03-25,,2026-03-28,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100588,Sai Mehta,Male,Mumbai,Maharashtra,400078,JOINT,VOTER_ID,FCR1227645,Commercial,36,2026-07-07,,2026-07-09,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100589,Saanvi Sharma,Female,New Delhi,Delhi,110087,INDIVIDUAL,PASSPORT,Q1546602,Commercial,15,2026-04-21,2026-04-27,2026-05-03,Connection Released,REV003,Amit Sharma,Installation completed
+EB100590,Kavya Nair,Female,Bengaluru,Karnataka,560098,INDIVIDUAL,PAN,SPGYN4248V,Residential,10,2026-04-13,2026-04-20,2026-04-20,Approved,REV003,Amit Sharma,Installation pending
+EB100591,Reyansh Singh,Male,Mumbai,Maharashtra,400063,INDIVIDUAL,PAN,IOTZU5133A,Commercial,33,2026-01-17,,2026-01-20,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100592,Kavya Joshi,Female,Hyderabad,Telangana,500079,JOINT,PASSPORT,R0555572,Commercial,68,2026-02-23,2026-03-04,2026-03-04,Approved,REV003,Amit Sharma,Installation pending
+EB100593,Aadhya Banerjee,Female,Pune,Maharashtra,411090,JOINT,PAN,CGXQL4457V,Commercial,8,2026-02-09,2026-02-17,2026-02-17,Approved,REV005,Vikram Singh,Installation pending
+EB100594,Prisha Sharma,Female,Chennai,Tamil Nadu,600081,JOINT,VOTER_ID,MRE6911633,Residential,10,2026-03-16,2026-03-21,2026-03-21,Approved,REV004,Priya Patel,Installation pending
+EB100595,Saanvi Singh,Female,Ahmedabad,Gujarat,380086,JOINT,PAN,YLUDV5888M,Residential,14,2026-04-14,,2026-04-19,Rejected,REV003,Amit Sharma,KYC failed
+EB100596,Ananya Kumar,Female,Ahmedabad,Gujarat,380046,INDIVIDUAL,PAN,YOUFV1696N,Commercial,29,2026-06-12,2026-06-18,2026-06-21,Connection Released,REV005,Vikram Singh,Installation completed
+EB100597,Shaurya Das,Male,Ahmedabad,Gujarat,380012,JOINT,VOTER_ID,FSU7150968,Residential,14,2026-02-11,,2026-02-15,Rejected,REV002,Sunita Rao,KYC failed
+EB100598,Krishna Mehta,Male,Bengaluru,Karnataka,560051,INDIVIDUAL,PAN,CAGSO7397H,Residential,8,2026-05-09,2026-05-17,2026-05-20,Connection Released,REV002,Sunita Rao,Installation completed
+EB100599,Diya Sharma,Female,Mumbai,Maharashtra,400097,JOINT,PASSPORT,M1648198,Residential,8,2026-05-04,2026-05-11,2026-05-16,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100600,Prisha Mehta,Female,Kolkata,West Bengal,700064,INDIVIDUAL,AADHAR,249125652373,Commercial,17,2026-03-26,2026-04-05,2026-04-12,Connection Released,REV004,Priya Patel,Installation completed
+EB100601,Arjun Shah,Male,Chennai,Tamil Nadu,600098,JOINT,PAN,ZOWIS4902E,Commercial,8,2026-02-26,,2026-03-01,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100602,Ahana Mehta,Female,New Delhi,Delhi,110082,JOINT,PASSPORT,W7422294,Commercial,37,2026-06-13,2026-06-16,2026-06-16,Approved,REV002,Sunita Rao,Installation pending
+EB100603,Ananya Das,Female,Mumbai,Maharashtra,400043,JOINT,PASSPORT,P9252985,Commercial,53,2026-05-05,2026-05-15,2026-05-15,Approved,REV002,Sunita Rao,Installation pending
+EB100604,Prisha Sharma,Female,Pune,Maharashtra,411053,INDIVIDUAL,PAN,GHEIT1357O,Residential,14,2026-07-11,2026-07-17,2026-07-17,Approved,REV003,Amit Sharma,Installation pending
+EB100605,Reyansh Banerjee,Male,Pune,Maharashtra,411052,INDIVIDUAL,PAN,RRXRC0798H,Residential,5,2026-07-09,2026-07-15,2026-07-15,Approved,REV002,Sunita Rao,Installation pending
+EB100606,Ananya Sharma,Female,Chennai,Tamil Nadu,600080,JOINT,AADHAR,312840333997,Commercial,17,2026-05-18,2026-05-26,2026-06-02,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100607,Krishna Verma,Male,Kolkata,West Bengal,700020,JOINT,VOTER_ID,DRS3974909,Commercial,19,2026-07-04,,2026-07-07,Rejected,REV005,Vikram Singh,KYC failed
+EB100608,Aadhya Patel,Female,Ahmedabad,Gujarat,380086,JOINT,PASSPORT,U2587844,Commercial,73,2026-03-05,,2026-03-07,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100609,Anika Verma,Female,New Delhi,Delhi,110072,INDIVIDUAL,PAN,QPPFF1641O,Commercial,73,2026-02-16,2026-02-20,2026-02-20,Approved,REV002,Sunita Rao,Installation pending
+EB100610,Arjun Nair,Male,Chennai,Tamil Nadu,600050,JOINT,AADHAR,493925236229,Residential,6,2026-05-13,,2026-05-18,Rejected,REV003,Amit Sharma,KYC failed
+EB100611,Arjun Reddy,Male,Chennai,Tamil Nadu,600057,INDIVIDUAL,PAN,KXLXK7469M,Commercial,5,2026-07-15,,2026-07-17,Rejected,REV004,Priya Patel,KYC failed
+EB100612,Ananya Reddy,Female,Chennai,Tamil Nadu,600012,INDIVIDUAL,VOTER_ID,VWI4505665,Residential,13,2026-02-25,,2026-03-01,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100613,Vihaan Kumar,Male,Hyderabad,Telangana,500071,JOINT,AADHAR,673499601054,Commercial,61,2026-03-14,2026-03-24,2026-03-27,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100614,Prisha Kumar,Female,New Delhi,Delhi,110085,JOINT,VOTER_ID,RCO3598488,Commercial,7,2026-02-05,2026-02-13,2026-02-17,Connection Released,REV004,Priya Patel,Installation completed
+EB100615,Aditya Shah,Male,Kolkata,West Bengal,700039,JOINT,PAN,KGVWI4902D,Commercial,59,2026-04-12,,2026-04-14,Rejected,REV005,Vikram Singh,KYC failed
+EB100616,Ishaan Shah,Male,Mumbai,Maharashtra,400082,JOINT,AADHAR,858749511918,Residential,9,2026-02-10,2026-02-20,2026-02-26,Connection Released,REV002,Sunita Rao,Installation completed
+EB100617,Reyansh Patel,Male,Kolkata,West Bengal,700067,INDIVIDUAL,PAN,CFUSK7860M,Commercial,5,2026-06-09,,2026-06-11,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100618,Sai Joshi,Male,New Delhi,Delhi,110043,INDIVIDUAL,PAN,ROUVG9592G,Residential,4,2026-03-20,2026-03-24,2026-03-24,Approved,REV001,Ramesh Kumar,Installation pending
+EB100619,Aditya Nair,Male,Hyderabad,Telangana,500018,JOINT,PAN,HVGGJ2643G,Commercial,8,2026-02-05,,2026-02-07,Rejected,REV004,Priya Patel,KYC failed
+EB100620,Krishna Mehta,Male,Bengaluru,Karnataka,560058,INDIVIDUAL,PASSPORT,O6336911,Residential,9,2026-05-29,2026-06-03,2026-06-06,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100621,Kavya Shah,Female,Hyderabad,Telangana,500063,INDIVIDUAL,VOTER_ID,CZQ5748170,Residential,7,2026-04-18,,2026-04-20,Rejected,REV003,Amit Sharma,KYC failed
+EB100622,Ahana Verma,Female,Ahmedabad,Gujarat,380093,JOINT,VOTER_ID,WCU6704502,Residential,3,2026-05-25,2026-05-30,2026-06-05,Connection Released,REV002,Sunita Rao,Installation completed
+EB100623,Krishna Sharma,Male,Mumbai,Maharashtra,400086,INDIVIDUAL,PAN,LTNFN2282X,Residential,6,2026-01-29,2026-02-01,2026-02-01,Approved,REV004,Priya Patel,Installation pending
+EB100624,Arjun Joshi,Male,Hyderabad,Telangana,500043,JOINT,AADHAR,050702608698,Residential,3,2026-01-26,2026-02-03,2026-02-06,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100625,Diya Verma,Female,Kolkata,West Bengal,700069,JOINT,PASSPORT,E9047742,Commercial,74,2026-04-04,2026-04-14,2026-04-19,Connection Released,REV005,Vikram Singh,Installation completed
+EB100626,Aditya Singh,Male,New Delhi,Delhi,110028,INDIVIDUAL,AADHAR,164913342457,Commercial,21,2026-03-25,,2026-03-29,Rejected,REV002,Sunita Rao,KYC failed
+EB100627,Reyansh Banerjee,Male,Mumbai,Maharashtra,400035,INDIVIDUAL,AADHAR,203265097753,Commercial,62,2026-02-24,,2026-02-28,Rejected,REV005,Vikram Singh,KYC failed
+EB100628,Diya Mehta,Female,Chennai,Tamil Nadu,600093,JOINT,PAN,FIKZP8715Y,Commercial,13,2026-07-20,,2026-07-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100629,Vivaan Singh,Male,Kolkata,West Bengal,700024,INDIVIDUAL,PAN,ELJON8182M,Residential,3,2026-06-24,2026-06-27,2026-06-27,Approved,REV002,Sunita Rao,Installation pending
+EB100630,Aanya Das,Female,New Delhi,Delhi,110082,INDIVIDUAL,PAN,RHWQF5212U,Residential,14,2026-07-12,2026-07-21,2026-07-21,Approved,REV002,Sunita Rao,Installation pending
+EB100631,Aadhya Joshi,Female,Chennai,Tamil Nadu,600059,JOINT,PASSPORT,O5240148,Commercial,31,2026-07-07,2026-07-10,2026-07-15,Connection Released,REV002,Sunita Rao,Installation completed
+EB100632,Krishna Kumar,Male,Bengaluru,Karnataka,560060,INDIVIDUAL,PASSPORT,M9335134,Residential,15,2026-04-13,2026-04-18,2026-04-21,Connection Released,REV004,Priya Patel,Installation completed
+EB100633,Arjun Shah,Male,Mumbai,Maharashtra,400091,INDIVIDUAL,PAN,QDYUT7374D,Commercial,24,2026-01-19,,2026-01-21,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100634,Ahana Verma,Female,Kolkata,West Bengal,700064,INDIVIDUAL,PASSPORT,Y4381199,Commercial,35,2026-06-20,,2026-06-25,Rejected,REV004,Priya Patel,KYC failed
+EB100635,Vivaan Patel,Male,Chennai,Tamil Nadu,600042,JOINT,PASSPORT,V4510173,Commercial,33,2026-06-01,,2026-06-05,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100636,Aanya Das,Female,Ahmedabad,Gujarat,380087,JOINT,AADHAR,919191135996,Commercial,10,2026-03-30,,2026-04-04,Rejected,REV005,Vikram Singh,KYC failed
+EB100637,Reyansh Banerjee,Male,Ahmedabad,Gujarat,380095,INDIVIDUAL,VOTER_ID,SFA5146074,Commercial,49,2026-04-01,2026-04-08,2026-04-08,Approved,REV004,Priya Patel,Installation pending
+EB100638,Sai Reddy,Male,Chennai,Tamil Nadu,600030,INDIVIDUAL,PAN,XMYLY2715L,Residential,6,2026-03-20,2026-03-24,2026-03-31,Connection Released,REV004,Priya Patel,Installation completed
+EB100639,Kavya Reddy,Female,New Delhi,Delhi,110058,INDIVIDUAL,PAN,WPLKZ7522K,Residential,2,2026-02-18,,2026-02-21,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100640,Aanya Nair,Female,New Delhi,Delhi,110060,INDIVIDUAL,VOTER_ID,CCW9642585,Commercial,22,2026-04-09,2026-04-16,2026-04-22,Connection Released,REV005,Vikram Singh,Installation completed
+EB100641,Sai Singh,Male,Kolkata,West Bengal,700015,INDIVIDUAL,VOTER_ID,VIA7333373,Residential,1,2026-03-17,2026-03-20,2026-03-20,Approved,REV005,Vikram Singh,Installation pending
+EB100642,Anika Joshi,Female,Bengaluru,Karnataka,560062,INDIVIDUAL,PASSPORT,U9645465,Commercial,35,2026-03-23,,2026-03-24,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100643,Pari Nair,Female,New Delhi,Delhi,110022,JOINT,PAN,DZTHX5837I,Residential,8,2026-06-08,,2026-06-13,Rejected,REV005,Vikram Singh,KYC failed
+EB100644,Diya Kumar,Female,Mumbai,Maharashtra,400081,JOINT,AADHAR,572151494097,Commercial,22,2026-04-12,2026-04-22,2026-04-22,Approved,REV003,Amit Sharma,Installation pending
+EB100645,Saanvi Singh,Female,Ahmedabad,Gujarat,380028,JOINT,AADHAR,905911918623,Residential,10,2026-07-18,2026-07-23,2026-07-23,Approved,REV001,Ramesh Kumar,Installation pending
+EB100646,Diya Shah,Female,Pune,Maharashtra,411022,JOINT,PASSPORT,Z6672521,Commercial,50,2026-02-15,,2026-02-19,Rejected,REV004,Priya Patel,KYC failed
+EB100647,Aditya Patel,Male,Ahmedabad,Gujarat,380035,INDIVIDUAL,PAN,UUCKO1840T,Residential,9,2026-01-16,,2026-01-17,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100648,Ishaan Sharma,Male,Mumbai,Maharashtra,400051,JOINT,PAN,AZSSL1239P,Residential,9,2026-02-25,,2026-02-26,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100649,Kavya Kumar,Female,Kolkata,West Bengal,700032,INDIVIDUAL,PASSPORT,A9081441,Commercial,28,2026-06-01,2026-06-05,2026-06-05,Approved,REV004,Priya Patel,Installation pending
+EB100650,Shaurya Kumar,Male,Hyderabad,Telangana,500068,JOINT,PASSPORT,D8153523,Commercial,29,2026-04-14,2026-04-22,2026-04-24,Connection Released,REV004,Priya Patel,Installation completed
+EB100651,Ishaan Verma,Male,Hyderabad,Telangana,500077,JOINT,VOTER_ID,JKE7346666,Residential,8,2026-01-07,,2026-01-09,Rejected,REV003,Amit Sharma,KYC failed
+EB100652,Kavya Joshi,Female,Chennai,Tamil Nadu,600073,JOINT,AADHAR,803149982508,Residential,1,2026-03-19,,2026-03-22,Rejected,REV003,Amit Sharma,KYC failed
+EB100653,Reyansh Mehta,Male,New Delhi,Delhi,110075,JOINT,AADHAR,317235137399,Residential,1,2026-04-08,2026-04-12,2026-04-12,Approved,REV003,Amit Sharma,Installation pending
+EB100654,Vihaan Banerjee,Male,Hyderabad,Telangana,500032,JOINT,VOTER_ID,LMB2293946,Commercial,31,2026-06-17,,2026-06-19,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100655,Prisha Joshi,Female,Chennai,Tamil Nadu,600034,JOINT,PAN,TAUWM0723C,Residential,2,2026-02-10,,2026-02-12,Rejected,REV002,Sunita Rao,KYC failed
+EB100656,Ananya Mehta,Female,Chennai,Tamil Nadu,600097,JOINT,PAN,RJJSI1163C,Commercial,30,2026-02-02,2026-02-12,2026-02-17,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100657,Vihaan Sharma,Male,Ahmedabad,Gujarat,380033,INDIVIDUAL,AADHAR,369572790833,Commercial,10,2026-05-26,2026-05-31,2026-06-04,Connection Released,REV003,Amit Sharma,Installation completed
+EB100658,Sai Reddy,Male,Bengaluru,Karnataka,560092,INDIVIDUAL,PASSPORT,M2481323,Commercial,61,2026-01-07,,2026-01-09,Rejected,REV002,Sunita Rao,KYC failed
+EB100659,Aanya Kumar,Female,New Delhi,Delhi,110080,JOINT,AADHAR,116880925502,Residential,11,2026-03-01,2026-03-10,2026-03-12,Connection Released,REV005,Vikram Singh,Installation completed
+EB100660,Reyansh Das,Male,Pune,Maharashtra,411038,INDIVIDUAL,AADHAR,079649673794,Commercial,63,2026-05-03,2026-05-13,2026-05-13,Approved,REV005,Vikram Singh,Installation pending
+EB100661,Pari Kumar,Female,Chennai,Tamil Nadu,600091,INDIVIDUAL,PASSPORT,I2506420,Commercial,57,2026-07-01,2026-07-10,2026-07-10,Approved,REV002,Sunita Rao,Installation pending
+EB100662,Pari Joshi,Female,Ahmedabad,Gujarat,380063,JOINT,PASSPORT,O6755562,Residential,4,2026-02-25,2026-03-03,2026-03-03,Approved,REV005,Vikram Singh,Installation pending
+EB100663,Anika Nair,Female,Ahmedabad,Gujarat,380057,JOINT,VOTER_ID,MEP1874960,Residential,4,2026-03-28,2026-04-06,2026-04-06,Approved,REV005,Vikram Singh,Installation pending
+EB100664,Ananya Reddy,Female,Mumbai,Maharashtra,400098,INDIVIDUAL,PASSPORT,S2492693,Residential,7,2026-03-23,,2026-03-26,Rejected,REV002,Sunita Rao,KYC failed
+EB100665,Saanvi Das,Female,Mumbai,Maharashtra,400096,INDIVIDUAL,AADHAR,100051553234,Residential,6,2026-06-09,,2026-06-12,Pending,REV004,Priya Patel,Documents verification in progress
+EB100666,Saanvi Mehta,Female,New Delhi,Delhi,110047,JOINT,AADHAR,822261896288,Commercial,40,2026-06-26,2026-06-30,2026-06-30,Approved,REV002,Sunita Rao,Installation pending
+EB100667,Diya Sharma,Female,New Delhi,Delhi,110058,JOINT,PASSPORT,P2095799,Residential,8,2026-01-06,,2026-01-10,Rejected,REV003,Amit Sharma,KYC failed
+EB100668,Sai Verma,Male,New Delhi,Delhi,110027,JOINT,PASSPORT,E1354159,Commercial,7,2026-06-09,,2026-06-12,Rejected,REV003,Amit Sharma,KYC failed
+EB100669,Pari Nair,Female,Chennai,Tamil Nadu,600076,INDIVIDUAL,PASSPORT,K2034476,Commercial,10,2026-03-11,,2026-03-13,Rejected,REV003,Amit Sharma,KYC failed
+EB100670,Aditya Das,Male,Mumbai,Maharashtra,400083,INDIVIDUAL,PAN,MGPMM0465L,Commercial,57,2026-07-01,,2026-07-02,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100671,Aanya Singh,Female,Kolkata,West Bengal,700046,JOINT,AADHAR,715810213125,Residential,3,2026-05-27,2026-05-31,2026-05-31,Approved,REV001,Ramesh Kumar,Installation pending
+EB100672,Aarav Mehta,Male,Hyderabad,Telangana,500089,INDIVIDUAL,VOTER_ID,SUO5191023,Residential,3,2026-01-24,2026-01-27,2026-02-01,Connection Released,REV002,Sunita Rao,Installation completed
+EB100673,Aarav Mehta,Male,Pune,Maharashtra,411059,JOINT,VOTER_ID,PGW7927490,Commercial,28,2026-05-10,2026-05-14,2026-05-17,Connection Released,REV002,Sunita Rao,Installation completed
+EB100674,Ananya Nair,Female,Bengaluru,Karnataka,560099,INDIVIDUAL,AADHAR,325326949684,Residential,7,2026-03-06,,2026-03-09,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100675,Arjun Patel,Male,New Delhi,Delhi,110018,INDIVIDUAL,AADHAR,750961701595,Residential,10,2026-03-09,,2026-03-11,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100676,Saanvi Reddy,Female,Chennai,Tamil Nadu,600072,JOINT,VOTER_ID,HSF0567756,Commercial,64,2026-04-26,2026-05-01,2026-05-01,Approved,REV004,Priya Patel,Installation pending
+EB100677,Aadhya Kumar,Female,Hyderabad,Telangana,500058,INDIVIDUAL,PASSPORT,L0622923,Residential,1,2026-04-11,,2026-04-14,Rejected,REV003,Amit Sharma,KYC failed
+EB100678,Pari Sharma,Female,Kolkata,West Bengal,700060,INDIVIDUAL,PAN,RIHGP9766F,Commercial,12,2026-04-01,2026-04-05,2026-04-09,Connection Released,REV004,Priya Patel,Installation completed
+EB100679,Ananya Singh,Female,Kolkata,West Bengal,700037,JOINT,PASSPORT,A4254969,Residential,10,2026-02-03,,2026-02-05,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100680,Sai Das,Male,Kolkata,West Bengal,700018,INDIVIDUAL,PASSPORT,L6335357,Commercial,48,2026-05-28,,2026-05-31,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100681,Sai Banerjee,Male,Bengaluru,Karnataka,560085,INDIVIDUAL,VOTER_ID,PSP0581629,Commercial,15,2026-05-16,,2026-05-21,Rejected,REV005,Vikram Singh,KYC failed
+EB100682,Diya Reddy,Female,Ahmedabad,Gujarat,380034,JOINT,VOTER_ID,LYB7330559,Commercial,23,2026-07-20,,2026-07-22,Pending,REV004,Priya Patel,Documents verification in progress
+EB100683,Kavya Nair,Female,Bengaluru,Karnataka,560092,INDIVIDUAL,AADHAR,403884366044,Residential,3,2026-03-17,2026-03-20,2026-03-27,Connection Released,REV004,Priya Patel,Installation completed
+EB100684,Sai Reddy,Male,New Delhi,Delhi,110067,JOINT,VOTER_ID,TOY5147439,Commercial,41,2026-02-11,2026-02-19,2026-02-19,Approved,REV001,Ramesh Kumar,Installation pending
+EB100685,Aarav Shah,Male,Kolkata,West Bengal,700057,INDIVIDUAL,PAN,XMRAU6562K,Residential,11,2026-03-14,,2026-03-17,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100686,Ishaan Sharma,Male,New Delhi,Delhi,110073,INDIVIDUAL,AADHAR,221823155516,Commercial,13,2026-05-07,,2026-05-09,Rejected,REV005,Vikram Singh,KYC failed
+EB100687,Prisha Mehta,Female,New Delhi,Delhi,110080,INDIVIDUAL,VOTER_ID,OFD4330800,Residential,8,2026-01-11,2026-01-17,2026-01-20,Connection Released,REV002,Sunita Rao,Installation completed
+EB100688,Ishaan Shah,Male,Hyderabad,Telangana,500059,JOINT,AADHAR,847068103903,Residential,10,2026-05-06,2026-05-14,2026-05-21,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100689,Aanya Kumar,Female,Ahmedabad,Gujarat,380037,INDIVIDUAL,AADHAR,944858623945,Residential,6,2026-03-08,,2026-03-10,Rejected,REV003,Amit Sharma,KYC failed
+EB100690,Aadhya Reddy,Female,Ahmedabad,Gujarat,380036,INDIVIDUAL,AADHAR,061339439457,Residential,11,2026-06-10,2026-06-17,2026-06-17,Approved,REV002,Sunita Rao,Installation pending
+EB100691,Arjun Sharma,Male,Bengaluru,Karnataka,560033,JOINT,VOTER_ID,PXM5769277,Commercial,36,2026-01-20,2026-01-23,2026-01-25,Connection Released,REV005,Vikram Singh,Installation completed
+EB100692,Aarav Patel,Male,Mumbai,Maharashtra,400048,JOINT,PASSPORT,X9210533,Commercial,52,2026-01-20,,2026-01-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100693,Aadhya Verma,Female,Chennai,Tamil Nadu,600028,JOINT,PASSPORT,Z3107201,Residential,12,2026-03-02,,2026-03-06,Rejected,REV003,Amit Sharma,KYC failed
+EB100694,Shaurya Reddy,Male,Pune,Maharashtra,411098,INDIVIDUAL,VOTER_ID,CMV6007676,Residential,1,2026-05-28,2026-06-01,2026-06-05,Connection Released,REV003,Amit Sharma,Installation completed
+EB100695,Pari Patel,Female,Mumbai,Maharashtra,400095,JOINT,VOTER_ID,HWO0096873,Residential,5,2026-04-04,2026-04-12,2026-04-17,Connection Released,REV004,Priya Patel,Installation completed
+EB100696,Sai Banerjee,Male,Hyderabad,Telangana,500080,INDIVIDUAL,PAN,XULNF9657L,Commercial,23,2026-06-22,,2026-06-27,Rejected,REV003,Amit Sharma,KYC failed
+EB100697,Diya Das,Female,Chennai,Tamil Nadu,600027,JOINT,PAN,UOOYR2058U,Residential,10,2026-03-29,2026-04-03,2026-04-03,Approved,REV002,Sunita Rao,Installation pending
+EB100698,Diya Joshi,Female,Pune,Maharashtra,411074,INDIVIDUAL,AADHAR,904823571558,Commercial,71,2026-06-18,,2026-06-21,Rejected,REV005,Vikram Singh,KYC failed
+EB100699,Prisha Mehta,Female,Pune,Maharashtra,411038,JOINT,VOTER_ID,WYG0817214,Residential,13,2026-04-14,,2026-04-15,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100700,Vihaan Sharma,Male,Mumbai,Maharashtra,400013,JOINT,AADHAR,321147165609,Commercial,48,2026-04-10,,2026-04-11,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100701,Kavya Das,Female,Kolkata,West Bengal,700091,INDIVIDUAL,PASSPORT,B7550476,Residential,7,2026-06-26,,2026-06-29,Pending,REV004,Priya Patel,Documents verification in progress
+EB100702,Reyansh Sharma,Male,Kolkata,West Bengal,700021,JOINT,PAN,RCCHX1765H,Commercial,9,2026-03-24,,2026-03-27,Pending,REV004,Priya Patel,Documents verification in progress
+EB100703,Shaurya Joshi,Male,Pune,Maharashtra,411011,INDIVIDUAL,AADHAR,871827496804,Residential,12,2026-05-13,,2026-05-16,Rejected,REV004,Priya Patel,KYC failed
+EB100704,Ananya Sharma,Female,Chennai,Tamil Nadu,600086,JOINT,PASSPORT,D2137730,Commercial,27,2026-07-17,,2026-07-19,Rejected,REV003,Amit Sharma,KYC failed
+EB100705,Vihaan Shah,Male,Kolkata,West Bengal,700039,JOINT,AADHAR,122299077560,Commercial,74,2026-01-28,,2026-02-02,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100706,Prisha Nair,Female,Ahmedabad,Gujarat,380018,INDIVIDUAL,AADHAR,457683210219,Residential,11,2026-02-20,,2026-02-24,Rejected,REV005,Vikram Singh,KYC failed
+EB100707,Anika Verma,Female,New Delhi,Delhi,110084,JOINT,AADHAR,803324260508,Residential,2,2026-05-15,,2026-05-18,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100708,Arjun Kumar,Male,Hyderabad,Telangana,500041,JOINT,VOTER_ID,GVP7731268,Residential,3,2026-06-20,2026-06-25,2026-06-25,Approved,REV001,Ramesh Kumar,Installation pending
+EB100709,Aanya Verma,Female,New Delhi,Delhi,110041,JOINT,PAN,HINBY6056A,Residential,11,2026-07-05,,2026-07-07,Pending,REV004,Priya Patel,Documents verification in progress
+EB100710,Aditya Reddy,Male,Ahmedabad,Gujarat,380092,INDIVIDUAL,VOTER_ID,TQJ7169061,Residential,12,2026-07-18,2026-07-21,2026-07-21,Approved,REV003,Amit Sharma,Installation pending
+EB100711,Prisha Patel,Female,Kolkata,West Bengal,700093,JOINT,PAN,RTKJP8769W,Residential,8,2026-03-28,2026-04-07,2026-04-11,Connection Released,REV005,Vikram Singh,Installation completed
+EB100712,Arjun Banerjee,Male,Chennai,Tamil Nadu,600044,JOINT,VOTER_ID,KKH9354358,Commercial,40,2026-03-09,,2026-03-12,Rejected,REV005,Vikram Singh,KYC failed
+EB100713,Arjun Singh,Male,Hyderabad,Telangana,500079,JOINT,VOTER_ID,ZOS8214339,Commercial,28,2026-06-15,,2026-06-19,Rejected,REV002,Sunita Rao,KYC failed
+EB100714,Anika Mehta,Female,Chennai,Tamil Nadu,600082,JOINT,PAN,EITCI1686A,Residential,4,2026-03-07,,2026-03-12,Rejected,REV005,Vikram Singh,KYC failed
+EB100715,Aanya Das,Female,Ahmedabad,Gujarat,380035,JOINT,AADHAR,679176651221,Commercial,11,2026-01-11,2026-01-18,2026-01-20,Connection Released,REV005,Vikram Singh,Installation completed
+EB100716,Ananya Verma,Female,Ahmedabad,Gujarat,380036,INDIVIDUAL,AADHAR,015944633399,Commercial,75,2026-04-01,2026-04-06,2026-04-06,Approved,REV001,Ramesh Kumar,Installation pending
+EB100717,Pari Kumar,Female,Ahmedabad,Gujarat,380036,INDIVIDUAL,VOTER_ID,CSX9471136,Residential,4,2026-04-28,2026-05-03,2026-05-03,Approved,REV002,Sunita Rao,Installation pending
+EB100718,Diya Sharma,Female,Bengaluru,Karnataka,560095,JOINT,PASSPORT,S9673311,Commercial,61,2026-04-24,2026-05-03,2026-05-03,Approved,REV005,Vikram Singh,Installation pending
+EB100719,Aadhya Nair,Female,Chennai,Tamil Nadu,600036,JOINT,PASSPORT,Z8550789,Commercial,61,2026-06-05,2026-06-13,2026-06-13,Approved,REV002,Sunita Rao,Installation pending
+EB100720,Shaurya Mehta,Male,Ahmedabad,Gujarat,380031,JOINT,VOTER_ID,GKL6434369,Commercial,8,2026-06-25,2026-06-29,2026-06-29,Approved,REV004,Priya Patel,Installation pending
+EB100721,Reyansh Das,Male,Hyderabad,Telangana,500056,JOINT,AADHAR,767616453454,Commercial,25,2026-02-13,2026-02-19,2026-02-19,Approved,REV001,Ramesh Kumar,Installation pending
+EB100722,Saanvi Sharma,Female,Bengaluru,Karnataka,560021,INDIVIDUAL,AADHAR,980418472426,Commercial,28,2026-02-28,,2026-03-04,Rejected,REV002,Sunita Rao,KYC failed
+EB100723,Vihaan Verma,Male,Mumbai,Maharashtra,400083,INDIVIDUAL,PAN,RPNFH0391C,Residential,5,2026-07-20,2026-07-24,2026-07-24,Approved,REV004,Priya Patel,Installation pending
+EB100724,Ananya Kumar,Female,New Delhi,Delhi,110041,INDIVIDUAL,PAN,FYIQA8806E,Residential,1,2026-05-01,2026-05-06,2026-05-06,Approved,REV002,Sunita Rao,Installation pending
+EB100725,Kavya Patel,Female,Kolkata,West Bengal,700041,JOINT,VOTER_ID,WDW3290162,Residential,5,2026-04-28,,2026-05-03,Rejected,REV005,Vikram Singh,KYC failed
+EB100726,Aanya Reddy,Female,Hyderabad,Telangana,500087,JOINT,PAN,QNFQP2031T,Commercial,43,2026-01-30,,2026-02-04,Rejected,REV004,Priya Patel,KYC failed
+EB100727,Saanvi Sharma,Female,Hyderabad,Telangana,500072,INDIVIDUAL,AADHAR,362792463203,Commercial,37,2026-05-05,,2026-05-10,Rejected,REV004,Priya Patel,KYC failed
+EB100728,Pari Reddy,Female,New Delhi,Delhi,110063,INDIVIDUAL,VOTER_ID,EUD4505766,Residential,10,2026-03-17,,2026-03-20,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100729,Aadhya Reddy,Female,Pune,Maharashtra,411055,JOINT,VOTER_ID,JQF0128400,Residential,11,2026-05-14,,2026-05-15,Pending,REV004,Priya Patel,Documents verification in progress
+EB100730,Saanvi Das,Female,Kolkata,West Bengal,700054,JOINT,PAN,LBZQS1776Y,Residential,11,2026-07-19,2026-07-24,2026-07-29,Connection Released,REV003,Amit Sharma,Installation completed
+EB100731,Ahana Kumar,Female,New Delhi,Delhi,110035,INDIVIDUAL,PASSPORT,I6300402,Residential,7,2026-05-26,2026-06-04,2026-06-04,Approved,REV002,Sunita Rao,Installation pending
+EB100732,Aanya Das,Female,Chennai,Tamil Nadu,600036,INDIVIDUAL,AADHAR,204713727117,Commercial,52,2026-05-01,,2026-05-04,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100733,Saanvi Nair,Female,New Delhi,Delhi,110095,JOINT,VOTER_ID,HAN7458476,Residential,10,2026-03-18,,2026-03-19,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100734,Vihaan Singh,Male,Kolkata,West Bengal,700029,INDIVIDUAL,PAN,NXMNS5413F,Commercial,13,2026-07-18,,2026-07-19,Pending,REV004,Priya Patel,Documents verification in progress
+EB100735,Prisha Kumar,Female,Ahmedabad,Gujarat,380070,INDIVIDUAL,PAN,LDJHP7693M,Commercial,35,2026-03-15,2026-03-20,2026-03-20,Approved,REV003,Amit Sharma,Installation pending
+EB100736,Shaurya Shah,Male,Ahmedabad,Gujarat,380020,INDIVIDUAL,AADHAR,102867120072,Residential,3,2026-03-16,,2026-03-19,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100737,Aarav Kumar,Male,Chennai,Tamil Nadu,600052,INDIVIDUAL,AADHAR,910903267149,Commercial,72,2026-01-19,,2026-01-20,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100738,Kavya Patel,Female,New Delhi,Delhi,110092,INDIVIDUAL,PASSPORT,T3406527,Commercial,50,2026-05-11,,2026-05-13,Pending,REV004,Priya Patel,Documents verification in progress
+EB100739,Pari Patel,Female,Hyderabad,Telangana,500036,INDIVIDUAL,PASSPORT,E2010912,Residential,8,2026-02-02,2026-02-06,2026-02-06,Approved,REV003,Amit Sharma,Installation pending
+EB100740,Saanvi Das,Female,Bengaluru,Karnataka,560071,JOINT,PASSPORT,D8943705,Residential,7,2026-02-19,,2026-02-20,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100741,Arjun Joshi,Male,New Delhi,Delhi,110073,JOINT,PASSPORT,Z5725659,Residential,1,2026-07-20,2026-07-27,2026-07-27,Approved,REV004,Priya Patel,Installation pending
+EB100742,Krishna Shah,Male,New Delhi,Delhi,110015,INDIVIDUAL,VOTER_ID,QTP4326005,Commercial,52,2026-03-28,2026-04-01,2026-04-06,Connection Released,REV005,Vikram Singh,Installation completed
+EB100743,Vihaan Kumar,Male,Hyderabad,Telangana,500097,JOINT,PASSPORT,Q9993607,Commercial,73,2026-07-13,,2026-07-15,Rejected,REV003,Amit Sharma,KYC failed
+EB100744,Aadhya Joshi,Female,Pune,Maharashtra,411070,JOINT,PASSPORT,T9359374,Commercial,9,2026-02-28,,2026-03-02,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100745,Ishaan Singh,Male,Mumbai,Maharashtra,400038,JOINT,VOTER_ID,MAN0148860,Commercial,11,2026-05-08,2026-05-15,2026-05-15,Approved,REV001,Ramesh Kumar,Installation pending
+EB100746,Reyansh Nair,Male,Hyderabad,Telangana,500032,INDIVIDUAL,AADHAR,615370124244,Commercial,25,2026-04-20,2026-04-25,2026-04-25,Approved,REV003,Amit Sharma,Installation pending
+EB100747,Arjun Patel,Male,Pune,Maharashtra,411019,INDIVIDUAL,AADHAR,031421751887,Residential,8,2026-06-21,,2026-06-22,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100748,Sai Kumar,Male,Ahmedabad,Gujarat,380034,JOINT,AADHAR,911225288375,Residential,6,2026-04-10,,2026-04-12,Rejected,REV005,Vikram Singh,KYC failed
+EB100749,Pari Kumar,Female,Bengaluru,Karnataka,560089,JOINT,AADHAR,378765530073,Residential,10,2026-04-01,2026-04-09,2026-04-16,Connection Released,REV003,Amit Sharma,Installation completed
+EB100750,Aadhya Shah,Female,Kolkata,West Bengal,700020,INDIVIDUAL,AADHAR,988192778851,Residential,13,2026-06-13,,2026-06-14,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100751,Ahana Sharma,Female,Pune,Maharashtra,411017,JOINT,VOTER_ID,WIM2456185,Residential,8,2026-03-20,,2026-03-22,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100752,Arjun Shah,Male,New Delhi,Delhi,110021,INDIVIDUAL,AADHAR,511455129391,Residential,1,2026-03-12,,2026-03-15,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100753,Ishaan Das,Male,Chennai,Tamil Nadu,600080,JOINT,AADHAR,604615402119,Residential,2,2026-05-03,2026-05-13,2026-05-17,Connection Released,REV004,Priya Patel,Installation completed
+EB100754,Arjun Kumar,Male,Bengaluru,Karnataka,560020,JOINT,VOTER_ID,FUS1073228,Residential,7,2026-01-02,,2026-01-05,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100755,Aanya Singh,Female,Mumbai,Maharashtra,400065,INDIVIDUAL,PASSPORT,G8452696,Commercial,39,2026-03-05,2026-03-14,2026-03-18,Connection Released,REV005,Vikram Singh,Installation completed
+EB100756,Aadhya Verma,Female,Ahmedabad,Gujarat,380085,INDIVIDUAL,PAN,WESFU9132W,Residential,4,2026-03-05,2026-03-09,2026-03-16,Connection Released,REV004,Priya Patel,Installation completed
+EB100757,Vihaan Patel,Male,Pune,Maharashtra,411083,INDIVIDUAL,VOTER_ID,WDW0615372,Residential,12,2026-06-15,2026-06-23,2026-06-27,Connection Released,REV004,Priya Patel,Installation completed
+EB100758,Aanya Banerjee,Female,Chennai,Tamil Nadu,600066,INDIVIDUAL,VOTER_ID,GML3377460,Commercial,5,2026-04-21,,2026-04-24,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100759,Krishna Nair,Male,Chennai,Tamil Nadu,600036,JOINT,AADHAR,424426078197,Commercial,43,2026-06-14,2026-06-24,2026-06-24,Approved,REV002,Sunita Rao,Installation pending
+EB100760,Anika Joshi,Female,Chennai,Tamil Nadu,600030,JOINT,VOTER_ID,OEA3763882,Residential,5,2026-07-04,,2026-07-07,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100761,Arjun Banerjee,Male,Chennai,Tamil Nadu,600061,INDIVIDUAL,AADHAR,913443899827,Residential,3,2026-01-06,,2026-01-09,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100762,Kavya Shah,Female,Mumbai,Maharashtra,400071,INDIVIDUAL,VOTER_ID,DXJ6449369,Commercial,17,2026-04-08,,2026-04-11,Rejected,REV002,Sunita Rao,KYC failed
+EB100763,Aadhya Shah,Female,Hyderabad,Telangana,500070,INDIVIDUAL,PAN,PHNRA1192H,Commercial,10,2026-02-22,,2026-02-27,Rejected,REV005,Vikram Singh,KYC failed
+EB100764,Vivaan Banerjee,Male,Kolkata,West Bengal,700027,INDIVIDUAL,VOTER_ID,GLD0409614,Commercial,31,2026-01-24,,2026-01-25,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100765,Vivaan Patel,Male,Bengaluru,Karnataka,560015,JOINT,PAN,RFVYW0736K,Residential,2,2026-05-09,2026-05-16,2026-05-16,Approved,REV001,Ramesh Kumar,Installation pending
+EB100766,Saanvi Shah,Female,Kolkata,West Bengal,700081,INDIVIDUAL,AADHAR,190432230233,Residential,3,2026-03-17,,2026-03-19,Rejected,REV004,Priya Patel,KYC failed
+EB100767,Shaurya Kumar,Male,Mumbai,Maharashtra,400025,INDIVIDUAL,PAN,UYYJV6212P,Commercial,5,2026-02-13,,2026-02-14,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100768,Reyansh Verma,Male,Pune,Maharashtra,411030,INDIVIDUAL,AADHAR,261632488899,Commercial,62,2026-02-10,2026-02-20,2026-02-20,Approved,REV004,Priya Patel,Installation pending
+EB100769,Shaurya Reddy,Male,Chennai,Tamil Nadu,600050,JOINT,VOTER_ID,XZY0364687,Residential,14,2026-05-29,2026-06-03,2026-06-05,Connection Released,REV002,Sunita Rao,Installation completed
+EB100770,Ishaan Reddy,Male,Ahmedabad,Gujarat,380093,INDIVIDUAL,AADHAR,828323089813,Residential,6,2026-05-15,2026-05-22,2026-05-26,Connection Released,REV003,Amit Sharma,Installation completed
+EB100771,Aditya Sharma,Male,Ahmedabad,Gujarat,380072,INDIVIDUAL,VOTER_ID,ZZH1829716,Residential,12,2026-07-14,,2026-07-16,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100772,Saanvi Sharma,Female,Mumbai,Maharashtra,400011,INDIVIDUAL,AADHAR,015291137178,Commercial,12,2026-06-11,2026-06-16,2026-06-20,Connection Released,REV003,Amit Sharma,Installation completed
+EB100773,Diya Nair,Female,Chennai,Tamil Nadu,600047,JOINT,VOTER_ID,CRE9987478,Residential,3,2026-02-14,,2026-02-17,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100774,Sai Joshi,Male,Kolkata,West Bengal,700015,JOINT,PASSPORT,A0900436,Commercial,48,2026-01-23,,2026-01-26,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100775,Aanya Kumar,Female,Ahmedabad,Gujarat,380058,INDIVIDUAL,VOTER_ID,NEZ4835505,Commercial,26,2026-07-20,,2026-07-22,Rejected,REV005,Vikram Singh,KYC failed
+EB100776,Krishna Sharma,Male,Ahmedabad,Gujarat,380036,INDIVIDUAL,PASSPORT,T9879509,Residential,3,2026-01-17,2026-01-24,2026-01-26,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100777,Ahana Nair,Female,Pune,Maharashtra,411081,INDIVIDUAL,PAN,UXIUF8773Q,Residential,7,2026-07-03,2026-07-07,2026-07-07,Approved,REV004,Priya Patel,Installation pending
+EB100778,Pari Kumar,Female,Pune,Maharashtra,411028,JOINT,PAN,XFQSU4642A,Residential,15,2026-04-18,2026-04-26,2026-04-26,Approved,REV005,Vikram Singh,Installation pending
+EB100779,Pari Verma,Female,Chennai,Tamil Nadu,600042,INDIVIDUAL,PASSPORT,B6462554,Residential,3,2026-04-14,2026-04-22,2026-04-22,Approved,REV003,Amit Sharma,Installation pending
+EB100780,Arjun Singh,Male,Mumbai,Maharashtra,400095,INDIVIDUAL,PASSPORT,M4644898,Residential,13,2026-02-27,2026-03-07,2026-03-10,Connection Released,REV005,Vikram Singh,Installation completed
+EB100781,Arjun Shah,Male,New Delhi,Delhi,110069,INDIVIDUAL,PAN,BJVUB4333G,Commercial,29,2026-05-15,,2026-05-18,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100782,Reyansh Mehta,Male,Bengaluru,Karnataka,560028,INDIVIDUAL,AADHAR,197871809339,Residential,11,2026-06-23,2026-07-03,2026-07-03,Approved,REV002,Sunita Rao,Installation pending
+EB100783,Reyansh Banerjee,Male,Hyderabad,Telangana,500038,INDIVIDUAL,PASSPORT,B1198756,Residential,8,2026-05-09,,2026-05-11,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100784,Vihaan Sharma,Male,Mumbai,Maharashtra,400085,INDIVIDUAL,PAN,YNDRE9803W,Commercial,47,2026-05-01,,2026-05-05,Rejected,REV003,Amit Sharma,KYC failed
+EB100785,Reyansh Sharma,Male,Bengaluru,Karnataka,560060,JOINT,PAN,EBCJT1189J,Residential,9,2026-03-16,2026-03-22,2026-03-22,Approved,REV004,Priya Patel,Installation pending
+EB100786,Saanvi Sharma,Female,New Delhi,Delhi,110062,INDIVIDUAL,VOTER_ID,XFG9982137,Commercial,47,2026-03-28,,2026-03-30,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100787,Aadhya Mehta,Female,Chennai,Tamil Nadu,600026,JOINT,AADHAR,505376660811,Residential,7,2026-07-19,2026-07-22,2026-07-25,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100788,Sai Joshi,Male,Ahmedabad,Gujarat,380087,INDIVIDUAL,AADHAR,627153123455,Residential,14,2026-04-21,2026-04-30,2026-04-30,Approved,REV005,Vikram Singh,Installation pending
+EB100789,Krishna Banerjee,Male,Kolkata,West Bengal,700064,INDIVIDUAL,VOTER_ID,QIJ0134808,Commercial,29,2026-03-29,,2026-03-30,Pending,REV004,Priya Patel,Documents verification in progress
+EB100790,Reyansh Sharma,Male,Bengaluru,Karnataka,560039,JOINT,AADHAR,015709085991,Commercial,41,2026-05-27,2026-05-30,2026-05-30,Approved,REV004,Priya Patel,Installation pending
+EB100791,Kavya Kumar,Female,Ahmedabad,Gujarat,380086,JOINT,PASSPORT,Y4899718,Commercial,23,2026-05-18,,2026-05-21,Pending,REV004,Priya Patel,Documents verification in progress
+EB100792,Aditya Shah,Male,Pune,Maharashtra,411047,INDIVIDUAL,PAN,STZGF3123J,Residential,13,2026-04-21,,2026-04-23,Rejected,REV004,Priya Patel,KYC failed
+EB100793,Ishaan Reddy,Male,New Delhi,Delhi,110060,INDIVIDUAL,PASSPORT,Y6072348,Residential,9,2026-06-05,2026-06-13,2026-06-13,Approved,REV005,Vikram Singh,Installation pending
+EB100794,Pari Nair,Female,New Delhi,Delhi,110094,INDIVIDUAL,PAN,ALNVD2996K,Residential,9,2026-07-20,2026-07-29,2026-07-29,Approved,REV005,Vikram Singh,Installation pending
+EB100795,Aanya Banerjee,Female,New Delhi,Delhi,110065,JOINT,AADHAR,869656130876,Residential,11,2026-06-25,2026-07-01,2026-07-01,Approved,REV005,Vikram Singh,Installation pending
+EB100796,Kavya Shah,Female,Pune,Maharashtra,411042,INDIVIDUAL,PAN,MREHS4840A,Residential,8,2026-07-12,2026-07-15,2026-07-15,Approved,REV001,Ramesh Kumar,Installation pending
+EB100797,Kavya Joshi,Female,Ahmedabad,Gujarat,380018,INDIVIDUAL,AADHAR,683113950016,Residential,10,2026-06-15,,2026-06-16,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100798,Sai Sharma,Male,Kolkata,West Bengal,700062,INDIVIDUAL,VOTER_ID,SOU6205344,Residential,15,2026-05-07,,2026-05-12,Rejected,REV005,Vikram Singh,KYC failed
+EB100799,Prisha Kumar,Female,Mumbai,Maharashtra,400067,INDIVIDUAL,PASSPORT,Y6292508,Residential,12,2026-05-06,,2026-05-11,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100800,Shaurya Mehta,Male,Pune,Maharashtra,411043,INDIVIDUAL,PASSPORT,Q8413337,Residential,2,2026-02-03,,2026-02-05,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100801,Sai Joshi,Male,Pune,Maharashtra,411069,INDIVIDUAL,PASSPORT,A3211920,Commercial,19,2026-02-26,,2026-03-01,Rejected,REV005,Vikram Singh,KYC failed
+EB100802,Ananya Reddy,Female,Kolkata,West Bengal,700079,JOINT,PASSPORT,D3371844,Commercial,11,2026-07-05,2026-07-13,2026-07-13,Approved,REV001,Ramesh Kumar,Installation pending
+EB100803,Reyansh Patel,Male,Mumbai,Maharashtra,400022,JOINT,PAN,JBHOG4167R,Residential,15,2026-02-06,,2026-02-11,Rejected,REV005,Vikram Singh,KYC failed
+EB100804,Aditya Verma,Male,Mumbai,Maharashtra,400030,INDIVIDUAL,PASSPORT,S8213486,Residential,10,2026-05-20,,2026-05-23,Pending,REV004,Priya Patel,Documents verification in progress
+EB100805,Pari Joshi,Female,Bengaluru,Karnataka,560079,INDIVIDUAL,AADHAR,828560539707,Commercial,56,2026-06-24,2026-07-04,2026-07-09,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100806,Anika Singh,Female,Ahmedabad,Gujarat,380076,INDIVIDUAL,AADHAR,506821223552,Residential,7,2026-06-23,,2026-06-24,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100807,Diya Banerjee,Female,Chennai,Tamil Nadu,600061,INDIVIDUAL,AADHAR,821925967908,Commercial,35,2026-04-21,,2026-04-24,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100808,Aditya Sharma,Male,Hyderabad,Telangana,500014,INDIVIDUAL,PASSPORT,X9484249,Commercial,70,2026-05-22,2026-05-26,2026-05-30,Connection Released,REV003,Amit Sharma,Installation completed
+EB100809,Aanya Nair,Female,Kolkata,West Bengal,700014,JOINT,AADHAR,523867673820,Commercial,40,2026-04-08,2026-04-12,2026-04-19,Connection Released,REV004,Priya Patel,Installation completed
+EB100810,Kavya Nair,Female,Kolkata,West Bengal,700059,INDIVIDUAL,PASSPORT,Q7225893,Commercial,9,2026-06-14,,2026-06-17,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100811,Reyansh Banerjee,Male,New Delhi,Delhi,110097,INDIVIDUAL,PAN,BWIAV5669K,Commercial,9,2026-01-08,2026-01-13,2026-01-17,Connection Released,REV005,Vikram Singh,Installation completed
+EB100812,Sai Shah,Male,Chennai,Tamil Nadu,600042,INDIVIDUAL,PASSPORT,O9632594,Residential,11,2026-03-05,2026-03-12,2026-03-12,Approved,REV004,Priya Patel,Installation pending
+EB100813,Vihaan Nair,Male,Pune,Maharashtra,411053,JOINT,VOTER_ID,ICV5285725,Commercial,26,2026-05-28,2026-06-06,2026-06-06,Approved,REV005,Vikram Singh,Installation pending
+EB100814,Vihaan Shah,Male,Hyderabad,Telangana,500023,INDIVIDUAL,AADHAR,865507846850,Commercial,67,2026-07-17,,2026-07-19,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100815,Vihaan Patel,Male,Pune,Maharashtra,411096,INDIVIDUAL,AADHAR,797203859340,Residential,14,2026-04-04,2026-04-13,2026-04-13,Approved,REV003,Amit Sharma,Installation pending
+EB100816,Sai Patel,Male,Kolkata,West Bengal,700023,JOINT,PAN,GDGXF5936P,Residential,4,2026-04-20,,2026-04-24,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100817,Shaurya Patel,Male,New Delhi,Delhi,110099,INDIVIDUAL,PAN,YZCBY5276T,Residential,12,2026-06-01,,2026-06-03,Rejected,REV005,Vikram Singh,KYC failed
+EB100818,Krishna Sharma,Male,Chennai,Tamil Nadu,600056,INDIVIDUAL,VOTER_ID,QQR5622586,Commercial,12,2026-03-25,,2026-03-30,Rejected,REV005,Vikram Singh,KYC failed
+EB100819,Ahana Patel,Female,New Delhi,Delhi,110027,JOINT,PAN,QKXVI8596L,Commercial,41,2026-02-15,2026-02-22,2026-02-22,Approved,REV005,Vikram Singh,Installation pending
+EB100820,Vivaan Mehta,Male,Ahmedabad,Gujarat,380052,INDIVIDUAL,VOTER_ID,ABB2453931,Residential,3,2026-06-14,2026-06-22,2026-06-26,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100821,Aarav Shah,Male,Hyderabad,Telangana,500071,INDIVIDUAL,VOTER_ID,UUN8214448,Commercial,54,2026-05-31,,2026-06-03,Rejected,REV004,Priya Patel,KYC failed
+EB100822,Reyansh Reddy,Male,Kolkata,West Bengal,700047,JOINT,VOTER_ID,XAE5825431,Residential,13,2026-02-14,2026-02-19,2026-02-22,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100823,Vihaan Das,Male,New Delhi,Delhi,110092,INDIVIDUAL,PAN,TCBMX0183N,Commercial,67,2026-02-10,2026-02-20,2026-02-20,Approved,REV003,Amit Sharma,Installation pending
+EB100824,Ishaan Kumar,Male,Kolkata,West Bengal,700061,INDIVIDUAL,PASSPORT,F2577545,Commercial,66,2026-02-04,,2026-02-07,Rejected,REV005,Vikram Singh,KYC failed
+EB100825,Sai Kumar,Male,Pune,Maharashtra,411075,JOINT,PASSPORT,V8316082,Commercial,20,2026-06-15,,2026-06-18,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100826,Pari Singh,Female,Kolkata,West Bengal,700037,INDIVIDUAL,AADHAR,522299936216,Commercial,14,2026-06-13,,2026-06-14,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100827,Vihaan Kumar,Male,Hyderabad,Telangana,500093,JOINT,VOTER_ID,ZSR3584461,Commercial,64,2026-07-08,,2026-07-11,Rejected,REV002,Sunita Rao,KYC failed
+EB100828,Ahana Singh,Female,Mumbai,Maharashtra,400083,JOINT,PAN,ISZYP9127T,Commercial,5,2026-02-17,2026-02-27,2026-02-27,Approved,REV001,Ramesh Kumar,Installation pending
+EB100829,Aarav Shah,Male,Bengaluru,Karnataka,560095,JOINT,PASSPORT,X1375298,Residential,3,2026-02-08,2026-02-12,2026-02-15,Connection Released,REV003,Amit Sharma,Installation completed
+EB100830,Aadhya Nair,Female,Bengaluru,Karnataka,560032,INDIVIDUAL,AADHAR,487978889753,Commercial,70,2026-04-02,2026-04-08,2026-04-08,Approved,REV005,Vikram Singh,Installation pending
+EB100831,Aadhya Sharma,Female,Bengaluru,Karnataka,560012,JOINT,PAN,HMUCS9517C,Commercial,25,2026-02-23,2026-02-26,2026-03-01,Connection Released,REV005,Vikram Singh,Installation completed
+EB100832,Shaurya Mehta,Male,Hyderabad,Telangana,500094,INDIVIDUAL,AADHAR,437483093096,Commercial,15,2026-02-23,,2026-02-25,Rejected,REV005,Vikram Singh,KYC failed
+EB100833,Aditya Joshi,Male,Mumbai,Maharashtra,400091,INDIVIDUAL,VOTER_ID,DGF1767201,Residential,2,2026-01-29,,2026-02-03,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100834,Aditya Sharma,Male,Pune,Maharashtra,411089,INDIVIDUAL,PASSPORT,E5873393,Residential,5,2026-05-27,2026-06-05,2026-06-05,Approved,REV004,Priya Patel,Installation pending
+EB100835,Pari Nair,Female,Mumbai,Maharashtra,400094,INDIVIDUAL,PASSPORT,U4812421,Residential,5,2026-01-06,,2026-01-09,Rejected,REV003,Amit Sharma,KYC failed
+EB100836,Shaurya Banerjee,Male,Hyderabad,Telangana,500027,INDIVIDUAL,PAN,MEASG5561Z,Residential,13,2026-02-24,,2026-02-25,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100837,Aadhya Verma,Female,Bengaluru,Karnataka,560068,INDIVIDUAL,VOTER_ID,IGN5858564,Residential,4,2026-01-07,,2026-01-08,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100838,Aditya Reddy,Male,Mumbai,Maharashtra,400064,INDIVIDUAL,PAN,TFPHR7402T,Residential,8,2026-07-04,2026-07-13,2026-07-18,Connection Released,REV005,Vikram Singh,Installation completed
+EB100839,Reyansh Singh,Male,New Delhi,Delhi,110026,JOINT,AADHAR,554203403010,Commercial,56,2026-05-08,,2026-05-12,Rejected,REV004,Priya Patel,KYC failed
+EB100840,Kavya Verma,Female,Hyderabad,Telangana,500066,JOINT,PAN,JNFHI7124O,Commercial,5,2026-01-29,2026-02-01,2026-02-03,Connection Released,REV005,Vikram Singh,Installation completed
+EB100841,Aarav Singh,Male,Mumbai,Maharashtra,400062,INDIVIDUAL,AADHAR,764172680808,Residential,13,2026-07-06,,2026-07-08,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100842,Shaurya Sharma,Male,Pune,Maharashtra,411053,INDIVIDUAL,PASSPORT,C3806713,Residential,8,2026-07-02,2026-07-10,2026-07-10,Approved,REV001,Ramesh Kumar,Installation pending
+EB100843,Arjun Shah,Male,Chennai,Tamil Nadu,600072,JOINT,VOTER_ID,ZMF1300962,Commercial,73,2026-05-16,,2026-05-18,Pending,REV004,Priya Patel,Documents verification in progress
+EB100844,Kavya Patel,Female,Kolkata,West Bengal,700013,INDIVIDUAL,AADHAR,805339627466,Commercial,24,2026-01-21,,2026-01-24,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100845,Aditya Mehta,Male,Kolkata,West Bengal,700012,INDIVIDUAL,AADHAR,466614590110,Commercial,67,2026-06-20,,2026-06-22,Rejected,REV003,Amit Sharma,KYC failed
+EB100846,Aarav Mehta,Male,Chennai,Tamil Nadu,600084,INDIVIDUAL,AADHAR,949053152049,Residential,13,2026-05-31,,2026-06-03,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100847,Prisha Das,Female,Kolkata,West Bengal,700091,INDIVIDUAL,AADHAR,379716698416,Commercial,17,2026-02-08,2026-02-18,2026-02-18,Approved,REV003,Amit Sharma,Installation pending
+EB100848,Krishna Reddy,Male,Chennai,Tamil Nadu,600041,INDIVIDUAL,VOTER_ID,YKN2389949,Residential,10,2026-04-25,2026-04-29,2026-05-06,Connection Released,REV003,Amit Sharma,Installation completed
+EB100849,Reyansh Banerjee,Male,New Delhi,Delhi,110013,INDIVIDUAL,PASSPORT,B8782116,Residential,14,2026-02-10,2026-02-17,2026-02-19,Connection Released,REV005,Vikram Singh,Installation completed
+EB100850,Vihaan Shah,Male,Kolkata,West Bengal,700028,INDIVIDUAL,AADHAR,708894801864,Commercial,73,2026-02-05,2026-02-09,2026-02-09,Approved,REV004,Priya Patel,Installation pending
+EB100851,Aanya Nair,Female,Bengaluru,Karnataka,560083,JOINT,PAN,OARFB0480N,Commercial,45,2026-05-02,2026-05-07,2026-05-10,Connection Released,REV004,Priya Patel,Installation completed
+EB100852,Arjun Das,Male,Ahmedabad,Gujarat,380021,INDIVIDUAL,VOTER_ID,QPV9429688,Residential,8,2026-07-05,,2026-07-10,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100853,Aadhya Das,Female,Hyderabad,Telangana,500039,INDIVIDUAL,PAN,ZCZSN1560P,Residential,3,2026-05-05,,2026-05-08,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100854,Sai Mehta,Male,Ahmedabad,Gujarat,380055,INDIVIDUAL,PASSPORT,S6240964,Commercial,54,2026-05-20,2026-05-27,2026-05-27,Approved,REV005,Vikram Singh,Installation pending
+EB100855,Aadhya Patel,Female,Kolkata,West Bengal,700075,JOINT,VOTER_ID,COA2851622,Commercial,36,2026-06-11,,2026-06-15,Rejected,REV005,Vikram Singh,KYC failed
+EB100856,Aarav Nair,Male,Bengaluru,Karnataka,560044,JOINT,VOTER_ID,TBN2467287,Residential,7,2026-01-06,2026-01-10,2026-01-14,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100857,Vivaan Das,Male,Bengaluru,Karnataka,560055,INDIVIDUAL,VOTER_ID,WND3376052,Residential,1,2026-03-07,,2026-03-10,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100858,Reyansh Shah,Male,Mumbai,Maharashtra,400031,JOINT,PAN,YJPEI1916K,Residential,14,2026-02-19,,2026-02-21,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100859,Prisha Verma,Female,Kolkata,West Bengal,700071,INDIVIDUAL,VOTER_ID,WIT8980880,Commercial,64,2026-05-22,2026-05-26,2026-05-26,Approved,REV003,Amit Sharma,Installation pending
+EB100860,Krishna Patel,Male,Ahmedabad,Gujarat,380076,INDIVIDUAL,VOTER_ID,KTF6648698,Residential,12,2026-05-29,,2026-06-03,Rejected,REV003,Amit Sharma,KYC failed
+EB100861,Kavya Patel,Female,Pune,Maharashtra,411051,JOINT,PAN,KZVBD1929V,Residential,1,2026-06-25,,2026-06-29,Rejected,REV002,Sunita Rao,KYC failed
+EB100862,Aadhya Shah,Female,Pune,Maharashtra,411019,JOINT,AADHAR,603988636536,Residential,2,2026-05-12,,2026-05-14,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100863,Reyansh Reddy,Male,Mumbai,Maharashtra,400016,INDIVIDUAL,PAN,ZEJQS4204M,Commercial,40,2026-07-09,,2026-07-14,Rejected,REV004,Priya Patel,KYC failed
+EB100864,Aadhya Shah,Female,Ahmedabad,Gujarat,380043,INDIVIDUAL,AADHAR,456577580974,Commercial,33,2026-02-19,2026-02-28,2026-03-03,Connection Released,REV002,Sunita Rao,Installation completed
+EB100865,Ahana Joshi,Female,Ahmedabad,Gujarat,380026,INDIVIDUAL,PASSPORT,K4016599,Commercial,34,2026-01-14,2026-01-23,2026-01-26,Connection Released,REV002,Sunita Rao,Installation completed
+EB100866,Aditya Kumar,Male,Chennai,Tamil Nadu,600033,JOINT,PASSPORT,P7462591,Commercial,8,2026-01-27,2026-02-01,2026-02-05,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100867,Sai Nair,Male,Chennai,Tamil Nadu,600078,JOINT,AADHAR,080179867782,Residential,14,2026-01-21,2026-01-29,2026-01-29,Approved,REV004,Priya Patel,Installation pending
+EB100868,Arjun Reddy,Male,New Delhi,Delhi,110062,JOINT,VOTER_ID,UZN1212038,Commercial,34,2026-07-08,,2026-07-12,Rejected,REV002,Sunita Rao,KYC failed
+EB100869,Saanvi Mehta,Female,Ahmedabad,Gujarat,380078,INDIVIDUAL,PASSPORT,R5254824,Residential,2,2026-06-21,2026-06-29,2026-06-29,Approved,REV003,Amit Sharma,Installation pending
+EB100870,Ahana Sharma,Female,Mumbai,Maharashtra,400096,JOINT,PAN,JULJU7523C,Residential,3,2026-02-19,2026-03-01,2026-03-01,Approved,REV003,Amit Sharma,Installation pending
+EB100871,Kavya Mehta,Female,Pune,Maharashtra,411067,JOINT,PASSPORT,Y3342720,Residential,14,2026-05-23,,2026-05-26,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100872,Saanvi Mehta,Female,Mumbai,Maharashtra,400093,INDIVIDUAL,AADHAR,963045306935,Residential,5,2026-06-09,2026-06-17,2026-06-17,Approved,REV002,Sunita Rao,Installation pending
+EB100873,Aadhya Sharma,Female,Pune,Maharashtra,411075,INDIVIDUAL,PASSPORT,O7848165,Residential,5,2026-03-07,,2026-03-10,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100874,Ahana Joshi,Female,Mumbai,Maharashtra,400078,INDIVIDUAL,PAN,WCPTT3781A,Commercial,35,2026-06-14,2026-06-19,2026-06-25,Connection Released,REV004,Priya Patel,Installation completed
+EB100875,Aanya Mehta,Female,Ahmedabad,Gujarat,380089,JOINT,VOTER_ID,YWT0457927,Residential,5,2026-04-26,2026-05-03,2026-05-03,Approved,REV004,Priya Patel,Installation pending
+EB100876,Aarav Verma,Male,Ahmedabad,Gujarat,380042,INDIVIDUAL,PAN,EGRUH9728H,Residential,10,2026-01-27,2026-01-31,2026-01-31,Approved,REV005,Vikram Singh,Installation pending
+EB100877,Aadhya Joshi,Female,New Delhi,Delhi,110082,INDIVIDUAL,VOTER_ID,QQB9832210,Residential,1,2026-02-17,2026-02-22,2026-02-22,Approved,REV001,Ramesh Kumar,Installation pending
+EB100878,Vivaan Mehta,Male,Ahmedabad,Gujarat,380069,JOINT,PASSPORT,D0089876,Residential,1,2026-05-21,2026-05-28,2026-05-31,Connection Released,REV003,Amit Sharma,Installation completed
+EB100879,Diya Patel,Female,Mumbai,Maharashtra,400040,JOINT,PAN,UHUCS8074N,Residential,4,2026-03-22,,2026-03-24,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100880,Diya Sharma,Female,Mumbai,Maharashtra,400035,INDIVIDUAL,PASSPORT,Y6205459,Commercial,61,2026-01-20,,2026-01-21,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100881,Prisha Banerjee,Female,Ahmedabad,Gujarat,380064,JOINT,AADHAR,106541134078,Commercial,17,2026-04-13,,2026-04-16,Pending,REV004,Priya Patel,Documents verification in progress
+EB100882,Ishaan Das,Male,Mumbai,Maharashtra,400057,INDIVIDUAL,PASSPORT,N8348268,Commercial,25,2026-04-10,,2026-04-12,Rejected,REV005,Vikram Singh,KYC failed
+EB100883,Ishaan Joshi,Male,Pune,Maharashtra,411070,JOINT,AADHAR,505962571976,Residential,12,2026-06-02,2026-06-07,2026-06-07,Approved,REV001,Ramesh Kumar,Installation pending
+EB100884,Aditya Joshi,Male,Hyderabad,Telangana,500068,INDIVIDUAL,PASSPORT,A4180952,Residential,13,2026-04-29,,2026-05-01,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100885,Diya Reddy,Female,Kolkata,West Bengal,700068,JOINT,AADHAR,274692118824,Residential,10,2026-07-02,,2026-07-05,Rejected,REV004,Priya Patel,KYC failed
+EB100886,Ananya Kumar,Female,New Delhi,Delhi,110087,JOINT,PAN,QSCOB4542D,Commercial,42,2026-04-06,,2026-04-08,Rejected,REV003,Amit Sharma,KYC failed
+EB100887,Aanya Kumar,Female,Mumbai,Maharashtra,400083,INDIVIDUAL,VOTER_ID,LPA9001635,Commercial,40,2026-01-14,,2026-01-17,Rejected,REV002,Sunita Rao,KYC failed
+EB100888,Arjun Reddy,Male,New Delhi,Delhi,110074,INDIVIDUAL,PAN,XZIAB1788F,Residential,12,2026-03-09,,2026-03-12,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100889,Reyansh Verma,Male,Ahmedabad,Gujarat,380079,JOINT,AADHAR,710580119509,Residential,14,2026-04-29,2026-05-03,2026-05-07,Connection Released,REV002,Sunita Rao,Installation completed
+EB100890,Diya Mehta,Female,Mumbai,Maharashtra,400056,INDIVIDUAL,PASSPORT,B9230071,Commercial,45,2026-06-24,2026-06-27,2026-07-02,Connection Released,REV003,Amit Sharma,Installation completed
+EB100891,Ishaan Das,Male,Chennai,Tamil Nadu,600081,JOINT,PAN,HZUEZ9876S,Residential,14,2026-04-16,,2026-04-17,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100892,Ahana Reddy,Female,Pune,Maharashtra,411062,INDIVIDUAL,VOTER_ID,PGZ4813104,Commercial,10,2026-02-09,,2026-02-12,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100893,Pari Banerjee,Female,New Delhi,Delhi,110018,JOINT,PAN,GZZXL7483K,Residential,7,2026-05-16,2026-05-25,2026-05-29,Connection Released,REV005,Vikram Singh,Installation completed
+EB100894,Aadhya Mehta,Female,Ahmedabad,Gujarat,380067,INDIVIDUAL,VOTER_ID,WIJ8838425,Residential,7,2026-06-11,,2026-06-13,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100895,Sai Shah,Male,Mumbai,Maharashtra,400067,JOINT,PAN,WBMLO9551L,Commercial,25,2026-02-22,2026-02-25,2026-02-25,Approved,REV005,Vikram Singh,Installation pending
+EB100896,Ishaan Shah,Male,Hyderabad,Telangana,500023,INDIVIDUAL,PASSPORT,U4091311,Residential,8,2026-07-19,,2026-07-21,Rejected,REV005,Vikram Singh,KYC failed
+EB100897,Aditya Shah,Male,Chennai,Tamil Nadu,600066,JOINT,AADHAR,220695354120,Residential,11,2026-02-04,2026-02-14,2026-02-14,Approved,REV003,Amit Sharma,Installation pending
+EB100898,Aadhya Sharma,Female,New Delhi,Delhi,110063,INDIVIDUAL,AADHAR,515325947950,Commercial,41,2026-01-12,,2026-01-14,Rejected,REV004,Priya Patel,KYC failed
+EB100899,Aditya Reddy,Male,Mumbai,Maharashtra,400055,JOINT,AADHAR,310064934039,Residential,1,2026-03-13,,2026-03-14,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100900,Reyansh Sharma,Male,Chennai,Tamil Nadu,600018,INDIVIDUAL,PAN,UTDHU5992R,Commercial,49,2026-07-14,2026-07-22,2026-07-22,Approved,REV005,Vikram Singh,Installation pending
+EB100901,Ananya Sharma,Female,Hyderabad,Telangana,500059,INDIVIDUAL,AADHAR,067990069680,Residential,9,2026-04-10,,2026-04-15,Rejected,REV003,Amit Sharma,KYC failed
+EB100902,Vihaan Reddy,Male,Chennai,Tamil Nadu,600098,INDIVIDUAL,VOTER_ID,VGS4495300,Commercial,67,2026-04-28,,2026-05-01,Rejected,REV003,Amit Sharma,KYC failed
+EB100903,Aadhya Singh,Female,New Delhi,Delhi,110091,JOINT,AADHAR,173654262417,Commercial,28,2026-05-30,2026-06-04,2026-06-11,Connection Released,REV005,Vikram Singh,Installation completed
+EB100904,Vihaan Singh,Male,Chennai,Tamil Nadu,600052,INDIVIDUAL,AADHAR,009060530886,Commercial,36,2026-01-04,2026-01-08,2026-01-08,Approved,REV001,Ramesh Kumar,Installation pending
+EB100905,Prisha Reddy,Female,Bengaluru,Karnataka,560027,INDIVIDUAL,PAN,VKOKY9887K,Residential,2,2026-02-13,,2026-02-17,Rejected,REV002,Sunita Rao,KYC failed
+EB100906,Aadhya Singh,Female,Bengaluru,Karnataka,560063,INDIVIDUAL,AADHAR,275582147709,Residential,1,2026-04-24,2026-04-28,2026-05-02,Connection Released,REV002,Sunita Rao,Installation completed
+EB100907,Ishaan Sharma,Male,New Delhi,Delhi,110034,JOINT,VOTER_ID,DUZ9215818,Commercial,5,2026-06-25,,2026-06-28,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100908,Diya Verma,Female,Ahmedabad,Gujarat,380037,JOINT,PAN,RRCXS5977F,Residential,7,2026-05-23,2026-05-26,2026-05-30,Connection Released,REV002,Sunita Rao,Installation completed
+EB100909,Aanya Mehta,Female,Bengaluru,Karnataka,560018,JOINT,VOTER_ID,QSP2845401,Residential,3,2026-07-04,,2026-07-07,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100910,Aditya Nair,Male,Bengaluru,Karnataka,560088,JOINT,VOTER_ID,UHE2041447,Commercial,32,2026-07-07,2026-07-11,2026-07-11,Approved,REV001,Ramesh Kumar,Installation pending
+EB100911,Saanvi Das,Female,Bengaluru,Karnataka,560099,INDIVIDUAL,VOTER_ID,XUX0203042,Residential,14,2026-02-03,2026-02-13,2026-02-13,Approved,REV004,Priya Patel,Installation pending
+EB100912,Ananya Mehta,Female,Pune,Maharashtra,411041,JOINT,VOTER_ID,BYY2816506,Commercial,55,2026-02-20,2026-02-23,2026-02-27,Connection Released,REV005,Vikram Singh,Installation completed
+EB100913,Krishna Reddy,Male,Kolkata,West Bengal,700055,JOINT,AADHAR,983210291617,Commercial,53,2026-06-05,2026-06-10,2026-06-16,Connection Released,REV005,Vikram Singh,Installation completed
+EB100914,Vivaan Sharma,Male,Chennai,Tamil Nadu,600041,JOINT,AADHAR,966229131670,Residential,6,2026-04-14,,2026-04-16,Pending,REV004,Priya Patel,Documents verification in progress
+EB100915,Aadhya Joshi,Female,Bengaluru,Karnataka,560099,JOINT,VOTER_ID,CSQ6550494,Commercial,43,2026-06-17,2026-06-27,2026-07-02,Connection Released,REV004,Priya Patel,Installation completed
+EB100916,Arjun Das,Male,Bengaluru,Karnataka,560038,JOINT,PAN,AJUTM2732F,Commercial,22,2026-04-22,2026-04-26,2026-04-30,Connection Released,REV002,Sunita Rao,Installation completed
+EB100917,Pari Joshi,Female,New Delhi,Delhi,110053,JOINT,PAN,VEDVQ8087T,Residential,12,2026-06-09,,2026-06-12,Rejected,REV002,Sunita Rao,KYC failed
+EB100918,Diya Banerjee,Female,Ahmedabad,Gujarat,380043,INDIVIDUAL,VOTER_ID,RKZ3247250,Commercial,73,2026-03-02,2026-03-08,2026-03-08,Approved,REV003,Amit Sharma,Installation pending
+EB100919,Aarav Mehta,Male,Bengaluru,Karnataka,560019,INDIVIDUAL,PAN,VQPMA5457Y,Commercial,39,2026-05-08,,2026-05-10,Pending,REV004,Priya Patel,Documents verification in progress
+EB100920,Saanvi Singh,Female,Hyderabad,Telangana,500040,JOINT,PAN,SPIMM9861N,Residential,15,2026-03-13,2026-03-17,2026-03-17,Approved,REV002,Sunita Rao,Installation pending
+EB100921,Ahana Shah,Female,Mumbai,Maharashtra,400078,INDIVIDUAL,PAN,TJQCK2692K,Commercial,53,2026-04-12,,2026-04-14,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100922,Vihaan Sharma,Male,Kolkata,West Bengal,700045,INDIVIDUAL,VOTER_ID,LYW9142614,Residential,11,2026-03-09,2026-03-15,2026-03-15,Approved,REV002,Sunita Rao,Installation pending
+EB100923,Diya Patel,Female,Hyderabad,Telangana,500049,INDIVIDUAL,AADHAR,796373100817,Commercial,26,2026-02-06,2026-02-10,2026-02-14,Connection Released,REV005,Vikram Singh,Installation completed
+EB100924,Diya Nair,Female,Chennai,Tamil Nadu,600050,INDIVIDUAL,VOTER_ID,LVI2687447,Residential,2,2026-05-08,2026-05-13,2026-05-13,Approved,REV001,Ramesh Kumar,Installation pending
+EB100925,Saanvi Mehta,Female,New Delhi,Delhi,110038,JOINT,PASSPORT,O2966563,Residential,8,2026-01-01,2026-01-08,2026-01-10,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100926,Ananya Reddy,Female,Pune,Maharashtra,411013,JOINT,PAN,UQVBB0272X,Residential,2,2026-03-21,2026-03-29,2026-03-29,Approved,REV004,Priya Patel,Installation pending
+EB100927,Vivaan Joshi,Male,Mumbai,Maharashtra,400087,JOINT,VOTER_ID,SWZ1368172,Residential,4,2026-02-01,2026-02-10,2026-02-10,Approved,REV005,Vikram Singh,Installation pending
+EB100928,Saanvi Mehta,Female,New Delhi,Delhi,110076,JOINT,VOTER_ID,XAT2973525,Commercial,32,2026-03-02,2026-03-07,2026-03-07,Approved,REV002,Sunita Rao,Installation pending
+EB100929,Pari Mehta,Female,Bengaluru,Karnataka,560076,INDIVIDUAL,AADHAR,457353236618,Commercial,9,2026-05-01,,2026-05-03,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100930,Aadhya Nair,Female,New Delhi,Delhi,110059,JOINT,AADHAR,823601071261,Commercial,75,2026-02-26,2026-03-02,2026-03-02,Approved,REV004,Priya Patel,Installation pending
+EB100931,Ahana Nair,Female,Chennai,Tamil Nadu,600061,JOINT,VOTER_ID,KOY4223322,Residential,15,2026-07-02,2026-07-06,2026-07-12,Connection Released,REV003,Amit Sharma,Installation completed
+EB100932,Ananya Shah,Female,New Delhi,Delhi,110095,INDIVIDUAL,VOTER_ID,XLM0629535,Residential,15,2026-04-10,2026-04-20,2026-04-20,Approved,REV002,Sunita Rao,Installation pending
+EB100933,Vivaan Nair,Male,Mumbai,Maharashtra,400044,JOINT,PASSPORT,I1307538,Commercial,20,2026-06-17,,2026-06-18,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100934,Vihaan Joshi,Male,New Delhi,Delhi,110061,INDIVIDUAL,PAN,VMHSX7561K,Commercial,65,2026-01-12,,2026-01-14,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100935,Aditya Banerjee,Male,Pune,Maharashtra,411057,INDIVIDUAL,PASSPORT,X4119556,Commercial,7,2026-05-26,2026-06-04,2026-06-10,Connection Released,REV002,Sunita Rao,Installation completed
+EB100936,Anika Nair,Female,Kolkata,West Bengal,700055,INDIVIDUAL,AADHAR,702042620197,Residential,3,2026-07-06,2026-07-11,2026-07-15,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100937,Shaurya Singh,Male,Ahmedabad,Gujarat,380089,JOINT,PASSPORT,R9760987,Residential,2,2026-02-12,,2026-02-17,Rejected,REV004,Priya Patel,KYC failed
+EB100938,Vivaan Das,Male,New Delhi,Delhi,110026,JOINT,PASSPORT,V0759889,Commercial,74,2026-04-18,,2026-04-19,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100939,Pari Verma,Female,Pune,Maharashtra,411090,JOINT,PAN,JGAQV9523D,Residential,1,2026-02-10,2026-02-14,2026-02-18,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100940,Anika Joshi,Female,Chennai,Tamil Nadu,600046,JOINT,PAN,PAWBA2687M,Commercial,44,2026-05-20,,2026-05-25,Rejected,REV004,Priya Patel,KYC failed
+EB100941,Kavya Reddy,Female,Kolkata,West Bengal,700049,INDIVIDUAL,PASSPORT,G6560450,Residential,7,2026-03-04,,2026-03-06,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100942,Pari Sharma,Female,Ahmedabad,Gujarat,380044,JOINT,VOTER_ID,OOC1952963,Commercial,31,2026-01-13,,2026-01-16,Pending,REV004,Priya Patel,Documents verification in progress
+EB100943,Aditya Shah,Male,Hyderabad,Telangana,500024,INDIVIDUAL,VOTER_ID,ONV3643159,Commercial,72,2026-06-08,,2026-06-11,Pending,REV004,Priya Patel,Documents verification in progress
+EB100944,Ahana Joshi,Female,Ahmedabad,Gujarat,380041,JOINT,PAN,YIJXH4414T,Residential,7,2026-05-26,2026-06-01,2026-06-01,Approved,REV003,Amit Sharma,Installation pending
+EB100945,Kavya Reddy,Female,Chennai,Tamil Nadu,600038,JOINT,PASSPORT,I0882230,Commercial,69,2026-04-18,2026-04-28,2026-04-28,Approved,REV002,Sunita Rao,Installation pending
+EB100946,Diya Singh,Female,New Delhi,Delhi,110023,INDIVIDUAL,PASSPORT,E0217075,Commercial,71,2026-03-31,2026-04-07,2026-04-07,Approved,REV004,Priya Patel,Installation pending
+EB100947,Saanvi Reddy,Female,New Delhi,Delhi,110026,INDIVIDUAL,VOTER_ID,ABJ4964612,Residential,10,2026-01-14,2026-01-19,2026-01-26,Connection Released,REV003,Amit Sharma,Installation completed
+EB100948,Aditya Verma,Male,Bengaluru,Karnataka,560069,JOINT,PASSPORT,L8963595,Commercial,5,2026-05-23,,2026-05-25,Rejected,REV005,Vikram Singh,KYC failed
+EB100949,Vivaan Patel,Male,Hyderabad,Telangana,500080,JOINT,VOTER_ID,IWK6631138,Commercial,11,2026-02-22,,2026-02-23,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100950,Ananya Banerjee,Female,New Delhi,Delhi,110014,INDIVIDUAL,VOTER_ID,JOJ2463104,Residential,11,2026-04-26,,2026-05-01,Rejected,REV005,Vikram Singh,KYC failed
+EB100951,Aarav Nair,Male,Hyderabad,Telangana,500028,JOINT,PASSPORT,Y9021774,Residential,8,2026-03-09,2026-03-12,2026-03-12,Approved,REV003,Amit Sharma,Installation pending
+EB100952,Sai Sharma,Male,New Delhi,Delhi,110039,JOINT,AADHAR,228946652752,Residential,4,2026-02-04,2026-02-10,2026-02-10,Approved,REV001,Ramesh Kumar,Installation pending
+EB100953,Aarav Kumar,Male,Hyderabad,Telangana,500061,INDIVIDUAL,VOTER_ID,GAH0334677,Residential,12,2026-06-27,2026-07-06,2026-07-11,Connection Released,REV003,Amit Sharma,Installation completed
+EB100954,Krishna Joshi,Male,New Delhi,Delhi,110071,JOINT,PAN,HXBFI5301F,Residential,12,2026-05-29,,2026-05-31,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100955,Aarav Singh,Male,Chennai,Tamil Nadu,600026,INDIVIDUAL,VOTER_ID,RJO1901722,Residential,5,2026-01-14,,2026-01-15,Pending,REV004,Priya Patel,Documents verification in progress
+EB100956,Ahana Banerjee,Female,Kolkata,West Bengal,700023,JOINT,PASSPORT,K4619924,Residential,7,2026-04-03,2026-04-13,2026-04-13,Approved,REV002,Sunita Rao,Installation pending
+EB100957,Ananya Shah,Female,Pune,Maharashtra,411033,INDIVIDUAL,PAN,TBZSZ5668J,Commercial,69,2026-07-05,2026-07-11,2026-07-11,Approved,REV004,Priya Patel,Installation pending
+EB100958,Vihaan Reddy,Male,Pune,Maharashtra,411033,INDIVIDUAL,VOTER_ID,CCB1878035,Commercial,11,2026-06-21,2026-07-01,2026-07-03,Connection Released,REV004,Priya Patel,Installation completed
+EB100959,Aadhya Banerjee,Female,Bengaluru,Karnataka,560086,INDIVIDUAL,PAN,DSTTI5295X,Residential,8,2026-01-27,2026-02-01,2026-02-01,Approved,REV002,Sunita Rao,Installation pending
+EB100960,Prisha Mehta,Female,Chennai,Tamil Nadu,600041,INDIVIDUAL,PASSPORT,F2054221,Commercial,27,2026-04-07,,2026-04-10,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100961,Pari Singh,Female,Mumbai,Maharashtra,400098,INDIVIDUAL,VOTER_ID,JJJ7048878,Commercial,6,2026-03-11,,2026-03-13,Rejected,REV002,Sunita Rao,KYC failed
+EB100962,Sai Das,Male,Ahmedabad,Gujarat,380074,JOINT,AADHAR,953774926632,Commercial,58,2026-03-01,,2026-03-02,Pending,REV004,Priya Patel,Documents verification in progress
+EB100963,Anika Shah,Female,New Delhi,Delhi,110030,JOINT,VOTER_ID,ANC6581292,Residential,11,2026-04-05,2026-04-10,2026-04-10,Approved,REV005,Vikram Singh,Installation pending
+EB100964,Diya Verma,Female,Hyderabad,Telangana,500062,INDIVIDUAL,AADHAR,295596363726,Residential,14,2026-06-09,,2026-06-12,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100965,Reyansh Joshi,Male,Pune,Maharashtra,411052,JOINT,AADHAR,851331380049,Residential,12,2026-02-10,2026-02-14,2026-02-17,Connection Released,REV002,Sunita Rao,Installation completed
+EB100966,Aditya Verma,Male,Hyderabad,Telangana,500047,INDIVIDUAL,PAN,RENRN8764A,Residential,13,2026-05-30,2026-06-07,2026-06-11,Connection Released,REV005,Vikram Singh,Installation completed
+EB100967,Reyansh Patel,Male,Chennai,Tamil Nadu,600027,INDIVIDUAL,AADHAR,629877873585,Commercial,56,2026-03-14,,2026-03-18,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100968,Ananya Singh,Female,Chennai,Tamil Nadu,600094,INDIVIDUAL,AADHAR,926221320410,Commercial,25,2026-06-06,,2026-06-09,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100969,Arjun Mehta,Male,Kolkata,West Bengal,700075,INDIVIDUAL,AADHAR,797269999498,Residential,11,2026-02-11,2026-02-15,2026-02-15,Approved,REV005,Vikram Singh,Installation pending
+EB100970,Aarav Singh,Male,Ahmedabad,Gujarat,380064,JOINT,AADHAR,200053285386,Residential,14,2026-01-25,2026-02-02,2026-02-09,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100971,Ananya Patel,Female,Bengaluru,Karnataka,560077,INDIVIDUAL,AADHAR,582692990076,Commercial,25,2026-04-28,,2026-05-01,Rejected,REV002,Sunita Rao,KYC failed
+EB100972,Ishaan Singh,Male,Ahmedabad,Gujarat,380096,INDIVIDUAL,VOTER_ID,PNX1851862,Commercial,63,2026-01-27,2026-02-05,2026-02-05,Approved,REV005,Vikram Singh,Installation pending
+EB100973,Diya Sharma,Female,Pune,Maharashtra,411034,INDIVIDUAL,VOTER_ID,GHW9218835,Residential,8,2026-07-08,2026-07-18,2026-07-22,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100974,Anika Reddy,Female,Ahmedabad,Gujarat,380022,INDIVIDUAL,PASSPORT,Y5920881,Commercial,36,2026-07-17,2026-07-22,2026-07-27,Connection Released,REV005,Vikram Singh,Installation completed
+EB100975,Prisha Verma,Female,Kolkata,West Bengal,700074,INDIVIDUAL,PAN,SNSRU3845V,Commercial,27,2026-07-08,2026-07-13,2026-07-20,Connection Released,REV004,Priya Patel,Installation completed
+EB100976,Saanvi Mehta,Female,Ahmedabad,Gujarat,380078,JOINT,VOTER_ID,TLS1257349,Residential,6,2026-03-25,2026-04-01,2026-04-01,Approved,REV004,Priya Patel,Installation pending
+EB100977,Krishna Mehta,Male,Chennai,Tamil Nadu,600027,INDIVIDUAL,PASSPORT,I7296694,Residential,13,2026-04-23,,2026-04-28,Rejected,REV001,Ramesh Kumar,KYC failed
+EB100978,Ishaan Das,Male,Kolkata,West Bengal,700049,JOINT,PAN,RLVTS4641Q,Residential,13,2026-06-05,,2026-06-06,Pending,REV004,Priya Patel,Documents verification in progress
+EB100979,Pari Patel,Female,Kolkata,West Bengal,700076,JOINT,VOTER_ID,MXS8816498,Residential,5,2026-03-16,,2026-03-17,Pending,REV005,Vikram Singh,Documents verification in progress
+EB100980,Ishaan Joshi,Male,Mumbai,Maharashtra,400051,INDIVIDUAL,AADHAR,026270664890,Residential,14,2026-05-20,2026-05-27,2026-05-27,Approved,REV005,Vikram Singh,Installation pending
+EB100981,Saanvi Nair,Female,Pune,Maharashtra,411038,INDIVIDUAL,VOTER_ID,VZB5748839,Commercial,38,2026-07-10,2026-07-18,2026-07-23,Connection Released,REV002,Sunita Rao,Installation completed
+EB100982,Aditya Reddy,Male,Hyderabad,Telangana,500011,INDIVIDUAL,AADHAR,305661995305,Commercial,42,2026-01-25,,2026-01-28,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100983,Aanya Banerjee,Female,Chennai,Tamil Nadu,600065,JOINT,AADHAR,870187260013,Commercial,52,2026-06-26,2026-06-29,2026-07-02,Connection Released,REV003,Amit Sharma,Installation completed
+EB100984,Ahana Patel,Female,New Delhi,Delhi,110086,INDIVIDUAL,PASSPORT,P4568652,Commercial,9,2026-04-07,2026-04-12,2026-04-12,Approved,REV001,Ramesh Kumar,Installation pending
+EB100985,Saanvi Das,Female,Ahmedabad,Gujarat,380071,INDIVIDUAL,PAN,NYFFF1905H,Residential,15,2026-06-12,,2026-06-14,Pending,REV001,Ramesh Kumar,Documents verification in progress
+EB100986,Anika Patel,Female,Kolkata,West Bengal,700059,JOINT,PAN,VZKLT3965F,Residential,14,2026-03-01,2026-03-09,2026-03-09,Approved,REV001,Ramesh Kumar,Installation pending
+EB100987,Diya Kumar,Female,Chennai,Tamil Nadu,600052,JOINT,VOTER_ID,DFW9003622,Residential,15,2026-01-18,,2026-01-21,Rejected,REV002,Sunita Rao,KYC failed
+EB100988,Anika Kumar,Female,Ahmedabad,Gujarat,380044,INDIVIDUAL,PAN,RKWVK8522S,Commercial,26,2026-06-24,,2026-06-25,Pending,REV003,Amit Sharma,Documents verification in progress
+EB100989,Reyansh Verma,Male,Hyderabad,Telangana,500072,JOINT,AADHAR,710508054914,Commercial,63,2026-03-20,,2026-03-22,Pending,REV002,Sunita Rao,Documents verification in progress
+EB100990,Pari Shah,Female,New Delhi,Delhi,110048,JOINT,PAN,DZODL9497G,Commercial,42,2026-06-04,2026-06-07,2026-06-07,Approved,REV003,Amit Sharma,Installation pending
+EB100991,Krishna Nair,Male,Mumbai,Maharashtra,400038,INDIVIDUAL,AADHAR,836113389260,Commercial,69,2026-05-17,2026-05-21,2026-05-21,Approved,REV003,Amit Sharma,Installation pending
+EB100992,Krishna Nair,Male,Kolkata,West Bengal,700035,INDIVIDUAL,PAN,RNFKV1521O,Commercial,57,2026-03-25,2026-04-02,2026-04-02,Approved,REV002,Sunita Rao,Installation pending
+EB100993,Aanya Sharma,Female,Pune,Maharashtra,411075,INDIVIDUAL,PAN,NVPGJ4671X,Commercial,61,2026-07-10,,2026-07-13,Rejected,REV005,Vikram Singh,KYC failed
+EB100994,Kavya Verma,Female,Chennai,Tamil Nadu,600038,INDIVIDUAL,PASSPORT,E9994664,Commercial,11,2026-06-06,2026-06-09,2026-06-11,Connection Released,REV001,Ramesh Kumar,Installation completed
+EB100995,Anika Singh,Female,Mumbai,Maharashtra,400078,INDIVIDUAL,PAN,FDWCR9684J,Residential,11,2026-03-17,,2026-03-21,Rejected,REV005,Vikram Singh,KYC failed
+EB100996,Kavya Banerjee,Female,Kolkata,West Bengal,700084,JOINT,PASSPORT,F8575958,Residential,9,2026-07-09,2026-07-12,2026-07-15,Connection Released,REV002,Sunita Rao,Installation completed
+EB100997,Krishna Mehta,Male,Kolkata,West Bengal,700078,INDIVIDUAL,VOTER_ID,JQR3971705,Commercial,38,2026-03-26,2026-04-02,2026-04-05,Connection Released,REV004,Priya Patel,Installation completed
+EB100998,Ananya Nair,Female,Ahmedabad,Gujarat,380076,INDIVIDUAL,AADHAR,230388568119,Residential,10,2026-05-06,2026-05-13,2026-05-17,Connection Released,REV005,Vikram Singh,Installation completed
+EB100999,Aarav Mehta,Male,New Delhi,Delhi,110023,JOINT,PASSPORT,S0552866,Residential,4,2026-04-06,2026-04-14,2026-04-21,Connection Released,REV005,Vikram Singh,Installation completed
+EB101000,Krishna Mehta,Male,Mumbai,Maharashtra,400095,JOINT,VOTER_ID,EVM0119391,Residential,4,2026-05-17,2026-05-27,2026-05-27,Approved,REV003,Amit Sharma,Installation pending
